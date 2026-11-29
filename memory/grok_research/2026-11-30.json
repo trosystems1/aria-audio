@@ -1,0 +1,489 @@
+{
+ "generated": "2026-11-30T06:33:03+09:00",
+ "test_run": false,
+ "session_covered": {
+  "us": "2026-11-27（金）米国セッション（感謝祭翌日、米東部13:00＝日本時間28日3:00までの短縮取引）。11/28回と同じセッションで、週末（11/28〜29）の発言・報道を追加",
+  "japan": "2026-11-30（月）配信回（週報）",
+  "x_window_utc": "2026-11-27T21:30:00Z〜2026-11-29T21:30:00Z",
+  "notes": "週末は米国市場休み。新しい材料はブラックフライデー売上の速報（アドビ・マスターカード）、フアンCEOの議会証言（12/1非公開聴取、12/3上院銀行委員会）、雇用統計（12/4）の前哨戦。本日11/30は米国の11月最終営業日。"
+ },
+ "x_statements": [
+  {
+   "account": "@Reuters",
+   "post_url": "https://x.com/Reuters/status/2126813480103579962",
+   "time_jst": "2026-11-29T08:00:22+09:00",
+   "gist": "米ブラックフライデーのオンライン消費が前年比11%増の131億ドルで過去最高（アドビ・アナリティクス）。アドビはサイバーマンデー（11/30）を前年比6.2%増の151億ドルと予想し、1日で150億ドルを初めて超える見通し。",
+   "tickers": [
+    "AMZN",
+    "WMT",
+    "BBY",
+    "XRT"
+   ],
+   "news_article": {
+    "outlet": "Reuters（investing.com転載）",
+    "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328",
+    "also": [
+     "https://business.adobe.com/resources/holiday-shopping-report.html"
+    ],
+    "note": "サイバーマンデー予想の数字はアドビ公式ページで確認。"
+   }
+  },
+  {
+   "account": "@business（Bloomberg）",
+   "post_url": "https://x.com/business/status/2126754281541828634",
+   "time_jst": "2026-11-29T04:05:08+09:00",
+   "gist": "ブラックフライデーの売上は前年より増加（速報）。マスターカード・スペンディングパルスで小売売上（自動車・ガソリン除く）+5.8%、ネット+13.4%、店舗+3.8%（店舗は2022年以来の強さ）、家電・ソフト+7.9%。インフレ調整前。",
+   "tickers": [
+    "BBY",
+    "WMT",
+    "TGT",
+    "KSS"
+   ],
+   "news_article": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-28/black-friday-spending-jumps-as-consumer-confidence-rebounds",
+    "also": [
+     "https://www.kansas.com/news/business/article318294761.html"
+    ],
+    "note": "Bloomberg本体は有料。数字はBloomberg記事の転載（Wichita Eagle／Tribune Content Agency）で確認。"
+   }
+  },
+  {
+   "account": "@CNBC / @business（Bloomberg）",
+   "post_url": "https://x.com/CNBC/status/2127111021265387894",
+   "time_jst": "2026-11-30T03:42:41+09:00",
+   "gist": "『フアン氏が来週何を語るかがAI相場の分かれ目』（CNBC）。12/1（火）に下院3委員会の非公開聴取、12/3（木）に上院銀行委員会で公開証言。対中半導体販売やアリス・フアン氏との関係が問われる可能性。エヌビディア株は高値から約40%下。議会はMATCH法、チップ安全保障法、AIオーバーウォッチ法など規制強化法案を抱える。ブルームバーグも『議会という厳しい聴衆』と報道（https://x.com/business/status/2127111634694840366）。",
+   "tickers": [
+    "NVDA",
+    "SOXX",
+    "ASML"
+   ],
+   "news_article": {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+    "also": [
+     "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+    ]
+   }
+  },
+  {
+   "account": "@business（Bloomberg）",
+   "post_url": "https://x.com/business/status/2126787008567676975",
+   "time_jst": "2026-11-29T06:15:11+09:00",
+   "gist": "11月の米雇用は堅調な伸びが続いた可能性が高く、FRBはインフレ抑制に集中できる、とブルームバーグの雇用統計プレビュー。ロイターも強い景気がFRBのタカ派化（利上げ）につながりうる『もろ刃の剣』と指摘。",
+   "tickers": [
+    "SPY",
+    "米国債",
+    "USDJPY"
+   ],
+   "news_article": {
+    "outlet": "Bloomberg / Reuters",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-28/steady-us-job-growth-set-to-keep-the-fed-s-focus-on-inflation",
+    "also": [
+     "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+    ],
+    "note": "Bloomberg本文は有料で未読。予想値（非農業部門+9万人、失業率4.1%）はロイター記事で確認。"
+   }
+  },
+  {
+   "account": "@nikkei",
+   "post_url": "https://x.com/nikkei/status/2127136193846321247",
+   "time_jst": "2026-11-30T05:22:43+09:00",
+   "gist": "広がるAI信用リスク、エヌビディアにも重圧。社債利回りの上昇が続き、株価の反発に対しクレジット市場は冷ややか（日経）。前週の日経平均は2274円（4%）高、ナスダックは週間7%高。",
+   "tickers": [
+    "NVDA",
+    "ORCL",
+    "META"
+   ],
+   "news_article": {
+    "outlet": "日経",
+    "url": "https://www.nikkei.com/article/DGXZQOUB276DL0X21C26A1000000/",
+    "note": "会員限定記事で冒頭のみ確認。S&Pグローバルが11/25にエヌビディアを『クレジットウォッチ・ネガティブ』に指定した件はロイター（https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510）で確認。"
+   }
+  },
+  {
+   "account": "@elonmusk",
+   "post_url": "https://x.com/elonmusk/status/2127108500866126131",
+   "time_jst": "2026-11-30T03:32:41+09:00",
+   "gist": "『SpaceXのColossus 2をTVA（テネシー川流域開発公社）に50万ボルトで接続。1ギガワット近い電力が追加される』と動画付きで投稿。前日（11/28 16:01 JST, https://x.com/elonmusk/status/2126572259896623544）には『大規模な学習用GPUの賃料は上がっている（5千GPU未満の小口は下落）。SpaceXの計算資源の平均GPU賃料は上昇中』とも投稿。",
+   "tickers": [
+    "SpaceX",
+    "NVDA",
+    "TSLA"
+   ],
+   "news_article": {
+    "outlet": "（裏付け報道なし）",
+    "url": "https://x.com/elonmusk/status/2127108500866126131",
+    "note": "主要5媒体での報道は未確認。台本では『マスク氏が投稿』として扱う。AI需要は強いという材料。"
+   }
+  },
+  {
+   "account": "@SpaceX",
+   "post_url": "https://x.com/SpaceX/status/2127083559101853960",
+   "time_jst": "2026-11-30T01:53:34+09:00",
+   "gist": "ワシントン・ポストの『スターリンクがイラン軍に使われた』という趣旨の記事を『明白に誤り』と否定し、撤回と謝罪を要求。国防総省報道官の投稿を引用。",
+   "tickers": [
+    "SpaceX"
+   ],
+   "news_article": {
+    "outlet": "（裏付け報道は未確認）",
+    "url": "https://x.com/SpaceX/status/2127083559101853960",
+    "note": "ワシントン・ポストの元記事・主要5媒体の報道は未確認。記事の中身は台本で断定しないこと。"
+   }
+  },
+  {
+   "account": "@WSJ",
+   "post_url": "https://x.com/WSJ/status/2126520569021517966",
+   "time_jst": "2026-11-28T12:36:27+09:00",
+   "gist": "相場が大きく揺れる中でも、米国の株式ファンドに大量の資金が流れ込んでいる（WSJ）。",
+   "tickers": [
+    "SPY",
+    "VOO"
+   ],
+   "news_article": {
+    "outlet": "WSJ",
+    "url": "https://on.wsj.com/4AYX3EO",
+    "note": "本文は取得できず未読（タイムアウト・有料）。金額などの数字は使わないこと。"
+   }
+  },
+  {
+   "account": "@WhiteHouse / @SecScottBessent / @realDonaldTrump / @federalreserve",
+   "post_url": "https://x.com/WhiteHouse/status/2126726895324787134",
+   "time_jst": "2026-11-29T02:16:19+09:00",
+   "gist": "週末はスモールビジネス・サタデーの投稿（ホワイトハウス、ベッセント財務長官）や処方薬価格の引き下げ、アジア訪問の振り返りが中心で、市場を動かす内容は見当たらず。@realDonaldTrumpのX投稿は対象時間内に見つからず。FRBは週次バランスシートの定例投稿のみ。",
+   "tickers": [],
+   "news_article": {
+    "outlet": "（なし）",
+    "url": "https://x.com/SecScottBessent/status/2126724510208417821"
+   }
+  }
+ ],
+ "move_causes": [
+  {
+   "item": "主要3指数（11/27）",
+   "move": "ダウ+591.99ドル（+1.18%）の50,774.94、S&P500+114.71（+1.60%）の7,297.49、ナスダック+543.70（+2.31%）の24,129.50",
+   "reason": "感謝祭明けに、売り込まれていたAI関連株に買い戻し。『売られすぎで反発は必然』（Harris Financial）。短縮取引で薄商い（出来高約110億株）のため値幅が出やすかった（日経）。年末商戦への期待も消費関連株を支えた。",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+    },
+    {
+     "outlet": "日経（NQN）",
+     "url": "https://www.nikkei.com/article/DGXZQOFL27CA70X21C26A1000000/"
+    }
+   ],
+   "note": "（11/28回のファイルから引き継ぎ。同じ11/27セッション）"
+  },
+  {
+   "item": "週間・月間",
+   "move": "週間でS&P500+5.6%（2025年4月以来の大きさ）、ナスダック+6.68%、ダウ+5.46%（2022年10月以来）。ただし11月の月間ではS&P500が約4%安で、S&P500とナスダックは2008年以来の悪い11月になる見通し。S&P500のIT指数は11月の下落率が2022年9月以来の大きさ",
+   "reason": "フアン氏のエヌビディアCEO復帰（23日）で急反発した一方、AI投資の資金調達やリターンへの疑問、中間選挙での民主党勝利によるAI規制強化観測、12月利上げ観測が重荷（ロイター）。",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+    },
+    {
+     "outlet": "日経",
+     "url": "https://www.nikkei.com/article/DGXZQOGN25CLO0V21C26A1000000/"
+    }
+   ],
+   "note": "11月はあと1営業日（11/30）残る。月間の数字は『27日時点』と言うこと。 （11/28回のファイルから引き継ぎ。同じ11/27セッション）"
+  },
+  {
+   "item": "半導体・AI関連",
+   "move": "フィラデルフィア半導体指数+4.7%、マイクロン+7.6%、マーベル+7.3%、サンディスク約+16%（S&P500の値上がり率トップ）、エヌビディア+0.8%（一時2.6%安）。ルメンタム、デルも大幅高",
+   "reason": "今月売り込まれた銘柄の買い戻し。エヌビディアはブラックウェルの中国流出報道と輸出規制強化観測で上値が重かった（日経）。",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    },
+    {
+     "outlet": "日経（NQN）",
+     "url": "https://www.nikkei.com/article/DGXZQOFL27CA70X21C26A1000000/"
+    },
+    {
+     "outlet": "CNBC（個別銘柄の動き）",
+     "url": "https://www.cnbc.com/2026/11/27/stocks-moving-the-most-today-live-updates.html"
+    }
+   ],
+   "note": "サンディスクの終値85.36ドル・+15.96%はinvesting.comの表で、主要5媒体ではロイターの『almost 16%』まで。 （11/28回のファイルから引き継ぎ。同じ11/27セッション）"
+  },
+  {
+   "item": "大型ハイテク",
+   "move": "アマゾン約+4%、メタ+3%超、ブロードコム約+4%、マイクロソフト・オラクルも上昇。アンソロピック約+11%",
+   "reason": "ハイパースケーラーにも買いが戻った（ロイター）。アンソロピックは今週一時公開価格を割り込んだ後の反発。",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+    },
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    }
+   ],
+   "note": "（11/28回のファイルから引き継ぎ。同じ11/27セッション）"
+  },
+  {
+   "item": "テスラ（TSLA）",
+   "move": "+5%（ロイター）",
+   "reason": "ロイターは理由を書いていない。Investing.comによると、独カルテル庁がテスラによる独工作機械メーカーEMAG（人型ロボットの駆動部品向けの歯車加工設備）買収の届け出を公表したことが材料。欧州委員会がFSD（監視付き）承認の採決を議題案に載せたことも追い風とした。",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    },
+    {
+     "outlet": "Investing.com（主要5媒体外）",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-climbing-today-93CH-5053632"
+    }
+   ],
+   "note": "上昇理由は主要5媒体では未確認。台本では『ロイターによるとテスラは5%高』まで、理由は使うなら『報道によると』で控えめに。 （11/28回のファイルから引き継ぎ。同じ11/27セッション）"
+  },
+  {
+   "item": "SpaceX",
+   "move": "+4.83%（CNBC）",
+   "reason": "ハイテク高に加え、マスク氏が子ども向け株式寄付を毎年1株上乗せすると投稿。",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html"
+    }
+   ],
+   "note": "（11/28回のファイルから引き継ぎ。同じ11/27セッション）"
+  },
+  {
+   "item": "バーテックス（VRTX）",
+   "move": "-5.2%",
+   "reason": "FDAが腎臓病薬の審査期間を最大3カ月延長（新たな期限は2027年2月28日まで）。",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    },
+    {
+     "outlet": "CNBC（寄り付き前の動き）",
+     "url": "https://www.cnbc.com/2026/11/27/stocks-moving-the-most-today-live-updates.html"
+    }
+   ],
+   "note": "（11/28回のファイルから引き継ぎ。同じ11/27セッション）"
+  },
+  {
+   "item": "金・銀・恐怖指数",
+   "move": "金先物+2.6%の1オンス3,628ドル、銀先物+7.9%の43.23ドル（いずれもCNBCの日中の数字）。VIXは25.13まで低下（今週約30%低下）。ニューモント+5.4%",
+   "reason": "今月急落した貴金属が買い戻された。株式市場の落ち着きで恐怖指数は低下。",
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html"
+    },
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    }
+   ],
+   "note": "金・銀は日中の値で、終値ではない。 （11/28回のファイルから引き継ぎ。同じ11/27セッション）"
+  }
+ ],
+ "special_1127_rally": {
+  "question": "荒れた相場の中で、11/27（金）の短縮取引の日に米国株がなぜ上がったのか",
+  "summary": "11月に売り込まれたAI・半導体株の買い戻し（売られすぎからの反発）が中心。テクノロジー株から資金を引き揚げていた短期筋が買い戻しを迫られたとの見方、25日の下げの反動、年末商戦への期待も重なった。米東部13時までの短縮取引で出来高は普段の6割弱しかなく、薄商いが上げ幅を大きくした可能性がある。",
+  "reasons": [
+   {
+    "point": "売られすぎからの反発。『市場はあまりに売られすぎていたので、反発は必然だった』（Harris Financial Groupのジェイミー・コックス氏）。マイクロン+7.6%、マーベル+7.3%、半導体指数+4.7%、サンディスク約+16%。",
+    "sources": [
+     {
+      "outlet": "Reuters（investing.com転載）",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     }
+    ]
+   },
+   {
+    "point": "短期筋の買い戻し。『テクノロジー株からあまりに多くの短期資金がレバレッジを外して抜けたため、彼らは買い戻しを迫られ、来週も続きうる』（モルガン・スタンレー・インベストメント・マネジメントのアンドリュー・スリモン氏）。",
+    "sources": [
+     {
+      "outlet": "Reuters（investing.com転載）",
+      "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+     }
+    ]
+   },
+   {
+    "point": "25日に売り込まれた反動の見直し買いと、半導体株の上昇に追随した買い。年末商戦（アドビは26〜30日のネット売上を前年比7.4%増と予想）への期待で消費関連株も上昇。",
+    "sources": [
+     {
+      "outlet": "日経（NQN）",
+      "url": "https://www.nikkei.com/article/DGXZQOFL27CA70X21C26A1000000/"
+     }
+    ]
+   },
+   {
+    "point": "薄商いで値幅が出やすかった。『薄商いで、相場の上げ幅が大きくなりやすい』（インタラクティブ・ブローカーズのスティーブ・ソスニック氏）。",
+    "sources": [
+     {
+      "outlet": "日経（NQN）",
+      "url": "https://www.nikkei.com/article/DGXZQOFL27CA70X21C26A1000000/"
+     }
+    ]
+   }
+  ],
+  "volume": {
+   "nov27_us_exchanges": "109億7000万株（10.97 billion shares）",
+   "comparison": "ロイターが11/24の記事で示した直近20営業日の1日平均（全日取引）は約195億株。11/27はその約56%で、普段より4割余り少ない（比率はこの2つの数字からの計算）。参考に11/24（通常取引）は188億9000万株。",
+   "breadth": "NYSEで値上がりが値下がりの3.25倍、ナスダックで3,677銘柄上昇・1,135銘柄下落（3.24倍）",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    },
+    {
+     "outlet": "Reuters（US News転載、11/24）",
+     "url": "https://money.usnews.com/investing/news/articles/2026-11-24/wall-st-futures-dip-as-chip-stocks-cool-after-nvidia-fueled-rally"
+    }
+   ]
+  },
+  "retail_investors_view": {
+   "confirmed": false,
+   "finding": "11/27の上昇が個人投資家中心だったという見方は、5媒体の記事では確認できなかった。ロイターが名指ししたのは『短期資金（fast money）』の買い戻し。CNBCは11/23に『個人投資家は前週末（11/20）に売りに回り、押し目買いの長い流れが途切れた』と報じている（11/27より前の話）。",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052"
+    },
+    {
+     "outlet": "CNBC",
+     "url": "https://www.cnbc.com/2026/11/23/retail-investors-sold-to-end-last-week-ending-a-long-run-of-buying-the-dip.html"
+    }
+   ]
+  },
+  "caveat_for_script": "週間ではS&P500+5.6%の大反発だが、11月の月間ではS&P500とナスダックが2008年以来の悪い11月になる見通し（ロイター、27日時点）。上昇は薄商いの中でのもので、出来高が戻る今週に続くかが試金石。"
+ },
+ "followups": [
+  {
+   "promised_in": "memory/scripts/2026-11-28.md（『27日のブラックフライデーから年末商戦が本格的に始まり、全米小売業協会は売上を前年比4.2%増と予測』『オンライン消費だけで約2751億ドル』）",
+   "result": "ブラックフライデーの結果速報: アドビによるとネット消費は前年比11.1%増の131億ドルで過去最高。マスターカード・スペンディングパルスでは小売売上（自動車・ガソリン除く）+5.8%、ネット+13.4%、店舗+3.8%。アドビはサイバーマンデー（11/30）を151億ドル（+6.2%）と予想。シーズン全体（NRFの4.2%増予測、アドビの2751億ドル予想）の結果はまだ。",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328"
+    },
+    {
+     "outlet": "Bloomberg（転載）",
+     "url": "https://www.kansas.com/news/business/article318294761.html"
+    },
+    {
+     "outlet": "Adobe",
+     "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+    }
+   ]
+  },
+  {
+   "promised_in": "memory/scripts/2026-11-28.md（FOMCの結果は日本時間12月10日（木）午前4時）",
+   "result": "まだ先の予定。ロイターは12/8-9会合での利上げをほぼ完全に織り込んでいると報道、その前に12/4の雇用統計（予想+9万人、失業率4.1%）が試金石。",
+   "sources": [
+    {
+     "outlet": "Reuters（investing.com転載）",
+     "url": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+    }
+   ]
+  }
+ ],
+ "upcoming": [
+  {
+   "event": "シカゴPMI（11月）",
+   "when_jst": "11月30日（月）23:45",
+   "source": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+  },
+  {
+   "event": "ISM製造業景況指数（11月）、JOLTS求人（10月）／マーベル、オクタ、ネットアップ決算",
+   "when_jst": "12月2日（水）0:00（ISM・JOLTS）、決算は12月1日（火）米国時間",
+   "source": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+  },
+  {
+   "event": "フアンCEOの下院3委員会での非公開聴取",
+   "when_jst": "12月1日（火）米国時間",
+   "source": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+  },
+  {
+   "event": "ADP雇用統計（11月）／セールスフォース決算",
+   "when_jst": "12月2日（水）22:15（ADP）、決算は12月2日米国時間",
+   "source": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+  },
+  {
+   "event": "フアンCEOの上院銀行委員会での公開証言／ISM非製造業（11月）",
+   "when_jst": "12月3日（木）米国時間（証言の時刻は未確認）、ISMは12月4日（金）0:00",
+   "source": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+  },
+  {
+   "event": "11月の米雇用統計（予想: +9万人、失業率4.1%）",
+   "when_jst": "12月4日（金）22:30",
+   "source": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+  },
+  {
+   "event": "FOMC（12月8-9日）",
+   "when_jst": "結果は12月10日（木）午前4時",
+   "source": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+  }
+ ],
+ "market_calendar": {
+  "us_nyse": {
+   "previous_session": {
+    "date": "2026-11-27（金）",
+    "type": "短縮",
+    "close_et": "13:00",
+    "close_jst": "2026-11-28（土）03:00",
+    "reason": "感謝祭（11/26）の翌日"
+   },
+   "next_holiday_or_short": {
+    "date": "2026-12-24（木）",
+    "type": "短縮",
+    "close_et": "13:00",
+    "close_jst": "2026-12-25（金）03:00",
+    "reason": "クリスマス前日（翌12/25はクリスマスで休場）"
+   },
+   "low_volume_note": "11/27の米国取引所の出来高は109億7000万株（ロイター）。直近20営業日平均の約195億株（ロイター、11/24記事）の約56%。『薄商いで上げ幅が大きくなりやすい』との見方あり（日経）。",
+   "sources": [
+    "https://www.nyse.com/markets/hours-calendars",
+    "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+    "https://money.usnews.com/investing/news/articles/2026-11-24/wall-st-futures-dip-as-chip-stocks-cool-after-nvidia-fueled-rally",
+    "https://www.nikkei.com/article/DGXZQOFL27CA70X21C26A1000000/"
+   ]
+  },
+  "japan_tse": {
+   "previous_session": {
+    "date": "2026-11-27（金）",
+    "type": "通常",
+    "close_jst": "15:30"
+   },
+   "next_holiday_or_short": {
+    "date": "2026-12-31（木）",
+    "type": "休場",
+    "reason": "年末の休業日"
+   },
+   "sources": [
+    "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+   ]
+  }
+ },
+ "limitations": [
+  "move_causes は11/28回のファイル（同じ11/27セッション）から引き継いだもので、今回あらためて検証したのはロイターの指数・半導体・テスラ・バーテックスの数字のみ。",
+  "11/27の上昇が個人投資家中心だったという見方は、5媒体で確認できなかった（他メディアのVanda Researchなどの話は使っていない）。",
+  "出来高の『普段』の比較は、ロイターの11/24記事にある直近20営業日平均（約195億株）を使った。11/27時点の20日平均ではない。",
+  "ロイター本体（reuters.com）は使えず、investing.com・US News等の転載で確認した。Bloomberg・WSJ・日経の会員記事は本文未読（冒頭・転載のみ）。",
+  "WSJの株式ファンド資金流入の記事は本文を取得できず、数字は載せていない。",
+  "@SpaceXが否定したワシントン・ポストの記事、マスク氏のColossus 2の投稿は、5媒体での報道を確認していない。",
+  "@realDonaldTrumpのX投稿は対象時間内に0件。",
+  "日曜夜（日本時間月曜朝8時）からの米株先物の動きは、このファイルの作成時点ではまだ始まっておらず未掲載。",
+  "フアン氏の上院証言の日本時間の時刻は未確認。"
+ ]
+}
