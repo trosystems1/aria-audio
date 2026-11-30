@@ -1,0 +1,439 @@
+{
+  "generated": "2026-12-01T06:50:00+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-11-30（月）米国セッション（通常取引、11月最終営業日）",
+    "japan": "2026-12-01（火）配信回",
+    "x_window_utc": "2026-11-29T18:00:00Z〜2026-11-30T21:30:00Z",
+    "notes": "感謝祭週明け。AI関連株の買い戻しが続き3指数続伸、ただし11月は3指数とも月間マイナス。今週はフアンCEOの議会聴取（12/1非公開、12/3上院公開）と12/4雇用統計が焦点。"
+  },
+  "x_statements": [
+    {
+      "account": "@WSJ",
+      "post_url": "https://x.com/WSJ/status/2127246063190811063",
+      "time_jst": "2026-11-30T12:39:18+09:00",
+      "gist": "スペースXとテスラが、マスク氏の事業を統合する合併合意に近づいている。実現すれば史上最大の企業統合になる。",
+      "tickers": [
+        "TSLA",
+        "SpaceX"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+        "also": [
+          "https://www.nikkei.com/article/DGXZQOFL30B1D0Q6A131C2000000/"
+        ],
+        "note": "CNBC: WSJ報道で年内〜2027年初めの合併完了の可能性、テスラ・スペースXとも3%超高。日経: 株式交換による合併協議。"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2127468991258022227",
+      "time_jst": "2026-12-01T03:25:08+09:00",
+      "gist": "WSJがテスラとスペースXの統合が近いと報じ、テスラ株が上昇。",
+      "tickers": [
+        "TSLA"
+      ],
+      "news_article": {
+        "outlet": "Reuters（investing.com転載）",
+        "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+      }
+    },
+    {
+      "account": "@DarioAmodei（アンソロピックCEO本人の投稿。一人称の文面から判断）",
+      "post_url": "https://x.com/i/web/status/2127395811915145423",
+      "time_jst": "2026-11-30T22:34:21+09:00",
+      "gist": "『We Must Pace the Frontier』の続編として、AI立法の5原則を公表。AIの自己改良（RSI）に『速度制限』をかけることを含む。",
+      "tickers": [
+        "ANT",
+        "CRWD",
+        "PANW",
+        "NET"
+      ],
+      "news_article": {
+        "outlet": "Reuters（investing.com転載）",
+        "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself-5056133",
+        "also": [
+          "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html",
+          "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html"
+        ],
+        "note": "ロイター: 次期モデルの事前学習を延期、新モデルを後継開発に使う前に14日間待つ（本人推奨の60〜90日より短い）。CNBC: アンソロピック株は約16%高、AIセキュリティ懸念でサイバー株も急伸。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2127475309238686204",
+      "time_jst": "2026-12-01T03:50:14+09:00",
+      "gist": "アモデイCEOがAIの自己改良に『速度制限』をかける計画を示した。",
+      "tickers": [
+        "ANT"
+      ],
+      "news_article": {
+        "outlet": "Reuters（investing.com転載）",
+        "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself-5056133"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2127432398333722785",
+      "time_jst": "2026-12-01T00:59:44+09:00",
+      "gist": "エヌビディアが、フアンCEOの議会出席を前にAIチップの輸出管理を強化。米国外のネオクラウド事業者にチップの識別・所在を確認するFleet Intelligenceの利用を義務付け、最高コンプライアンス責任者などを新設。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+        "also": [
+          "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance",
+          "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        ]
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2127470297192210588",
+      "time_jst": "2026-12-01T03:30:19+09:00",
+      "gist": "株高と原油高で、来週のFRBに少なくとも0.25%の利上げ圧力がかかり、米国債は下落（利回り上昇）。",
+      "tickers": [
+        "TLT",
+        "^TNX"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html",
+        "note": "CNBC: 10年債利回り4.952%、2年債4.756%（5bp超上昇）。"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2127500473880006948",
+      "time_jst": "2026-12-01T05:30:14+09:00",
+      "gist": "トランプ政権が米企業に、中国のビジネス環境の『著しい悪化』を警告。新たな関税やエヌビディアを巡る緊張の中で、中国の報復を招くリスク。",
+      "tickers": [
+        "NVDA",
+        "AAPL"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg",
+        "url": "https://x.com/business/status/2127500473880006948",
+        "note": "記事本文は未確認（Bloomberg公式アカウントの投稿のみ）。"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2127515069583941887",
+      "time_jst": "2026-12-01T06:28:14+09:00",
+      "gist": "エヌビディア追及、米議会に半導体輸出規制の思惑。フアン氏が1日に証言。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html",
+        "note": "CNBC: 火曜に下院3委員会で非公開聴取、木曜に上院銀行委員会で公開証言。GTC DCの基調講演はイアン・バック氏が代行の見込み。"
+      }
+    },
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2127108500866126131",
+      "time_jst": "2026-11-30T03:32:41+09:00",
+      "gist": "スペースXのColossus 2をTVA（テネシー川流域開発公社）の50万ボルト送電網に接続、約1ギガワットの電力を追加。",
+      "tickers": [
+        "SpaceX",
+        "GOOGL"
+      ],
+      "news_article": {
+        "outlet": "Reuters（investing.com転載）",
+        "url": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241",
+        "note": "関連: マスク氏は11/28にXで『グーグルがスペースXの計算能力をさらに借りたがっている』と投稿（ロイター）。グーグルは2026年10月〜2029年6月に月9.2億ドルを支払う契約済み。"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "item": "主要3指数（11/30）",
+      "move": "ダウ+48.79ドル（+0.1%）の50,823.73、S&P500+0.65%の7,344.73、ナスダック+1.45%の24,479.21",
+      "reason": "AI関連株の買い戻しが継続（アルファベット、マイクロン、オラクル、アンソロピックなど）。生活必需品株から売ってハイテクを買うリスクオンの動き。S&P500は2日続伸。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+        },
+        {
+          "outlet": "日経（NQN）",
+          "url": "https://www.nikkei.com/article/DGXZQOFL30B1D0Q6A131C2000000/"
+        }
+      ]
+    },
+    {
+      "item": "11月の月間成績",
+      "move": "ナスダック-3.8%、S&P500-3.1%、ダウ-1.8%。3指数とも月中に一時高値から10%超下げる調整局面入り。S&P500は3か月連続安（2025年4月以来の長さ。MarketWatch）",
+      "reason": "AI関連株の乱高下（ロイター: S&P500は3月以来の大きな月間下落）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+        }
+      ]
+    },
+    {
+      "item": "アンソロピック（ANT）",
+      "move": "約16%高（CNBC）、株価は100ドル超え。前週は公開価格83ドルを割り込んでいた（ロイター）",
+      "reason": "アモデイCEOが新モデルを後継開発に使う前に14日間待つ『速度制限』計画を公表。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+        }
+      ]
+    },
+    {
+      "item": "アルファベット（GOOGL）",
+      "move": "大幅高（ロイターは『sharp gains』と表現、騰落率は5媒体の本文で未確認）",
+      "reason": "AI関連株の戻りの先頭に立った（ロイター）。前週末にマスク氏が『グーグルがスペースXの計算能力をさらに借りたい』と投稿（ロイター11/28）。",
+      "sources": [
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+        },
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex-5054241"
+        },
+        {
+          "outlet": "日経（NQN）",
+          "url": "https://www.nikkei.com/article/DGXZQOFL30B1D0Q6A131C2000000/"
+        }
+      ]
+    },
+    {
+      "item": "テスラ（TSLA）・スペースX",
+      "move": "ともに3%超高",
+      "reason": "WSJが11/29、両社が株式交換による合併に近づいており年内〜2027年初めに完了の可能性と報道。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "日経（NQN）",
+          "url": "https://www.nikkei.com/article/DGXZQOFL30B1D0Q6A131C2000000/"
+        }
+      ]
+    },
+    {
+      "item": "半導体・メモリー",
+      "move": "マイクロン約6%高、AMD約1%高、エヌビディア1%高（CNBC）。サンディスク5%高（ロイター）。フィラデルフィア半導体指数も上昇（ブロードコム高）",
+      "reason": "AI半導体の戻りが継続。エヌビディアはフアン氏の議会聴取を控えて方向感に乏しい値動き（寄り付きは安く、引けは高い）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+        },
+        {
+          "outlet": "日経（NQN）",
+          "url": "https://www.nikkei.com/article/DGXZQOFL30B1D0Q6A131C2000000/"
+        }
+      ]
+    },
+    {
+      "item": "サイバーセキュリティ株",
+      "move": "日中にパロアルト約11%高、クラウドストライク7%高、クラウドフレア約10%高、Zスケーラー7.9%高（CNBC、日中の値）",
+      "reason": "アモデイ氏が再びAI開発の減速を呼びかけ、AIのセキュリティリスクへの関心が高まった（CNBC）。9/12の同様のエッセイの翌日も両社は約13%高だった。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html"
+        }
+      ]
+    },
+    {
+      "item": "生活必需品・小売",
+      "move": "生活必需品ETF（XLP）1.7%安、ゼネラル・ミルズ、ケーシーズ4%超安、キューリグ・ドクターペッパー5%安。バス＆ボディワークス、ディックス7%超安（日中の値）",
+      "reason": "リスクオンで『安全資産』的な銘柄から資金が流出。ブラックフライデー明けで一部の実店舗小売が下落。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "米国債・原油",
+      "move": "10年債利回り4.952%、2年債4.756%（5bp超上昇）。WTI原油は11月に約21%安で2020年3月以来の大きな月間下落",
+      "reason": "市場は12/9のFOMCでの0.25%利上げを完全に織り込み（ロイター）。原油は供給過剰見通し（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-11-30.md（今週最大の関門は金曜日本時間22時30分の11月雇用統計、予想9.2万人）",
+      "result": "まだ先（12/4）。最新の予想はダウ・ジョーンズ集計で+8.6万人、失業率4.1%（CNBC）。台本の『9.2万人』と数字がずれているので注意。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-11-30.md（水曜日本時間0時にISM製造業景況指数と求人件数）",
+      "result": "まだ（米国12/1発表＝日本時間12/2 0:00）。JOLTS求人の予想は740万件（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-11-30.md（エヌビディアと対中輸出規制リスク、追加報道の有無）",
+      "result": "エヌビディアが11/30に輸出管理・安全保障のコンプライアンス強化を発表（チップ追跡の義務化、最高コンプライアンス責任者を新設）。株価は1%高。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-11-30.json の upcoming（シカゴPMI 11/30）／サイバーマンデー予想",
+      "result": "シカゴPMIは57.4（予想54.2、前回55.3）で3か月連続の拡大（MNI発表、5媒体では未確認）。アドビはサイバーマンデーのネット消費予想を前年比7〜10%増に引き上げ（ロイター）。実績は未発表。",
+      "sources": [
+        {
+          "outlet": "MNI（発表元）",
+          "url": "https://mondovisione.com/media-and-resources/news/mni-indicators-chicago-business-barometer-expanded-to-574-in-november-2026-20261130/"
+        },
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+        },
+        {
+          "outlet": "Reuters（investing.com転載）",
+          "url": "https://www.investing.com/news/economic-indicators/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-5056019"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-11-30.md（先週1週間でS&P500 1.70%高、ナスダック1.05%高、ダウ3.42%高）",
+      "result": "要注意: CNBCの報道では先週はナスダック約7%高、ダウ・S&P500は5%超高（ダウは2022年10月以来、S&P500は2025年4月以来の大きさ）。11/30台本の週間騰落率は報道と大きく食い違う。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "event": "フアンCEOの下院3委員会での非公開聴取",
+      "when_jst": "12月1日（火）23:00（米東部9:00）",
+      "source": "https://foreignaffairs.house.gov/news/press-releases/media-advisory-jensen-huang-to-appear-before-house-foreign-affairs-and-select-committee-on-ccp"
+    },
+    {
+      "event": "ISM製造業景況指数（11月）、JOLTS求人（10月、予想740万件）",
+      "when_jst": "12月2日（水）0:00",
+      "source": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+    },
+    {
+      "event": "フアンCEOの上院銀行委員会での公開証言",
+      "when_jst": "12月3日（木）米国時間（時刻未確認）",
+      "source": "https://www.cnbc.com/2026/11/30/tech-on-a-tear-but-nvidia-ceo-testimony-looms-over-the-ai-trade.html"
+    },
+    {
+      "event": "11月の米雇用統計（予想+8.6万人、失業率4.1%）",
+      "when_jst": "12月4日（金）22:30",
+      "source": "https://www.cnbc.com/2026/11/30/us-treasurys-bonds-yields.html"
+    },
+    {
+      "event": "FOMC（12月8-9日）、0.25%利上げを完全に織り込み",
+      "when_jst": "結果は12月10日（木）午前4時",
+      "source": "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-11-30（月）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-01（火）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25はクリスマスで休場）"
+      },
+      "low_volume_note": null,
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-11-30（月）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "limitations": [
+    "個別株の終値は5媒体の本文で確認できなかったため、騰落率のみ記載（investing.comの相場表ではANT 106.45ドル+15.86%、GOOGL 295.16ドル+7.35%、TSLA 413.73ドル+3.43%、MU 690.46ドル+6.73%、NVDA 152.55ドル+1.37%だが、取得時点の表示で5媒体の数字ではない）。",
+    "アルファベットの騰落率と上昇理由（Gemini 4 Neonの利用記録など）は5媒体の本文では確認できず（他媒体の報道のみ）。",
+    "サイバー株・生活必需品株の騰落率はCNBCの日中の値で、終値ではない。",
+    "シカゴPMIはMNIの発表で確認、5媒体の記事では未確認。",
+    "@business の対中警告ポストは記事本文を読めておらず、要旨は投稿文のみ。",
+    "日経のNY株終値記事（NYダウ小幅続伸、48ドル高）は本文未取得。指数の数字はCNBC・日経マーケットデータで確認。",
+    "11/30の取引は通常取引で、出来高の特記事項は報道で確認できず。",
+    "market_calendar の次回休場・短縮日は前回ファイルを引き継ぎ、今回あらためて公式ページは開いていない。"
+  ]
+}
