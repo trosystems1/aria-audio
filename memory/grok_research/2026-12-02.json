@@ -1,0 +1,430 @@
+{
+  "generated": "2026-12-02T06:27:25+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-01（火）米国セッション（通常取引、12月最初の営業日）",
+    "japan": "2026-12-02（水）配信回",
+    "x_window_utc": "2026-11-30T21:00:00Z〜2026-12-01T21:20:00Z",
+    "notes": "AI関連株の買い戻しが続き3指数そろって上昇、S&P500は3日続伸で約2週間ぶり高値（ロイター）。フアンCEOが下院で非公開聴取に臨み『機密を渡したとは思わない』と説明。トランプ氏は証言を『とても誠実』と評価。原油は中東の船舶攻撃で約5%高、米10年債利回りは5%台に再上昇。"
+  },
+  "x_statements": [
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2127836416918815019",
+      "time_jst": "2026-12-02T03:45:09+09:00",
+      "gist": "トランプ大統領がフアンCEOの非公開証言を称賛し、議会は公聴会の後、フアン氏を仕事に戻らせるべきだと呼びかけた。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg",
+        "url": "https://news.bloomberglaw.com/social-justice/trump-urges-congress-to-allow-huang-to-get-back-to-business",
+        "also": [
+          "https://www.bloomberg.com/news/videos/2026-12-01/trump-says-huang-gave-very-truthful-statement-video"
+        ],
+        "note": "トランプ氏は『とても誠実な発言に聞こえた』と述べた（Bloomberg動画・AFP）。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2127852792123359273",
+      "time_jst": "2026-12-02T04:50:13+09:00",
+      "gist": "フアンCEOは、アリス・ファン氏が中国のスパイだとはやり取りの間は思っていなかったと述べた。エヌビディアは輸出規制を順守してきたとの立場。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+        "note": "5ページの冒頭声明で『機密情報を渡したことはないと信じる』『メガスピードが中国にチップを横流ししたとは認識していない』と説明。株価は約3%高で維持。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2127860350896709926",
+      "time_jst": "2026-12-02T05:20:16+09:00",
+      "gist": "エヌビディアのクレスCFOが、輸出規制強化や経営の混乱があっても成長計画は損なわれていないと発言。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+      }
+    },
+    {
+      "account": "@nvidia",
+      "post_url": "https://x.com/nvidia/status/2127847797278048618",
+      "time_jst": "2026-12-02T04:30:23+09:00",
+      "gist": "GTCワシントンDCで『顧客はすでにVera Rubinを自社の顧客に提供し、生産中』と発信。宇宙データセンター向けスーパーコンピューターも発表。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://x.com/Reuters/status/2127836418789531911",
+        "note": "ロイター見出し『議員の追及の中、宇宙データセンター向けスパコンを発表』（記事本文は未取得）。CNBCは寄り前にNemotron 4などオープンモデル発表で約4%高と報道。",
+        "also": [
+          "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        ]
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2127814350807486857",
+      "time_jst": "2026-12-02T02:17:28+09:00",
+      "gist": "『製造業が戻ってきた。ガソリン価格は急落、消費も所得も増えている』と景気の強さをアピール（ISM発表の日）。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+        "note": "ISM製造業景況指数は55.4で拡大が続く（11か月連続）。ロイターは約4年ぶり高水準近辺と報道。"
+      }
+    },
+    {
+      "account": "@federalreserve",
+      "post_url": "https://x.com/federalreserve/status/2127780107448435054",
+      "time_jst": "2026-12-02T00:01:24+09:00",
+      "gist": "ボウマン副議長（銀行監督担当）が議会で監督・規制について証言。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "Federal Reserve（公式）",
+        "url": "https://www.federalreserve.gov/newsevents/testimony.htm",
+        "note": "証言内容の報道は5媒体で未確認。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2127830178130764229",
+      "time_jst": "2026-12-02T03:20:22+09:00",
+      "gist": "ウォール街の証券各社は、インフレが続くためFRBが2027年に利上げすると予想。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html",
+        "note": "ロイター市況記事: 来週のFOMCでの利上げをほぼ完全に織り込み。"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2127864093448995228",
+      "time_jst": "2026-12-02T05:35:08+09:00",
+      "gist": "バンク・オブ・アメリカのサビタ・スブラマニアン氏が、主要ストラテジストの中で最も低い2027年末のS&P500目標を設定。",
+      "tickers": [
+        "SPX"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg",
+        "url": "https://x.com/business/status/2127864093448995228",
+        "note": "目標値の数字は記事本文未確認のため書かない。"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2127872908018012222",
+      "time_jst": "2026-12-02T06:10:09+09:00",
+      "gist": "月末要因が和らいだ後も米国の短期資金調達コストが高止まり。FRBが早ければ今月にも短期国債の購入を再開する根拠が強まっている。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "Bloomberg",
+        "url": "https://x.com/business/status/2127872908018012222"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "item": "主要3指数（12/1）",
+      "move": "S&P500 +0.81%の7,404.20、ナスダック +1.31%の24,800.05、ダウ +111.60ドル（+0.22%）の50,935.33",
+      "reason": "AI関連株の買い戻しが続き12月を高く始めた。S&P500は3日続伸で約2週間ぶり高値。11業種中6業種が上昇し、資本財（+1.76%）、情報技術（+1.66%）がけん引。フィラデルフィア半導体指数は+4.7%。11月はS&P500が3.1%安と2008年以来最悪の11月だった（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（StreetInsider転載）",
+          "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+        }
+      ]
+    },
+    {
+      "item": "エヌビディア（NVDA）",
+      "move": "+2.8%（ロイター）。10月の最高値からの下落率は約34%に縮小",
+      "reason": "トランプ氏が政府による同社株取得の案を口にしたとのSemafor報道、フアンCEOの冒頭声明、クレスCFOの『成長計画は不変』発言。寄り前はNemotron 4などのオープンモデル発表も材料。",
+      "sources": [
+        {
+          "outlet": "Reuters（StreetInsider転載）",
+          "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "AMD・ブロードコム・マイクロン・パランティア",
+      "move": "AMD +8%、ブロードコム +5%、マイクロン 約+6%、パランティア +7%、メタ +2%（いずれも概数、CNBC）",
+      "reason": "エヌビディアにつれてAI関連が全面高。ネオクラウドのネビウス+11%、コアウィーブ+8%（日中、CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "アンソロピック（ANT）",
+      "move": "+4%超の110.76ドル、4日続伸（ロイター）。日中に112.34ドルの高値（CNBC）",
+      "reason": "AI株の回復。一時83ドルの公開価格を割り込んだ後、急回復。オプション取引も活発。",
+      "sources": [
+        {
+          "outlet": "Reuters（StreetInsider転載）",
+          "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "ブルーム・エナジー（BE）",
+      "move": "+18%（ロイター）",
+      "reason": "スペースXがテキサスの拠点のスーパーコンピューター施設の電源に同社の燃料電池を使う（容量約4.3ギガワット）とのブルームバーグ報道。シティは目標284ドル、RBCは335ドル。受注は未確定。",
+      "sources": [
+        {
+          "outlet": "Reuters（StreetInsider転載）",
+          "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "セレブラス（CBRS）・Hut 8",
+      "move": "セレブラス +17%（ロイター。CNBCは19%超）、Hut 8 +15.2%",
+      "reason": "セレブラスはエヌビディアと推論分野で複数年の提携。Hut 8はフロンティアAIモデル開発企業と72億ドルのリース契約。",
+      "sources": [
+        {
+          "outlet": "Reuters（StreetInsider転載）",
+          "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "アマゾン（AMZN）",
+      "move": "+1.45%（ロイター）",
+      "reason": "130億ドルの転換社債の私募を発表。新しいAIモデルとAI向けチップも公表。",
+      "sources": [
+        {
+          "outlet": "Reuters（StreetInsider転載）",
+          "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+        },
+        {
+          "outlet": "Amazon（公式）",
+          "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-proposed-offering-of-13-billion-convertible-senior-notes"
+        }
+      ]
+    },
+    {
+      "item": "暗号資産関連（COIN、MSTR、HOOD）",
+      "move": "ビットコイン約4%高で6万ドル台回復。ストラテジー約+7〜8%、コインベース+6〜7%（CNBC）。ロビンフッドは寄り前+7%",
+      "reason": "週末のトランプ氏関連の暗号資産急落の影響が限定的との見方。ロビンフッドは1月から株・ETFの週末取引を始めるとのWSJ報道。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "カーディナル・ヘルス（CAH）・病院株",
+      "move": "カーディナル -4.8%、ユニバーサル・ヘルス、センテン -5%超、HCA -4%超（日中、CNBC）",
+      "reason": "カーディナル経営陣が今年度残りの利益成長が鈍ると示唆。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "原油・米国債",
+      "move": "WTI +4.87%の86.41ドル、ブレント +4.81%の94.79ドル。米10年債利回り5.06%（13bp超上昇）",
+      "reason": "中東での船舶攻撃。株への資金回帰で債券売り。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "マーベル（MRVL、引け後）",
+      "move": "通常取引は+5.5%（日中、CNBC）。引け後に決算: 売上高31.55億ドル、調整後EPS1.11ドル、10-12月期売上見通し39億ドル（市場予想37.3億ドル）",
+      "reason": "予想を上回る決算・見通しだが、時間外では約4%安との報道（Investing.com、5媒体では未確認）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "outlet": "Marvell（Business Wire、公式発表）",
+          "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction"
+        }
+      ]
+    },
+    {
+      "item": "日経平均（12/1）",
+      "move": "285円高の6万355円85銭、4日続伸",
+      "reason": "日経新聞の大引け記事で確認（理由の詳細は本文未取得）。",
+      "sources": [
+        {
+          "outlet": "日経",
+          "url": "https://www.nikkei.com/article/DGXZQOFL0157R0R01C26A2000000/"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-01.md（明日の配信ではセールスフォースの決算結果をお伝えします）",
+      "result": "注意: セールスフォースの決算発表は12月2日（米国）の引け後＝日本時間12月3日朝で、今日の配信には間に合わない。会社の公式発表で日付を確認。CNBCは決算前にオプションに異例の動きと報道。",
+      "sources": [
+        {
+          "outlet": "Salesforce（公式）",
+          "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-01.json upcoming（ISM製造業、JOLTS求人 予想740万件）",
+      "result": "ISM製造業景況指数は55.4（10月55.5）で11か月連続の拡大。JOLTS求人は774万件（予想740万件）で2024年5月以来の高水準。一方、採用は536万件に減少、自発的離職率は2.1%に低下。10月の建設支出は+1.7%。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-01.json upcoming（フアンCEOの下院非公開聴取）",
+      "result": "実施。冒頭声明で輸出規制の順守と、アリス・ファン氏をスパイと思っていなかったことを説明。トランプ氏は『とても誠実』と評価し、ホワイトハウス当局者は行政特権の主張を指示していないと説明（ブルームバーグ）。木曜に上院銀行委員会で公開公聴会（ウォーレン議員が民主党筆頭）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://x.com/business/status/2127846478345347341"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://x.com/Reuters/status/2127792379407040940"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-01.md（12月10日4時にFOMC結果）",
+      "result": "まだ先。トレーダーは来週の会合での利上げをほぼ完全に織り込んでいる（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（StreetInsider転載）",
+          "url": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "event": "セールスフォース決算（8-10月期）",
+      "when_jst": "12月3日（木）朝（米12/2引け後、電話会見は米東部17:00＝日本時間7:00）",
+      "source": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/"
+    },
+    {
+      "event": "フアンCEOの上院銀行委員会での公開公聴会",
+      "when_jst": "12月3日（木）米国時間（日本時間4日、時刻未確認）",
+      "source": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+    },
+    {
+      "event": "11月の米雇用統計",
+      "when_jst": "12月4日（金）22:30",
+      "source": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+    },
+    {
+      "event": "FOMC（12月8-9日）",
+      "when_jst": "結果は12月10日（木）4:00",
+      "source": "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-01（火）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-02（水）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25はクリスマスで休場）"
+      },
+      "low_volume_note": "短縮・休場の前後ではない通常取引日。参考: 出来高は188億株で、過去20営業日平均の201億株を下回りやや薄商い（ロイター）。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars",
+        "https://www.streetinsider.com/General+News/Wall+St+climbs+to+two-week+highs+as+bruised+AI+trade+steadies/27416694.html"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-01（火）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "limitations": [
+    "ロイター記事は直接取得できず、StreetInsiderの転載で確認した。",
+    "テスラの終値424.46ドル（+2.59%）とスペースX合併の続報は Yahoo Finance など5媒体以外でしか確認できず、move_causes に入れていない。",
+    "マーベルの時間外の値動き（約4%安）は Investing.com のみで、5媒体では未確認。",
+    "トランプ大統領本人のX/Truth Social投稿は確認できず、ブルームバーグの投稿と記事で代用した。@elonmusk には市場関連の発言が見当たらなかった。",
+    "日経平均12/1の上昇理由は日経記事の本文を取得できず未記載。",
+    "NYSE・JPXの休場カレンダーは前回までの確認内容を引き継いだ（今回ページを再取得していない）。",
+    "BofAの2027年末S&P500目標の具体的な数字は未確認。"
+  ]
+}
