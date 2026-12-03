@@ -1,0 +1,418 @@
+{
+  "generated": "2026-12-04T06:40:00+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-03（木）米国セッション（通常取引）",
+    "japan": "2026-12-04（金）配信回",
+    "x_window_utc": "2026-12-02T21:00:00Z〜2026-12-03T21:30:00Z",
+    "notes": "3指数まちまち（ダウは7連騰でストップ、S&P500・ナスダック小幅高）。大手テック各社の『耐量子暗号へ移行を』共同声明でサイバー株が急騰、ビットコインは一時約14%安の5万0861ドル（2024年8月以来の安値）。フアンCEOが上院銀行委で初の公開証言、エヌビディア−0.8%。一方で半導体指数SOXは+3.9%。ドル円は160円台後半で横ばい、日米財務相がオンライン会談で『高い警戒感で連携』を確認。新規失業保険申請は約57年半ぶり低水準、ISM非製造業は55.8と上振れ。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "1日の値幅は小さい（約0.1円）が、160円超えの円安水準が続き、日米財務相会談で介入警戒が一段と強まったため",
+    "usdjpy_now": "160.73円（NY終盤、ロイター。前日比0.06%安）。NY午後3時は160.76/160.80円",
+    "change_vs_prev_day": "約0.10円の円高（前日NY午後5時160.82/160.84円 → 160.73円、ロイター）",
+    "session_high": "160.96円（NY市場の高値、ロイター）",
+    "session_low": "160.20円（NY市場の安値、ロイター）。NY始値160.38円",
+    "milestones": [
+      "160円台を維持（12/2に約4カ月ぶり高値161.47円を付けた後、やや反落）",
+      "1円以上の変動はなし"
+    ],
+    "reasons": [
+      "来週のFOMCで25bp利上げを完全に織り込み（50bpは4.5%、CME FedWatch）。ドル指数は一時105.10と2025年3月以来の高値（ロイター）",
+      "ビットコイン急落でリスク回避のドル買い（ロイター）",
+      "一方で日米財務相会談を受けた介入警戒が上値を抑えた（ロイター）",
+      "東京市場ではオプションのリスクリバーサルが縮小し、円高より円安への備えに傾く動きも（ロイター東京 12/3午後3時）"
+    ],
+    "authorities": [
+      "片山財務相とベッセント財務長官が12/3（木）23:00（日本時間）からオンライン会談。為替を含む市場動向に高い警戒感を持ち、日米協調介入時の共同声明に沿って緊密に連携することで一致（財務省公式）",
+      "ベッセント長官もXで会談を報告（@SecScottBessent、23:56 JST）",
+      "介入の公式発表はなし（確認範囲で）"
+    ],
+    "sources": [
+      {
+        "outlet": "Reuters（NY外為、Infoseek転載）",
+        "url": "https://news.infoseek.co.jp/article/03reutersJAPAN_KBN3X82RB/"
+      },
+      {
+        "outlet": "財務省（公式）",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
+      },
+      {
+        "outlet": "Reuters（東京午後3時、dメニュー転載）",
+        "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261203084"
+      },
+      {
+        "outlet": "Reuters（Investing.com転載）",
+        "url": "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977"
+      },
+      {
+        "outlet": "日経",
+        "url": "https://x.com/nikkei/status/2128512303276462160"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@SecScottBessent（ベッセント米財務長官）",
+      "post_url": "https://x.com/SecScottBessent/status/2128503766714380585",
+      "time_jst": "2026-12-03T23:56:58+09:00",
+      "gist": "片山財務相と生産的な電話会談を行い、日米同盟の強さと地域の経済・安全保障上の利益を推進する共通の決意を再確認したと投稿。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "財務省（公式）",
+        "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html",
+        "note": "日本側発表は『為替を含む市場動向に高い警戒感で緊密連携』。ロイターも報道（Infoseek転載 https://news.infoseek.co.jp/article/03reutersJAPAN_KBN3X82RB/）。"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2128512303276462160",
+      "time_jst": "2026-12-04T00:30:53+09:00",
+      "gist": "片山財務相、為替動向『高い警戒感で日米連携』 ベッセント氏と協議。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "Reuters（NY外為、Infoseek転載）",
+        "url": "https://news.infoseek.co.jp/article/03reutersJAPAN_KBN3X82RB/",
+        "note": "ドル円は会談後も160円台後半で推移。"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2128531843163316535",
+      "time_jst": "2026-12-04T01:48:32+09:00",
+      "gist": "（トランプ大統領の発言を引用）エヌビディアと経営陣への調査は厳しく簡潔であるべきだが、重要なことが見つからなければフアン氏は仕事を続けさせるべきだ。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+        "note": "フアン氏は上院銀行委で約3時間半の公開証言。議員は超党派で追及し調査拡大の構え。ラトニック商務長官は12/17に証言予定（CNBC）。"
+      }
+    },
+    {
+      "account": "@AnthropicAI",
+      "post_url": "https://x.com/AnthropicAI/status/2128328091781226844",
+      "time_jst": "2026-12-03T12:18:54+09:00",
+      "gist": "アマゾン、アンソロピック、アップル、クラウドフレア、グーグル、マイクロソフト、オープンAI、オラクルの共同声明：米政府の指針を支持し、NISTの耐量子暗号（PQC）への移行をできるだけ早く進めるよう呼びかけ。",
+      "tickers": [
+        "AMZN",
+        "AAPL",
+        "GOOGL",
+        "MSFT",
+        "ORCL",
+        "NET",
+        "PANW",
+        "CRWD",
+        "COIN",
+        "MSTR"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com転載）",
+        "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+        "note": "この呼びかけでビットコインが一時約14%急落、サイバーセキュリティ株は急騰（ロイター）。@sundarpichai（グーグルCEO）も支持を投稿 https://x.com/sundarpichai/status/2128331825252823318"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2128598269672513661",
+      "time_jst": "2026-12-04T06:12:29+09:00",
+      "gist": "トランプ大統領、来週のFOMCを前にウォーシュFRB議長から電話を受けたと発言。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+        "note": "ロイターは『ウォーシュ議長が米経済の強さについて話した、大統領は利下げすべきと主張』と報道（https://www.investing.com/news/economy-news/trump-says-usshould-lower-interest-rates-spoke-with-fed-chairwarsh-5065314）。記事本文は未精読。"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2128514946572955737",
+      "time_jst": "2026-12-04T00:41:23+09:00",
+      "gist": "大統領の経済政策は機能している、新規失業保険申請は急減し労働市場は強いと投稿。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "Reuters（Investing.com転載）",
+        "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
+        "note": "11/28終了週の新規失業保険申請は前週比1万件減の18.1万件、1969年5月以来の低水準（ロイター）。"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2128563954527924289",
+      "time_jst": "2026-12-04T03:56:08+09:00",
+      "gist": "トランプ大統領が許認可改革を柱とする『超党派アメリカ・アフォーダビリティ＆雇用法』に署名。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "（5媒体で未確認）",
+        "url": "https://x.com/WhiteHouse/status/2128563954527924289",
+        "note": "法案の中身・市場への影響は報道記事で確認していない。使う場合は要確認。"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2128600219629580501",
+      "time_jst": "2026-12-04T06:20:14+09:00",
+      "gist": "セイラー氏のストラテジー社が今回のビットコイン急落で苦境に、関連する投資商品にも損失が拡大。",
+      "tickers": [
+        "MSTR"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com転載）",
+        "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926",
+        "note": "ストラテジー株は15%超下落、コインベースは約10%安（ロイター）。"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "item": "主要3指数（12/3）",
+      "move": "ダウ −100.45ドル（−0.20%）の51,156.87、S&P500 +0.06%の7,405.98、ナスダック +0.34%の24,773.02（ロイター）",
+      "reason": "フアンCEOの公聴会を見ながら方向感に欠ける展開。S&P500は序盤に一時0.8%安から切り返した（AP）。ダウの連騰は7日で止まった（RTTNews）。米取引所の出来高は206億株で過去20日平均の201億株をやや上回った（ロイター）。S&P500の予想PERは約17倍と2023年以来の低さ（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        },
+        {
+          "outlet": "AP（参考）",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407"
+        }
+      ]
+    },
+    {
+      "item": "サイバーセキュリティ株（PANW、CRWD、ZS、OKTA、FFIV）",
+      "move": "パロアルト、クラウドストライク、ゼットスケーラーがいずれも13%超高（ロイター）。オクタは15%超高で52週高値、F5は18%高（CNBC）",
+      "reason": "大手テック各社と米政府が耐量子暗号への早期移行を異例の呼びかけ。暗号化への不安からセキュリティ需要の思惑。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "暗号資産関連（ビットコイン、MSTR、COIN）",
+      "move": "ビットコインは一時約14%安の5万0861ドル（2024年8月以来の安値）、暗号資産の時価総額は2兆ドル割れ。ストラテジー15%超安、コインベース約10%安（ロイター）",
+      "reason": "耐量子暗号の呼びかけで、暗号技術に支えられた業界への不安が拡大。24時間で18.6億ドルのポジションが清算（CoinGlass、ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        }
+      ]
+    },
+    {
+      "item": "エヌビディア（NVDA）と半導体",
+      "move": "エヌビディア −0.8%。一方でフィラデルフィア半導体指数（SOX）+3.9%、AMDとマイクロンはともに5%超高（ロイター）",
+      "reason": "フアンCEOが初の公開議会証言。中国人スパイとされる女性との関係や、チップの中国流出について超党派で厳しく追及された（ロイター、CNBC）。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "大型テック（AAPL、META、MSFT）",
+      "move": "アップル −1.2%、メタ −2.9%、マイクロソフト −2%（ロイター）",
+      "reason": "ロイターは個別の理由を明記せず（暗号化不安が広がる中での下落）。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        }
+      ]
+    },
+    {
+      "item": "セールスフォース（CRM）",
+      "move": "約−5%（ロイター）",
+      "reason": "11-1月期の売上高見通しが予想を下回り、AIによる成長回復への期待が後退。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        }
+      ]
+    },
+    {
+      "item": "バイオジェン（BIIB）",
+      "move": "+19%（ロイター）。CNBCは日中に15%高と報道",
+      "reason": "開発中のループス治療薬（litifilimab）の後期試験で主要目標を達成（皮膚型）。全身型の2試験は未達（CNBC）。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "ホーメル・フーズ（HRL）",
+      "move": "約−14%（CNBC）",
+      "reason": "来期の利益見通しが市場予想を大きく下回り、8-10月期決算も未達。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "時間外：ビーバ・システムズ（VEEV）",
+      "move": "時間外で約−8%（CNBC）",
+      "reason": "11-1月期の利益見通しが予想をわずかに下回った。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "米経済指標",
+      "move": "新規失業保険申請18.1万件（1969年5月以来の低水準）。ISM非製造業景況指数55.8（前月54.5）",
+      "reason": "強い指標でFRB利上げ観測を補強。1月の追加利上げ確率は70%超（CME FedWatch、ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
+        },
+        {
+          "outlet": "ISM（公式、PR Newswire）",
+          "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-03.md（今夜0時 ISMサービス業景況指数、前回54.5・予想54.6）",
+      "result": "55.8と予想を上回り拡大ペースが加速。新規受注61.9（前月55.9）、雇用は48.9と縮小に転じた（ISM公式）。ロイターは『受注が約5年ぶりの高水準近く』と報道。",
+      "sources": [
+        {
+          "outlet": "ISM（公式、PR Newswire）",
+          "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/us-services-sector-activity-rises-in-november-as-orders-jump-to-near-fiveyear-high-5064910"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-03.md（明日夜10時半 雇用統計、前回16.5万人・予想9.2万人）",
+      "result": "今夜（12/4 22:30 JST）発表予定でまだ結果なし。前哨戦の新規失業保険申請は18.1万件と約57年半ぶり低水準。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-03.json（片山・ベッセント会談 12/3 23:00、フアン氏の上院証言 12/3）",
+      "result": "財務相会談は予定通り実施し『高い警戒感で連携』で一致（財務省）。フアン氏の公開証言も実施、エヌビディアは−0.8%（ロイター）。セールスフォースは時間外の約10%安から、通常取引では約5%安で引けた（ロイター）。",
+      "sources": [
+        {
+          "outlet": "財務省（公式）",
+          "url": "https://www.mof.go.jp/english/policy/international_policy/convention/bilateral_meetings_between_finance_ministers/20261203171450.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "event": "米11月雇用統計",
+      "time_jst": "2026-12-04（金）22:30",
+      "note": "前回16.5万人、予想9.2万人（前日台本の数字）"
+    },
+    {
+      "event": "FOMC（来週）",
+      "note": "25bp利上げを完全に織り込み（CME FedWatch、ロイター）。正確な日程は今回未確認"
+    },
+    {
+      "event": "ラトニック商務長官の上院銀行委証言",
+      "time_jst": "2026-12-17（米国時間）",
+      "note": "CNBC"
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-03（木）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-04（金）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25はクリスマスで休場）"
+      },
+      "low_volume_note": "短縮・休場の前後ではない通常取引日。出来高は206億株で20日平均201億株をやや上回った（ロイター）。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-03（木）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_1203": "6日続伸、977.17円高（+1.61%）の61,609.90円（日経）",
+    "source": {
+      "outlet": "日経",
+      "url": "https://www.nikkei.com/article/DGXZQOFL035JB0T01C26A2000000/"
+    }
+  },
+  "limitations": [
+    "ロイター記事は原文サイトではなくInvesting.com・Infoseek・dメニューの転載で確認した。",
+    "ドル円のNY高値160.96円・安値160.20円の時刻（日本時間）は未確認。",
+    "@realDonaldTrump本人の窓内投稿は検索で見つからず、ホワイトハウス公式の引用で代替した。",
+    "トランプ大統領とウォーシュ議長の電話はCNBC見出しとロイター検索要約のみで、記事本文は精読していない。",
+    "『超党派アメリカ・アフォーダビリティ＆雇用法』は5媒体の記事で中身を確認していない。",
+    "@elonmusk の投稿は『テスラ株主総会が進行中』の1件のみで、報道で裏付けできず採用しなかった。",
+    "アップル・メタ・マイクロソフト下落の個別理由はロイターに明記がなかった。",
+    "NYSE・JPXの休場カレンダーは前回までの確認内容を引き継いだ（今回ページは再取得していない）。",
+    "日経平均（12/3）の数字は日経記事の見出しと検索要約で確認、本文は未取得。"
+  ]
+}
