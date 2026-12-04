@@ -1,0 +1,532 @@
+{
+  "generated": "2026-12-05T06:32:06+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-04（金）米国セッション（通常取引）",
+    "japan": "2026-12-05（土）配信回",
+    "x_window_utc": "2026-12-03T21:30:00Z〜2026-12-04T21:15:00Z",
+    "notes": "11月雇用統計の発表日（BLS公式日程どおり12/4 8:30ET＝22:30JST）。非農業部門雇用者数は予想外の6000人減（予想8.6万〜9万人増）、失業率は4.0%に低下。来週FOMCの25bp利上げ観測は維持、50bp観測はほぼ消滅、2027年の利上げ織り込みは3回→2回に後退（ロイター）。一方、株は『エヌビディアが四半期報告書（10-Q）提出を延期へ』（Semafor報道）と『オープンAIの売上が社内目標を約2割下回る』（WSJ報道）でAI株が急落。ダウ−0.77%、S&P500−1.47%、ナスダック−2.37%。エヌビディア−7.81%、AMD−8.01%、ブロードコム−7.89%。10年債利回りは約5.0%に低下。ドル円は160.68円（−0.12%）、NY安値160.40円で160円台を維持。ビットコインは2年ぶりに5万ドル割れ。トランプ大統領はアリゾナでTSMC新工場の起工式に出席、TSMCは対米投資を1000億ドル積み増し。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "1日の値幅は約0.7円で1円未満だが、雇用統計直後に161円台から160.40円まで急落（約0.6円）し、介入の目安とされる160円の節目に接近。それでも160円台を維持し、片山財務相が『果断な措置』と発言した後の介入警戒が続くため",
+    "usdjpy_now": "160.68円（NY終盤、ロイター。前日比0.12%安）。NY午後3時は160.66/160.70円",
+    "change_vs_prev_day": "約0.2円の円高（ロイター：0.12%安。前日NY終盤160.73円 → 160.68円では約0.05円、時事の前日NY午後5時160.84〜94円比では午前9時時点で34銭の円高）",
+    "session_high": "161.08円（NY市場の高値、ロイター）。NY始値161.05円",
+    "session_low": "160.40円（NY市場の安値、ロイター）。雇用統計直後の2026-12-04 22:31 JST頃に一時160.41円近辺（フィリップ証券FXヘッドライン）、時事も『161円前後から一気に160円40銭近辺』と報道",
+    "milestones": [
+      "160円台を維持（NY安値160.40円。ロイターは『介入の可能性が意識される160円は引き続き上回っている』）",
+      "1日1円以上の変動はなし（NY高値161.08円−安値160.40円＝0.68円）",
+      "ドル指数は104.91（−0.17%）、7営業日ぶり反落だが週間では6週連続上昇（約2年ぶりの長期連騰、ロイター）"
+    ],
+    "reasons": [
+      "11月雇用統計の下振れで2027年の米利上げ観測が後退し、ドル売り（ロイター）",
+      "米10年債利回りは約7bp低下の5.002%（ロイター）／6bp低下の5.016%（CNBC）。ただ時事は『10年債利回りが依然5%台を保ち、円は上げ渋り』と報道",
+      "日米財務相会談（12/3）を受けた介入警戒が継続。ロイターは市場が再度の円買い介入に身構えていると報道",
+      "日銀は来年インフレ圧力が強まると予想し、市場予想を上回る追加利上げの可能性も（日銀の考えに詳しい関係者、ロイター）"
+    ],
+    "authorities": [
+      "片山財務相は12/3のベッセント長官との会談後、7月末の協調介入後の声明を確認したうえで、一方的な円安進行には『果断な措置を取る』と記者団に発言（ロイター）",
+      "12/4（金）の片山財務相の閣議後会見（財務省公式の概要）では為替についての質疑はなかった",
+      "介入の公式発表はなし。財務省の月次公表では10/29〜11/26の為替介入額は0円（財務省公式）。11/27以降分は12月末公表予定のため未確認"
+    ],
+    "sources": [
+      {
+        "outlet": "Reuters（NY外為、ニューズウィーク日本版転載）",
+        "url": "https://www.newsweekjapan.jp/articles/-/342340"
+      },
+      {
+        "outlet": "Reuters（Investing.com転載）",
+        "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+      },
+      {
+        "outlet": "時事通信（NY外為、4日朝）",
+        "url": "https://www.jiji.com/jc/market?g=exchange&p=nyc"
+      },
+      {
+        "outlet": "フィリップ証券（FXヘッドライン、参考）",
+        "url": "https://www.phillip.co.jp/fx/fxnews_headline.php"
+      },
+      {
+        "outlet": "財務省（公式）",
+        "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html"
+      },
+      {
+        "outlet": "財務省（大臣会見概要 12/4）",
+        "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html"
+      },
+      {
+        "outlet": "Reuters（スペイン語版、La Nación転載）",
+        "url": "https://www.lanacion.com.ar/agencias/rendimientos-bonos-eeuu-caen-por-desplome-de-acciones-tecnologicas-y-debil-dato-de-empleo-nid04122026/"
+      },
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@BLS_gov（米労働統計局）",
+      "post_url": "https://x.com/BLS_gov/status/2128844604212449700",
+      "time_jst": "2026-12-04T22:31:20+09:00",
+      "gist": "11月の非農業部門雇用者数は−6000人でほぼ横ばい、失業率は4.0%でほとんど変化なしと公表。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+        "note": "予想8.6万人増（ダウ・ジョーンズ）に反して減少。10月は14.4万人に下方修正、9月は3000人増に。3カ月平均4.7万人。平均時給は前月比+0.2%・前年比+3.0%。ロイター調査の予想は9万人増。"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2128855322638827786",
+      "time_jst": "2026-12-04T23:13:55+09:00",
+      "gist": "雇用統計の発表後に『米経済は絶好調』と投稿（個人所得・投資が過去最高、製造業の成長などを列挙）。雇用者数の減少には触れず。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "Reuters（dメニュー転載）",
+        "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261205005",
+        "note": "ロイターは雇用統計を『レジャー・接客業など幅広い業種で雇用が減少し、労働市場の勢いが鈍化』と報道。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2128875726115922375",
+      "time_jst": "2026-12-05T00:35:00+09:00",
+      "gist": "トランプ大統領、エヌビディアがフアンCEOを失うのは個人的に望まないが、公聴会で追及した共和党議員には思うように質問するよう伝えたと発言。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com転載）",
+        "url": "https://www.investing.com/news/economy-news/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang-5067465",
+        "note": "記事本文は未精読（見出しと検索要約のみ）。検索要約では『フアン氏の行動に犯罪性は見当たらない』とも発言。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2128909748359614952",
+      "time_jst": "2026-12-05T02:50:11+09:00",
+      "gist": "エヌビディア、四半期報告書（10-Q）のSEC提出を延期する見通しとSemaforが報道。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters（AOL転載）",
+        "url": "https://www.aol.com/articles/nvidia-likely-delay-quarterly-financial-141919000.html",
+        "note": "報道直後に株価は8%急落、時価総額2500億ドル超の減少に。理由は不明。CFOは数日前に『予定どおり提出』と説明していた。SEC規定の期限は四半期末から40日。"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2128942573276299432",
+      "time_jst": "2026-12-05T05:00:37+09:00",
+      "gist": "エヌビディア株は約2週間ぶりの大幅安。四半期報告書の遅れとオープンAIの成長鈍化が不安を増幅。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+        "note": "エヌビディア−7.81%（CNBC）。"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2128953443037413726",
+      "time_jst": "2026-12-05T05:43:49+09:00",
+      "gist": "オープンAI、売り上げ成長が鈍化し社内目標を下回ると米報道。",
+      "tickers": [
+        "ORCL",
+        "MSFT",
+        "NVDA",
+        "AMD",
+        "CRWV",
+        "NBIS"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+        "note": "WSJ報道：11月末の年換算売上高は約500億ドルで2カ月前とほぼ同じ、第4四半期の社内目標を約20%下回る。GPT-6.2の反応が鈍いことが背景。オープンAI側は『大きな傾向は強い』と説明（CNBCの関係者取材）。"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2128908895620096131",
+      "time_jst": "2026-12-05T02:46:48+09:00",
+      "gist": "世界最大の半導体メーカーTSMCがフェニックスで新工場の起工式、トランプ大統領は先端半導体の国内生産を最優先と投稿。",
+      "tickers": [
+        "TSM",
+        "AAPL",
+        "AMD"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com転載）",
+        "url": "https://www.investing.com/news/stock-market-news/tsmc-to-invest-additional-100-billion-in-us-5067918",
+        "note": "TSMCの魏哲家CEOが起工式（フェニックス工場第5期）で、これまでの2650億ドルに加え1000億ドルを追加投資すると表明（ロイター）。アップルのクックCEOとAMDのスーCEOも出席（CNBC https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html）。"
+      }
+    },
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2128796425622552680",
+      "time_jst": "2026-12-04T19:19:53+09:00",
+      "gist": "AI/超知能による暗号技術の脆弱性について『銀行口座や暗号資産に差し迫ったリスクはない』と投稿。",
+      "tickers": [
+        "BTC",
+        "MSTR",
+        "COIN"
+      ],
+      "news_article": {
+        "outlet": "Business Insider（5媒体外・参考）",
+        "url": "https://www.businessinsider.com/ai-digital-encryption-cryptocurrency-bank-account-threat-nsa-elon-musk-2026-12",
+        "note": "5媒体での報道は未確認。それでもビットコインは2年ぶりに5万ドルを割り、ロイターでは8.13%安の4万9333.44ドル（一時4万8871.06ドル）。"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "item": "主要3指数（12/4）",
+      "move": "ダウ −396.08ドル（−0.77%）の50,760.79、S&P500 −1.47%の7,297.07、ナスダック −2.37%の24,186.78（CNBC確定値）。ロイター速報値はダウ50,766.17（−0.76%）、ナスダック24,187.18",
+      "reason": "エヌビディアの10-Q提出延期報道とオープンAIの売上目標未達報道でAI関連株が急落。雇用統計の下振れで追加利上げへの懸念はやや和らいだ（ロイター）。S&P500は値上がり銘柄の方が多かった（AP）。週間ではS&P500とダウがわずかに下落、ナスダックは+0.2%（CNBC）。ラッセル2000は+0.2%と逆行高（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+        },
+        {
+          "outlet": "AP（参考）",
+          "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d"
+        }
+      ]
+    },
+    {
+      "item": "エヌビディア（NVDA）",
+      "move": "−7.81%（CNBC）。日中は一時9%ほど安（日経）",
+      "reason": "Semaforが『10-Q（四半期報告書）の提出を延期する見通し』と報道。理由は不明。前日のフアンCEOの議会証言で輸出規制への懸念が高まっていた中で、一段の売り材料に（日経・NQN、ロイター）。予測市場ではフアン氏が3月までにCEOを退く確率が約3分の1に上昇（CNBC）。",
+      "sources": [
+        {
+          "outlet": "Reuters（AOL転載）",
+          "url": "https://www.aol.com/articles/nvidia-likely-delay-quarterly-financial-141919000.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "outlet": "日経（NQN、寄り付き）",
+          "url": "https://www.nikkei.com/article/DGXZQOFL04C5R0U6A201C2000000/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "半導体株（AMD、AVGO、ARM、INTC、MU）",
+      "move": "AMD −8.01%、ブロードコム −7.89%、アーム −10.15%、インテル −7.22%（CNBC）、マイクロン約−4%（CNBC）。iシェアーズ半導体ETF（SOXX）約−6%（CNBC）。フィラデルフィア半導体指数も下落（ロイター、下落率は未確認）",
+      "reason": "オープンAIの売上が社内目標を約2割下回るとのWSJ報道でAI向け需要・資金への懸念が再燃（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+        }
+      ]
+    },
+    {
+      "item": "AIインフラ（ネオクラウド：CRWV、NBIS、IREN）",
+      "move": "コアウィーブ −12.23%、ネビウス −11.49%、アイレン −11.17%（CNBC）",
+      "reason": "オープンAIの成長鈍化報道で、AI計算資源の需要への懸念（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        }
+      ]
+    },
+    {
+      "item": "オラクル（ORCL）・マイクロソフト（MSFT）",
+      "move": "オラクルは約9%安で100ドルを割り、2023年5月以来の安値水準（CNBC）。ロイターは『3年超ぶりの安値』。マイクロソフト約−3.5%でハイパースケーラーで最も弱い（CNBC、日中）",
+      "reason": "いずれもオープンAIと大型のクラウド契約・資本関係がある。オラクルは5年物CDS（信用リスクの保険料）が過去最高に（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+        }
+      ]
+    },
+    {
+      "item": "ディフェンシブ株（ヘルスケア・消費）",
+      "move": "ダウ構成銘柄のアムジェン、メルク、J&J、ユナイテッドヘルス、ウォルマート、ホーム・デポなどが上昇（日経・NQN、騰落率は未確認）。クローガー、マコーミックも高い（CNBC）",
+      "reason": "AIの先行き不透明感から、比較的安定した業種に資金が移動（CNBC、日経）。",
+      "sources": [
+        {
+          "outlet": "日経（NQN、寄り付き）",
+          "url": "https://www.nikkei.com/article/DGXZQOFL04C5R0U6A201C2000000/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "outlet": "日経（NQN、三井住友信託銀行サイト転載・15時時点）",
+          "url": "https://fund.smtb.jp/smtbhp/qsearch.exe?F=mkt_news&KEY2=3009%2C3052"
+        }
+      ]
+    },
+    {
+      "item": "センチネルワン（S）",
+      "move": "大幅高（ロイター、騰落率は未確認）",
+      "reason": "8-10月期売上高が予想を上回り、通期売上高見通しを引き上げ（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+        }
+      ]
+    },
+    {
+      "item": "米国債利回り",
+      "move": "10年債 約−7bpの5.002%、2年債 約−7bpの4.788%、30年債 −5.8bpの5.36%（ロイター、取引時間中）。CNBCは10年債5.016%（−6bp）。11/20以来の大きな低下ペース（ロイター）",
+      "reason": "雇用統計の下振れで来年の利上げ観測が後退。株式市場でのAI株売りも債券買いを後押し（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（スペイン語版、La Nación転載）",
+          "url": "https://www.lanacion.com.ar/agencias/rendimientos-bonos-eeuu-caen-por-desplome-de-acciones-tecnologicas-y-debil-dato-de-empleo-nid04122026/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+        }
+      ]
+    },
+    {
+      "item": "ビットコイン・暗号資産",
+      "move": "ビットコイン −8.13%の4万9333.44ドル、一時4万8871.06ドル（2024年2月以来の安値）。イーサ −5.06%の1553.19ドル（ロイター）。CNBCは『2年ぶりに5万ドル割れ』。ストラテジー（MSTR）は約−9%（Investing.com株価表、参考）",
+      "reason": "米大手テック連合の耐量子暗号の提言（12/2）以降、暗号技術への懸念で売りが継続（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（NY外為、ニューズウィーク日本版転載）",
+          "url": "https://www.newsweekjapan.jp/articles/-/342340"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "item": "米経済指標（ミシガン大学消費者信頼感指数）",
+      "move": "12月速報値55.7（11月確定値51.5、予想53.0）",
+      "reason": "消費者心理は改善（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（NY外為、ニューズウィーク日本版転載）",
+          "url": "https://www.newsweekjapan.jp/articles/-/342340"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-04.md（今夜22時30分 雇用統計、前回16.5万人・予想9.2万人、失業率は前回・予想とも4.1%）",
+      "result": "非農業部門雇用者数は6000人減と予想外のマイナス（予想はダウ・ジョーンズ8.6万人増、ロイター9万人増、ブルームバーグ9万人増）。10月は16.5万人→14.4万人、9月は3000人増に下方修正（2カ月で計7.8万人）。失業率は4.0%に低下（労働力人口が17.8万人減ったため）。平均時給は前月比+0.2%（予想+0.3%）、前年比+3.0%。台本の予想9.2万人は各社集計と少しずれるので、台本では『市場予想は約9万人増』とするのが無難。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "outlet": "Reuters（dメニュー転載）",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261205005"
+        },
+        {
+          "outlet": "TD Economics（参考）",
+          "url": "https://economics.td.com/us-employment"
+        },
+        {
+          "outlet": "米労働統計局（公式）",
+          "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-04.json upcoming（来週FOMC：25bp利上げを完全に織り込み）",
+      "result": "FOMCは12/8〜9（ロイター）。雇用統計後も25bp以上の利上げは完全に織り込み。CNBCによるとCME FedWatchで25bpが94%超、50bpは約6%。ロイターは50bp観測は『ほぼ完全に解消』、2027年の利上げは3回→2回（各25bp）に後退と報道。利上げならFF金利は4.00〜4.25%に。",
+      "sources": [
+        {
+          "outlet": "Reuters（dメニュー転載）",
+          "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261205005"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-04.json（エヌビディア：フアンCEOの公開証言後の動き、トランプ発言）",
+      "result": "翌12/4は10-Q提出延期の報道で−7.81%と急落、3日続落（CNBC）。トランプ大統領は『フアン氏を失うのは望まない』としつつ追及は議員に任せる姿勢（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（AOL転載）",
+          "url": "https://www.aol.com/articles/nvidia-likely-delay-quarterly-financial-141919000.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang-5067465"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-04.json（ドル円160円台後半、日米財務相が警戒で連携）",
+      "result": "12/4は雇用統計で一時160.40円まで円高に振れたが160円台を維持、NY終盤160.68円。介入の公式発表なし（財務省の月次公表は11/26まで0円）。",
+      "sources": [
+        {
+          "outlet": "Reuters（NY外為、ニューズウィーク日本版転載）",
+          "url": "https://www.newsweekjapan.jp/articles/-/342340"
+        },
+        {
+          "outlet": "財務省（公式）",
+          "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-04.json（ビットコイン急落・暗号資産関連）",
+      "result": "下落が続き、ビットコインは2年ぶりに5万ドルを割り込んだ（ロイター4万9333ドル、CNBC）。マスク氏は『差し迫ったリスクはない』と投稿。",
+      "sources": [
+        {
+          "outlet": "Reuters（NY外為、ニューズウィーク日本版転載）",
+          "url": "https://www.newsweekjapan.jp/articles/-/342340"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "event": "FOMC（12/8〜9）結果発表",
+      "time_jst": "2026-12-10（木）04:00予定（米東部12/9 14:00、通常の発表時刻。公式時刻は今回未確認）",
+      "note": "25bp利上げ（FF金利4.00〜4.25%へ）が完全に織り込み（ロイター、CME FedWatch）"
+    },
+    {
+      "event": "米11月消費者物価指数（CPI）",
+      "time_jst": "2026-12-10（木）22:30",
+      "note": "BLS公式日程（12/10 8:30ET）https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+      "event": "米10年債入札（12/8火）・30年債入札（12/10木）",
+      "note": "CNBC"
+    },
+    {
+      "event": "エヌビディアの10-Q提出",
+      "note": "提出時期は未確認。遅延通知を出すと5日の猶予（ロイター）"
+    },
+    {
+      "event": "アンソロピックのナスダック100指数採用",
+      "time_jst": "2026-12-21（月）算出分から",
+      "note": "日経（12/4東証大引け記事）"
+    },
+    {
+      "event": "ラトニック商務長官の上院銀行委証言",
+      "time_jst": "2026-12-17（米国時間）",
+      "note": "CNBC（前日ファイルより引き継ぎ）"
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-04（金）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-05（土）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25金はクリスマスで休場）"
+      },
+      "low_volume_note": "短縮・休場の前後ではない通常取引日。出来高の数字は今回未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-04（金）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2027/1/1〜1/3も休業）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_1204": "7営業日ぶり反落、1665.17円安（−2.70%）の59,944.73円。終値での6万円割れは11/27以来。TOPIXは−1.73%の3,916.37。オープンAIの報道（日本時間12/4 11時ごろ）でソフトバンクGが日中高値から2割安、アドバンテストなど半導体株が売られた（日経）",
+    "nikkei_futures_note": "大阪の日経平均先物12月限（日中）は60,150円（日経マーケットカレンダー）。夜間取引の終値は未確認",
+    "source": {
+      "outlet": "日経",
+      "url": "https://www.nikkei.com/article/DGXZQOFL045960U6A201C2000000/"
+    }
+  },
+  "limitations": [
+    "ロイター記事は原文サイトではなく、Investing.com・ニューズウィーク日本版・dメニュー・AOL・La Nación（スペイン語版）の転載で確認した。",
+    "ドル円の前日比は、ロイターの『0.12%安』と前日ファイルのNY終盤160.73円とで差がある（約0.2円か約0.05円か）。基準時点の違いとみられ、確定値は未確認。",
+    "ドル円のNY高値161.08円の時刻（日本時間）は未確認。安値は雇用統計直後の22:31 JST頃に160.41円近辺（フィリップ証券の見出し）で、ロイターの安値160.40円と同時刻かは未確認。",
+    "フィラデルフィア半導体指数（SOX）の下落率と終値は5媒体で確認できず（CNBCのSOXX約−6%で代替）。",
+    "センチネルワンの上昇率、ディフェンシブ株各社の騰落率は未確認。",
+    "オラクル−9.44%、マイクロソフト−3.66%、ストラテジー−9.24%はInvesting.com掲載の株価表（記事本文ではない）。CNBC本文はオラクル『約9%安』、マイクロソフト『3.5%安（日中）』。",
+    "エヌビディアが12/4の期限までに10-Qや遅延通知（NT 10-Q）を提出したかは、5媒体で確認できなかった。",
+    "@realDonaldTrump本人の窓内投稿は検索で見つからず、ホワイトハウス公式とロイターの報道で代替した。",
+    "トランプ大統領のフアン氏に関する発言はロイター見出しと検索要約のみで、記事本文は精読していない。",
+    "@elonmusk の暗号リスク投稿はBusiness Insider等で報道されたが、5媒体では未確認。",
+    "FOMC結果発表の時刻（日本時間12/10 4:00）は通常の慣行に基づく。今回FRB公式カレンダーでは確認していない。",
+    "財務省の為替介入実績は11/26分までしか公表されておらず、11/27以降の介入の有無は公式に確認できない（報道上は介入なし）。",
+    "米市場の出来高は未確認。"
+  ]
+}
