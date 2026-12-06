@@ -1,0 +1,350 @@
+{
+  "generated": "2026-12-07T06:37:26+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-04（金）米国セッション（通常取引）＋週末（12/5〜12/6）のニュース",
+    "japan": "2026-12-07（月）配信回",
+    "x_window_utc": "2026-12-04T21:00:00Z〜2026-12-06T21:45:00Z",
+    "notes": "金曜の数字は12/5回で扱い済み（ダウ−0.77%、S&P500−1.47%、ナスダック−2.37%、エヌビディア−7.81%）。週末の主な材料：①エヌビディアが金曜引け後にSECへ10-Q提出遅延通知（NT 10-Q）を提出、経営陣の『トーン・アット・ザ・トップ』の失敗と内部統制の重大な欠陥を認め、時間外でさらに約3.5%安（ロイター）。提出期限は12/9（水）。②ブランチ司法長官が12/6のABC番組で『エヌビディアやフアン氏が犯罪を犯した証拠はない、ただし調査は続く』と発言（ブルームバーグ、CNBC、日経）。フアン氏は今週、下院情報委の非公開公聴会に再び出席（ブルームバーグ）。③日銀が12/17〜18の決定会合で政策金利を1.25%→1.5%に引き上げる方針を政府に伝達（共同通信をロイター・産経が報道、12/6）。④トランプ大統領は金曜『FRBは考え方を変える必要がある、金利は下げなければならない』と発言（ロイター）。⑤今週はFOMC（12/8〜9、結果は日本時間12/10 4:00）、米CPI（12/10 22:30 JST）、ブロードコム決算（12/9水）。ドル円は週明けオセアニアで160.70円付近と小動き（DZH）。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "160円の節目のすぐ上（160.70円付近）で週を越え、週末に『日銀が12月に1.5%へ利上げ方針』と報道（円買い材料）。今週はFOMC（利上げ見込み）と日銀報道の綱引きで、介入警戒も続くため。1日1円以上の変動はなし",
+    "usdjpy_now": "160.70円付近（2026-12-07早朝のオセアニア市場、DZHフィナンシャルリサーチ／XMTrading Labo掲載）。金曜NY終値は160.72円（トレーダーズ・ウェブ、OANDA）／160円70〜80銭（日経）",
+    "change_vs_prev_day": "金曜NY終値ベースで前日比16銭の円高（160.88円→160.72円、トレーダーズ・ウェブ）。日経は15銭円高。週間では前週末比+1.13円の円安（OANDA）",
+    "session_high": "161.17円（12/4 20時過ぎJST、雇用統計前。トレーダーズ・ウェブ／みんかぶ）。日経は161円08銭",
+    "session_low": "160.38円（12/4 22時30分過ぎJST、雇用統計直後。トレーダーズ・ウェブ／みんかぶ／日経）",
+    "milestones": [
+      "160円台を維持して週越え（NY安値160.38円）",
+      "前週の高値は161.48円（12/2 20時台JST、7月30日以来の高値、OANDA）",
+      "週明け早朝は160.70円付近で動意薄（DZH）"
+    ],
+    "reasons": [
+      "11月雇用統計の下振れ（−6000人）で米長期金利が5.01%に低下しドル売り、ただし10年債利回りが5%台を保ちドル売りは続かず（日経、トレーダーズ・ウェブ）",
+      "日銀が12月会合で1.5%への利上げ方針を政府に伝達と週末報道（共同→ロイター、産経 12/6 16:16）。月曜の円買い材料になり得る",
+      "FOMCは25bp利上げをほぼ完全に織り込み（ロイター、CME FedWatch）。2027年は2回利上げ見通しが焦点"
+    ],
+    "authorities": [
+      "片山財務相は12/3夜のベッセント長官との会談後『高い警戒感を持って連携』『急変動にはちゅうちょなく断固とした措置』（時事/nippon.com）",
+      "週末（12/5〜6）に財務省・日銀幹部の新たな為替発言は確認できず。介入の公式発表なし"
+    ],
+    "sources": [
+      {
+        "outlet": "日経",
+        "url": "https://www.nikkei.com/article/DGXZQOFL04CN50U6A201C2000000/"
+      },
+      {
+        "outlet": "トレーダーズ・ウェブ（Yahoo!ファイナンス転載）",
+        "url": "https://finance.yahoo.co.jp/news/detail/41a4668aebfdd574daba7c8ddf51cac7ee4c012a"
+      },
+      {
+        "outlet": "OANDA証券",
+        "url": "https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261205/"
+      },
+      {
+        "outlet": "DZHフィナンシャルリサーチ（XMTrading Labo掲載）",
+        "url": "https://fxplus.xmtrading.com/market-report/dzh261207001.html"
+      },
+      {
+        "outlet": "産経",
+        "url": "https://www.sankei.com/article/20261206-ZL2OD2ODM5IAFEXOMSUEHRWFTI/"
+      },
+      {
+        "outlet": "nippon.com（時事）",
+        "url": "https://www.nippon.com/ja/articles/-/58385"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2129488558587003012",
+      "time_jst": "2026-12-06T17:10:11+09:00",
+      "gist": "日銀が来週の会合で政策金利を1.5%に引き上げる方針を政府に伝えたと共同通信が報道。",
+      "tickers": [
+        "USDJPY"
+      ],
+      "news_article": {
+        "outlet": "産経",
+        "url": "https://www.sankei.com/article/20261206-ZL2OD2ODM5IAFEXOMSUEHRWFTI/",
+        "note": "12/17〜18会合で1.25%→1.5%程度へ。実現すれば1995年以来約31年ぶりの水準、年3回の利上げ。円安・原油高による物価上振れを抑える狙い。市場状況を見て最終判断。"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2129590473052340604",
+      "time_jst": "2026-12-06T23:55:09+09:00",
+      "gist": "ブランチ司法長官がABCの番組で、司法省はエヌビディアやフアンCEOが犯罪を犯した証拠を持っていないと発言。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC（X投稿 2026-12-07 05:15 JST）",
+        "url": "https://x.com/CNBC/status/2129671202989805697",
+        "note": "CNBCは『証拠はないが調査は継続』と報道。日経も『米司法長官、NVIDIAやフアン氏「犯罪の証拠全くない」』（https://x.com/nikkei/status/2129661607294673053、12/7 04:37 JST）。ロイターは『エヌビディアを調べるのは彼らが何者であるかゆえ』との発言を報道。記事本文は未精読。"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2129652171368972424",
+      "time_jst": "2026-12-07T04:00:19+09:00",
+      "gist": "フアンCEOが今週、下院情報委員会の非公開（機密）公聴会のため再び議会へ。上院のラウンズ議員は『まだ多くの疑問が残る』。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/",
+        "note": "エヌビディアはNT 10-Qで経営陣が規定どおり関係を報告しなかったと認め、内部統制に重大な欠陥。過去の業績の誤表示はなし、延長期間内（12/9まで）に提出予定。"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2129118612732404209",
+      "time_jst": "2026-12-05T16:40:09+09:00",
+      "gist": "エヌビディアが台湾向けの一部製品出荷について米国法順守の観点から再検証していると表明。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+        "note": "取締役会の調査はフアン氏とメガスピード元幹部の関係、従業員との関係、元幹部アジェイ・プリ氏とスーパー・マイクロ元幹部の関係、輸出規制違反の有無に及ぶ。期限内提出の失敗は2006年以来。"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2129621250704285829",
+      "time_jst": "2026-12-07T01:57:27+09:00",
+      "gist": "TSMCのアリゾナ新工場の起工を『世界の力と製造業の地殻変動』とし、技術を米国に取り戻すと投稿。",
+      "tickers": [
+        "TSM"
+      ],
+      "news_article": {
+        "outlet": "（12/5回で既報）",
+        "url": "https://github.com/trosystems1/aria-audio/blob/main/memory/grok_research/2026-12-05.json",
+        "note": "TSMCは対米投資を1000億ドル積み増し（12/5ファイル）。週末の新しい数字はなし。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2128983980623966622",
+      "time_jst": "2026-12-05T07:45:10+09:00",
+      "gist": "FRBは来週利上げの見通し、2027年は2回の利上げが見込まれる（ロイター調査）。",
+      "tickers": [
+        "SPY"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com転載）",
+        "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
+        "note": "FF金利先物は来週25bp利上げをほぼ確実視、50bpの可能性はわずか（CME FedWatch、金曜時点）。ドットチャートが2027年に2回超の利上げを示せばタカ派サイン（アライアンス・バーンスタイン）。"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "item": "主要3指数（12/4金・確定値）",
+      "move": "ダウ−396.08ドル（−0.77%）50,760.79、S&P500−1.47% 7,297.07、ナスダック−2.37% 24,186.78、ラッセル2000 +0.2%（CNBC/AP）。週間ではS&P500とダウがほぼ横ばい、ナスダック+0.2%",
+      "reason": "エヌビディアの10-Q遅延報道とオープンAI売上目標未達報道でAI株売り。雇用統計下振れで利上げ懸念はやや後退（12/5回で既報）。S&P500は10/6の最高値から約7%下、年初来+約7%（ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06"
+        }
+      ]
+    },
+    {
+      "item": "エヌビディア（NVDA）週末材料",
+      "move": "金曜−7.81%の138.81ドル、引け後のNT 10-Q提出で時間外さらに約3.5%安（ロイター）／約1%安（CNBC、19:09ET時点）",
+      "reason": "内部統制の重大な欠陥を開示、2026年の定期報告書の経営者評価は信頼できないとし、PwCの内部統制監査報告も依拠不可に（ロイター）。週末は司法長官の『犯罪の証拠なし』発言が下支え材料になり得る一方、今週は下院の非公開公聴会と12/9の10-Q提出期限",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        }
+      ]
+    },
+    {
+      "item": "その他の大型株（12/4）",
+      "move": "AMD−8.01%、ブロードコム約−7.9%、マイクロン約−4.5%、コアウィーブ−12.2%、テスラ−3.32%、マイクロソフト−3.66%、オラクル−9.44%。上昇はアルタ・ビューティ+5.9%、クローガー+3.8%",
+      "reason": "AI関連の連れ安。アルタとクローガーは決算上振れと通期見通し引き上げ（AP）。テスラ・MSFT・オラクルの数字はInvesting.comの株価表",
+      "sources": [
+        {
+          "outlet": "AP（Durango Herald転載）",
+          "url": "https://www.durangoherald.com/articles/associated-press/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-to-a-2-year-low/"
+        },
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645"
+        }
+      ]
+    },
+    {
+      "item": "週末材料：日本株・銀行株／円",
+      "move": "（月曜の値動きは未確定）",
+      "reason": "日銀の1.5%利上げ方針報道は銀行株に追い風・円高要因になり得る。一方、米半導体安（SOXX約−6%）で東京の半導体株は下押しの可能性。12/4の日経平均は−2.70%の59,944.73円（12/5回既報）",
+      "sources": [
+        {
+          "outlet": "産経",
+          "url": "https://www.sankei.com/article/20261206-ZL2OD2ODM5IAFEXOMSUEHRWFTI/"
+        },
+        {
+          "outlet": "日経",
+          "url": "https://www.nikkei.com/article/DGXZQOFL045960U6A201C2000000/"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-05.md（次回は月曜朝の週報／来週12/10木 4:00 FOMC結果、政策金利3.75〜4.00%）",
+      "result": "FOMCは12/8〜9、結果は米東部12/9 14:00＝日本時間12/10（木）4:00、ウォーシュ議長会見は14:30ET。25bp利上げ（4.00〜4.25%へ）がほぼ確実視、50bpの可能性はわずか。ドットチャートで2027年に何回の利上げを示すか（市場は約2回）が焦点（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com転載）",
+          "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645"
+        },
+        {
+          "outlet": "FRB公式カレンダー",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-05.json upcoming（エヌビディアの10-Q提出、提出時期未確認）",
+      "result": "12/4（金）16:45ETにNT 10-Q（遅延通知）を提出、延長期限の12/9（水）までに提出予定。内部統制の重大な欠陥を開示、過去の業績の誤表示はなしと説明（ロイター、CNBC）。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-05.json upcoming（米11月CPI 12/10）",
+      "result": "予定どおり12/10（木）8:30ET＝22:30JST。FOMCの翌日なので今回の決定には反映されない（ロイター）。",
+      "sources": [
+        {
+          "outlet": "BLS公式",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "event": "日本 10月景気動向指数",
+      "time_jst": "2026-12-07（月）14:00",
+      "note": "市場向けブログ掲載の日程（参考）"
+    },
+    {
+      "event": "日本 10月毎月勤労統計",
+      "time_jst": "2026-12-08（火）08:30",
+      "note": "予想 前年比+3.8%（OANDA）"
+    },
+    {
+      "event": "FOMC（12/8〜9）結果発表・経済見通し（ドットチャート）",
+      "time_jst": "2026-12-10（木）04:00、議長会見04:30",
+      "note": "25bp利上げ（4.00〜4.25%）ほぼ確実視（ロイター、CME FedWatch）"
+    },
+    {
+      "event": "エヌビディア10-Q提出期限",
+      "time_jst": "2026-12-09（水）米国時間",
+      "note": "ロイター、CNBC"
+    },
+    {
+      "event": "ブロードコム決算",
+      "time_jst": "2026-12-09（水）米国時間（引け後とみられる、日本時間12/10朝）",
+      "note": "ロイター。AI相場の試金石"
+    },
+    {
+      "event": "米11月CPI",
+      "time_jst": "2026-12-10（木）22:30",
+      "note": "BLS公式"
+    },
+    {
+      "event": "フアンCEOの下院情報委・非公開公聴会",
+      "time_jst": "今週（日程未確認）",
+      "note": "ブルームバーグ"
+    },
+    {
+      "event": "日銀金融政策決定会合",
+      "time_jst": "2026-12-17〜18",
+      "note": "1.5%への利上げ方針を政府に伝達と報道（共同・産経）"
+    },
+    {
+      "event": "ラトニック商務長官の上院銀行委証言",
+      "time_jst": "2026-12-17（米国時間）",
+      "note": "CNBC（前回ファイルより引き継ぎ）"
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-04（金）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-05（土）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25金はクリスマスで休場）"
+      },
+      "low_volume_note": "今週は通常取引。出来高は未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-04（金）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2027/1/1〜1/3も休業）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_1204": "−1665.17円（−2.70%）の59,944.73円（12/5回既報、日経）",
+    "boj_news": "日銀、12/17〜18会合で1.5%への利上げ方針を政府に伝達（産経 2026-12-06 16:16 JST、共同通信をロイターも報道）",
+    "source": {
+      "outlet": "産経",
+      "url": "https://www.sankei.com/article/20261206-ZL2OD2ODM5IAFEXOMSUEHRWFTI/"
+    }
+  },
+  "limitations": [
+    "時間優先（6:55 JST期限）のため、ロイター原文は一部のみ（ロイター公式サイトのNT 10-Q記事の抜粋とInvesting.com転載の週間展望）で確認。ブルームバーグ・WSJ本文は未確認。",
+    "月曜早朝のドル円はDZH（XMTrading Labo掲載）の『160.70円付近』のみで、ロイター・ブルームバーグの週明け水準は未確認。",
+    "金曜NYのドル円高値は媒体で差（161.17円：トレーダーズ・ウェブ／みんかぶ、161.08円：日経・ロイター（12/5ファイル））。終値も160.68円（ロイター）と160.72円（トレーダーズ・ウェブ）で差あり。",
+    "日銀の利上げ方針は共同通信の報道（ロイター・産経経由）で、日銀の公式発表ではない。財務省・日銀幹部の週末の為替発言は確認できず。",
+    "トランプ大統領の『金利は下げなければならない』発言は金曜（米国時間）のもので、ロイター週間展望の一文のみで確認。@realDonaldTrump本人の窓内投稿はX検索で見つからなかった。",
+    "司法長官発言はブルームバーグ・CNBC・日経・ロイターのX投稿見出しで確認、記事本文は未精読。",
+    "エヌビディアの時間外下落率は媒体で差（ロイター約3.5%、CNBC約1%）。週明けの先物・時間外の水準は未確認。",
+    "フアン氏の下院情報委の非公開公聴会の日付、ブロードコム決算の発表時刻は未確認。",
+    "NYSE・東証の休場日程は前回ファイルの確認結果を引き継ぎ、今回は公式ページを再取得していない。",
+    "日経の『米国株、23時間取引スタート』（12/7 5:00、会員限定）とブルームバーグの関連報道は開始時期を未確認のため本文に入れていない。",
+    "@elonmusk の窓内投稿は主にリポスト・短文で市場関連の明確な発言はなかった。"
+  ]
+}
