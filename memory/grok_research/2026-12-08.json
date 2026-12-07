@@ -1,0 +1,422 @@
+{
+  "generated": "2026-12-08T06:37:13+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-07（月）米国セッション（通常取引）",
+    "japan": "2026-12-08（火）配信回",
+    "x_window_utc": "2026-12-07T09:00:00Z〜2026-12-07T21:20:00Z",
+    "notes": "主役は①テスラとスペースXが合併（経営統合）協議を打ち切り、テスラ株が10.37%安（CNBC）。企業価値評価で折り合わず（両社のSEC提出書類）。②エヌビディアが10-Q遅延・内部統制の重大な欠陥を嫌気して2日続落、約5%安（CNBC）。半導体・AIインフラ株に売り。③3指数そろって下落、S&P500は−1.02%。④ナスダックとNYSEアーカで『23/5取引』（平日ほぼ24時間取引）が12/6夜（日本時間12/7 11:00）から開始。⑤今週はFOMC（結果は日本時間12/10 4:00）、CPI（12/10 22:30 JST）、ブロードコム・アドビ決算（12/9引け後）。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "160円の節目のすぐ上で推移し、NYで一時160.21円まで円高（160円割れが目前）。日銀の12月利上げ観測と介入警戒、今週のFOMCが重なるため。160円は割れておらず、1日1円以上の変動もなし",
+    "usdjpy_now": "160.34円（12/7 NY終値、フィスコ）。日本時間12/8 6時時点でも160.36円前後（Yahoo Finance由来の参考値、mxe.jp）",
+    "change_vs_prev_day": "前営業日（12/4）NY終値160.72円（トレーダーズ・ウェブ）比で約0.38円の円高。日経は東京17時時点で前週末比26銭の円高と報道",
+    "session_high": "NY時間の高値160.48円（フィスコ）。日中（東京時間）の高値は160.98円（フィスコ、早朝のドル買い戻し）",
+    "session_low": "160.21円（NY時間、フィスコ）",
+    "milestones": [
+      "160円台を維持（NY安値160.21円）",
+      "東京時間は161円手前の160.98円で頭打ち（節目意識、フィスコ）",
+      "前週の高値は161.48円（12/2、OANDA）"
+    ],
+    "reasons": [
+      "エヌビディアの10-Q提出遅延・内部統制の重大な不備を背景にハイテク株が売られ、リスク回避の円買い（フィスコ）",
+      "日銀が12月会合で政策金利を1.5%に引き上げる公算が大きいとの報道と、通貨当局の為替介入への警戒（フィスコ、産経）",
+      "米雇用統計の悪化で米国の来年の追加利上げ観測が後退（日経『外為17時』、フィスコ）。FOMCでの25bp利上げはほぼ確実視（CNBC、CME FedWatch）"
+    ],
+    "authorities": [
+      "12/7に財務省・日銀幹部の新たな為替発言や介入の公式発表は確認できず"
+    ],
+    "sources": [
+      {
+        "outlet": "フィスコ（マネーポストWEB掲載）",
+        "url": "https://www.moneypost.jp/1473744"
+      },
+      {
+        "outlet": "フィスコ（財経新聞掲載）",
+        "url": "https://www.zaikei.co.jp/article/20261208/880989.html"
+      },
+      {
+        "outlet": "日経",
+        "url": "https://www.nikkei.com/article/DGXZQOFL072PL0X01C26A2000000/"
+      },
+      {
+        "outlet": "トレーダーズ・ウェブ（OANDA掲載）",
+        "url": "https://www.oanda.jp/lab-education/market_news/mn_1047578_202612071538/"
+      },
+      {
+        "outlet": "産経（イザ！）",
+        "url": "https://www.sankei.com/article/20261207-GISRURJG3BKYTPIFP34SE2CDVU/"
+      },
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2129966332355694786",
+      "time_jst": "2026-12-08T00:48:41+09:00",
+      "gist": "スペースXとテスラが、企業価値評価を含む条件で合意できず合併協議を打ち切ったと発表。両社株とも下落。",
+      "tickers": [
+        "TSLA",
+        "SPCX"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+        "note": "テスラ株は通常取引で10.37%安、スペースXは2.89%安。テスラ株へのプレミアム10〜30%の範囲でも折り合えなかった（関係者）。"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2129961584042615264",
+      "time_jst": "2026-12-08T00:29:49+09:00",
+      "gist": "米テスラ株が一時13%安、スペースXも4%安。統合断念を嫌気。",
+      "tickers": [
+        "TSLA",
+        "SPCX"
+      ],
+      "news_article": {
+        "outlet": "日経",
+        "url": "https://www.nikkei.com/article/DGXZQOGN07AJP0X01C26A2000000/"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2130037214650183957",
+      "time_jst": "2026-12-08T05:30:20+09:00",
+      "gist": "AI成長への懸念が強まりウォール街は下落、テスラが急落。",
+      "tickers": [
+        "SPX",
+        "NDX",
+        "TSLA",
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2130024601371467808",
+      "time_jst": "2026-12-08T04:40:13+09:00",
+      "gist": "エヌビディアの株主が、フアン氏をCEOに復帰させた取締役会の判断は忠実義務違反だとして提訴。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg（X投稿のみ確認、記事本文は未確認）",
+        "url": "https://x.com/business/status/2130024601371467808"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2130022100983279923",
+      "time_jst": "2026-12-08T04:30:17+09:00",
+      "gist": "エヌビディアが初の最高コンプライアンス責任者（CCO）探しに人材会社ラッセル・レイノルズを起用。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg（X投稿のみ確認）",
+        "url": "https://x.com/business/status/2130022100983279923"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2130014520005296275",
+      "time_jst": "2026-12-08T04:00:09+09:00",
+      "gist": "エヌビディア、マイクロソフト、オープンAIがAIエージェント間のデータ共有を進める連合を結成。",
+      "tickers": [
+        "NVDA",
+        "MSFT"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg（X投稿のみ確認）",
+        "url": "https://x.com/business/status/2130014520005296275"
+      }
+    },
+    {
+      "account": "@federalreserve",
+      "post_url": "https://x.com/federalreserve/status/2130030033788092809",
+      "time_jst": "2026-12-08T05:01:48+09:00",
+      "gist": "10月の消費者信用は年率1.4%増、リボルビングは2.6%減。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "フィスコ（マネーポストWEB）",
+        "url": "https://www.moneypost.jp/1473744",
+        "note": "増加額61.5億ドルで予想（142億ドル）を下回った。"
+      }
+    },
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2130017394873840005",
+      "time_jst": "2026-12-08T04:11:35+09:00",
+      "gist": "『Robotaxi Miami』と投稿（マイアミでのロボタクシーを示唆する短文。合併破談への言及は窓内で見当たらず）。",
+      "tickers": [
+        "TSLA"
+      ],
+      "news_article": null
+    }
+  ],
+  "move_causes": [
+    {
+      "name": "S&P500",
+      "change_pct": -1.02,
+      "close": 7222.54,
+      "reason": "テスラとエヌビディアを中心にハイテク株が下落。FOMC（12/9）を前に様子見。11月下旬以来の安値水準（ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": -1.49,
+      "close": 23826.04,
+      "reason": "金曜の2.4%安に続く下落。半導体指数（SOX）が終日アンダーパフォーム（ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "name": "ダウ工業株30種",
+      "change_pct": -0.67,
+      "change_points": -340.18,
+      "close": 50420.61,
+      "reason": "3日続落（日経）。ディフェンシブ・消費関連の一角に買いも",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "日経",
+          "url": "https://www.nikkei.com/article/DGXZQOFL07BET0X01C26A2000000/"
+        }
+      ]
+    },
+    {
+      "name": "テスラ（TSLA）",
+      "change_pct": -10.37,
+      "reason": "スペースXとの合併協議打ち切りをSEC提出書類で発表。企業価値評価で合意できず。株価は協議開始前の水準（370ドル割れ）に逆戻り（CNBC）。日中は一時13%安（日経）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
+        },
+        {
+          "outlet": "Reuters日本語",
+          "url": "https://www.reuters.com/jp/markets/japan/EULNC7RGKNLHLJP2LD3EGYLTMU-2026-12-07/"
+        },
+        {
+          "outlet": "Bloomberg日本語",
+          "url": "https://www.bloomberg.com/jp/news/articles/2026-12-07/TPOBLDT9NJLS00"
+        },
+        {
+          "outlet": "日経",
+          "url": "https://www.nikkei.com/article/DGXZQOGN07AJP0X01C26A2000000/"
+        }
+      ]
+    },
+    {
+      "name": "スペースX（SPCX）",
+      "change_pct": -2.89,
+      "reason": "同上。『単独戦略に集中する』と表明（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        }
+      ]
+    },
+    {
+      "name": "エヌビディア（NVDA）",
+      "change_pct_approx": "約−5%（CNBC『5% declining』。正確な終値は5媒体で未確認）",
+      "reason": "10-Q提出遅延と経営陣の内部統制不備の自認で2日続落。今週フアン氏が下院委員会に出席予定（ロイター）。株主提訴の報道も（ブルームバーグ）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "name": "AIインフラ株",
+      "detail": "サンディスク12%安、ブルーム・エナジー9%安、バーティブ8%安、ネビウス7%超安（いずれも取引時間中の数字、CNBC）。コアウィーブは資金調達の登録（シェルフ）で5%超安（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "メタ（META）ほか",
+      "detail": "マグニフィセント・セブンのうちエヌビディアとテスラ以外はプラス。メタは取引時間中に約5%高、アルファベット1.6%高（CNBC、取引時間中）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "サイバーセキュリティ株",
+      "detail": "クラウドストライク、ゼットスケーラーが約8%安、オクタ7%超安（取引時間中、CNBC）。最近の上昇の利益確定",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "ショッピファイ（SHOP）",
+      "detail": "6%超高（取引時間中）。サイバーマンデーの米オンライン支出が156億ドル、前年比9.5%増（Adobe Analytics、CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "市場構造ニュース：23/5取引の開始",
+      "detail": "ナスダックとNYSEアーカが12/6（日）21:00ET（日本時間12/7 11:00）から平日23時間取引を開始。新設の夜間枠は21:00〜4:00ET（日本時間11:00〜18:00）。初日は個人中心、エヌビディアやマイクロンなどが活発（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Nasdaq公式",
+          "url": "https://www.nasdaq.com/23-5-trading"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-07.md（日本時間12/10木 4:00のFOMC）",
+      "result": "未到来。25bp利上げ（4.00〜4.25%へ）がほぼ完全に織り込まれている（CNBC、CME FedWatch）。雇用統計悪化で来年の追加利上げ観測は後退（フィスコ）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/bond-investors-brace-fed-hike-some-wonder-if-its-warranted-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-07.md（エヌビディア10-Q遅延）",
+      "result": "延長期限は12/9（水）。12/7時点で提出は確認できず。株価は2日続落（ロイター、CNBC）。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-07.md（12/10木 22:30 CPI）",
+      "result": "未到来。予定どおり。",
+      "sources": [
+        {
+          "outlet": "BLS公式",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-07.md（12/9場後ブロードコム・アドビ決算、12/10場後コストコ決算）",
+      "result": "未到来。",
+      "sources": []
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-07（月）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-08（火）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25金はクリスマスで休場）"
+      },
+      "low_volume_note": "通常取引。なお12/6夜から23/5取引が始まった（上記）。出来高の特記は未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-07（月）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2027/1/1〜1/3も休業）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_12_07": "59,623.36円（前営業日比321.37円安、ロイター・トレーダーズ・ウェブ）",
+    "sources": [
+      "https://news.infoseek.co.jp/article/07reutersJAPAN_KBN3XC0O7/"
+    ]
+  },
+  "limitations": [
+    "エヌビディア、メタなど個別株の正確な終値・終値ベース騰落率は5媒体で確認できず（CNBCの取引時間中の数字を明記して使用）",
+    "ロイター英語版・ブルームバーグ日本語版の本文は取得できず、見出し・要約部分のみ確認",
+    "@elonmusk の合併破談への直接の言及は窓内で見つからず",
+    "ブルームバーグのエヌビディア提訴・CCO・コンソーシアムの3件はX投稿のみで本文未確認",
+    "ドル円の現在値はNY終値（フィスコ）と6時時点の参考値で、5媒体の早朝の数字は未確認"
+  ]
+}
