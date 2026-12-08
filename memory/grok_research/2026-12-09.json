@@ -1,0 +1,417 @@
+{
+  "generated": "2026-12-09T06:35:35+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-08（火）米国セッション（通常取引）",
+    "japan": "2026-12-09（水）配信回",
+    "x_window_utc": "2026-12-08T09:00:00Z〜2026-12-08T21:30:00Z",
+    "notes": "①3指数そろって反発。ダウは318ドル高で4日ぶり反発（3日続落を止めた）、ナスダック+0.84%。マイクロソフト4%高などソフトウエア・サイバーセキュリティが主導（CNBC）。②エヌビディアは4日で16%超下落後も冴えず取引時間中1.1%安（ロイター）。米司法省がメガスピード関連の中国人CEOをエヌビディア製品の対中不正転用で起訴、取締役会は10-Q提出の再延期を検討との報道（ロイター/Semafor）。③テスラは合併破談後2日続落（約1%安、CNBC）。④FOMCは日本時間12/10（木）4:00に結果、4:30からウォーシュ議長会見。25bp利上げ確率約95%（CNBC）。⑤ドル円は160円台後半に戻し、160.78〜79円（共同、日本時間6時）。"
+  },
+  "fx_priority": {
+    "highlight": false,
+    "highlight_reason": "160円の節目の上で推移（米セッション中の安値160.15円）。160円割れ・1日1円以上の変動はなし。ただし前日（160円割れ目前）から円安方向に戻り、FOMC（12/10 4:00 JST）と日銀12月会合を控えて160円前後の攻防が続く点は台本で一言触れる価値あり",
+    "usdjpy_now": "160円78〜79銭（共同通信、日本時間12/9 6:00時点。中日新聞掲載）",
+    "change_vs_prev_day": "前日比0円26銭の円安・ドル高（共同、同時点比較）。前日NY終値は160.35円（OANDA/トレーダーズ・ウェブ）",
+    "session_high": "160.85円（12/8の参考レンジ高値、トレーダーズ・ウェブ NY4時概況）",
+    "session_low": "160.15円（同レンジ安値。東京時間午前に日経平均の大幅安で付けた、OANDA/フィスコは160円14銭）",
+    "milestones": [
+      "東京時間に160.14〜160.15円まで円高が進んだが160円は割れず（フィスコ、OANDA）",
+      "NY時間は160.70円台でじり高（トレーダーズ・ウェブ）"
+    ],
+    "reasons": [
+      "朝方は前日の米ハイテク株安と日経平均の一時1000円安で『低リスク通貨』の円買い（日経『外為17時』）",
+      "午後は日経平均の切り返し・米株先物高で円は伸び悩み、仲値に向けた輸入企業の円売り観測も（日経）",
+      "FRBの引き締め姿勢堅持の見方で米長期金利が底堅くドル買い戻し（フィスコ）。NYではFOMCを翌日に控えて積極的な売買は手控え（トレーダーズ・ウェブ）"
+    ],
+    "authorities": [
+      "12/8に財務省・日銀の為替介入の公式発表や新たな為替けん制発言は確認できず"
+    ],
+    "sources": [
+      {
+        "outlet": "日経（外為17時）",
+        "url": "https://www.nikkei.com/article/DGXZQOFL084SY0Y6A201C2000000/"
+      },
+      {
+        "outlet": "共同通信（中日新聞Web掲載）",
+        "url": "https://www.chunichi.co.jp/article/1350918"
+      },
+      {
+        "outlet": "トレーダーズ・ウェブ（Yahoo!ファイナンス掲載）",
+        "url": "https://finance.yahoo.co.jp/news/detail/53eeef7d98e2b1152fd51b0c13cd7df1b4942fef"
+      },
+      {
+        "outlet": "OANDA（東京10時概況）",
+        "url": "https://www.oanda.jp/lab-education/market_news/mn_1047762_202612081008/"
+      },
+      {
+        "outlet": "フィスコ（財経新聞掲載）",
+        "url": "https://www.zaikei.co.jp/article/20261208/881162.html"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@federalreserve",
+      "post_url": "https://x.com/federalreserve/status/2130327929234075958",
+      "time_jst": "2026-12-09T00:45:32+09:00",
+      "gist": "明日（12/9）午後2時半（日本時間12/10 4:30）にウォーシュ議長がFOMC後の記者会見を行うと告知。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+        "note": "FF金利先物は25bp利上げの確率を約95%と示す。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2130404564146778267",
+      "time_jst": "2026-12-09T05:50:03+09:00",
+      "gist": "米当局、中国人CEOがメガスピードと共謀しエヌビディアの技術を中国へ不正転用したと主張（起訴）。",
+      "tickers": [
+        "NVDA",
+        "SMCI"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
+        "note": "米司法省の公式発表あり（https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china）。スーパー・マイクロは『捜査の対象ではない』と表明し5%超高（CNBC）。"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2130273702369464678",
+      "time_jst": "2026-12-08T21:10:03+09:00",
+      "gist": "エヌビディアの取締役会が四半期報告書（10-Q）提出のさらなる延期を検討とSemaforが報道。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2130273046363574714",
+      "time_jst": "2026-12-08T21:07:27+09:00",
+      "gist": "マイクロソフトのブラッド・スミス社長が『AIは制御を超えつつある』としてAI安全規制を要求。",
+      "tickers": [
+        "MSFT"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+        "note": "同日マイクロソフト株は4%高（CNBC）。ロイターも報道: https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/"
+      }
+    },
+    {
+      "account": "@business（Bloomberg）",
+      "post_url": "https://x.com/business/status/2130373128874262842",
+      "time_jst": "2026-12-09T03:45:08+09:00",
+      "gist": "エヌビディアを揺るがす危機の中心にあるシンガポールのメガスピードの幹部複数が、中国の情報機関と接触していたと報道。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg（X投稿のみ確認、本文未確認）",
+        "url": "https://x.com/business/status/2130373128874262842"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2130390313868943413",
+      "time_jst": "2026-12-09T04:53:26+09:00",
+      "gist": "テスラ株が続落。スペースXとの統合協議打ち切りで『株価に割高感』との指摘。",
+      "tickers": [
+        "TSLA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+        "note": "テスラは約1%安で月曜の10%超安に続落（CNBC）。"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2130393834911682592",
+      "time_jst": "2026-12-09T05:07:25+09:00",
+      "gist": "成長性で圧倒の米国株が投資家を魅了、23時間取引で時差の壁も低く（日本の個人投資家向け特集）。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "日経（X投稿のみ確認）",
+        "url": "https://x.com/nikkei/status/2130393834911682592"
+      }
+    },
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2130387112579182788",
+      "time_jst": "2026-12-09T04:40:42+09:00",
+      "gist": "『中国は本当にすごい。米国は太陽光などで追い上げが必要』。テスラとスペースXはそれぞれ年100GWの生産能力に向けて構築中と投稿。合併破談への直接言及は窓内で見当たらず。",
+      "tickers": [
+        "TSLA",
+        "SPCX"
+      ],
+      "news_article": null
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2130311445183398058",
+      "time_jst": "2026-12-08T23:40:02+09:00",
+      "gist": "米国の輸出が過去最高水準に達したと主張（トランプ政権の経済政策の成果としてアピール）。",
+      "tickers": [],
+      "news_article": null
+    }
+  ],
+  "move_causes": [
+    {
+      "name": "ダウ工業株30種",
+      "change_pct": 0.63,
+      "change_points": 318.19,
+      "close": 50738.8,
+      "reason": "4営業日ぶり反発（3日続落止まる）。ソフトウエア関連のハイテク株が支え（CNBC、時事）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "S&P500",
+      "change_pct": 0.48,
+      "close": 7257.08,
+      "reason": "ハイテク主導で反発。ハイパースケーラー（アマゾン、メタ）やマイクロソフトが支え、半導体は軟調（ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": 0.84,
+      "close": 24026.1,
+      "reason": "ソフトウエア・サイバーセキュリティ株の買い戻し。前日までの2日続落から反発",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "マイクロソフト（MSFT）",
+      "change_pct_approx": "約+4%（CNBC）",
+      "reason": "ブラッド・スミス社長のAI安全規制提言と同日に上昇。S&P500ITセクターを下支え（ロイターは取引時間中+2.2%）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        }
+      ]
+    },
+    {
+      "name": "サイバーセキュリティ株",
+      "detail": "クラウドストライク約5%高、パロアルト3%高（CNBC）。Global X サイバーセキュリティETF（BUG）は6%高で前日の4%安を帳消し。セイルポイントは利益見通し上方修正で11%高（CNBC）。パランティア4%近く高",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "エヌビディア（NVDA）",
+      "change_pct_approx": "取引時間中1.1%安（ロイター）。正確な終値は5媒体で未確認",
+      "reason": "過去4営業日で16%超下落（ロイター）。序盤は反発したが失速。10-Q提出期限（12/9）を前に取締役会が再延期を検討との報道、メガスピード経由の対中不正転用で米司法省が中国人CEOを起訴。個人投資家は押し目買い（CNBC、ロビンフッド）",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-ai-firms-recover-fed-focus-2026-12-08/"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "テスラ（TSLA）",
+      "change_pct_approx": "約1%安（CNBC）",
+      "reason": "スペースXとの合併協議打ち切り（月曜10%超安）の余波で続落。統合協議はマスク氏の支配権の程度を巡る対立でも難航（Semafor報道、CNBC経由）。ウェドブッシュのアイブス氏は『いずれ合併する』との見方",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "スペースX（SPCX）",
+      "change_pct_approx": "序盤約1.5%高（CNBC、取引時間中）",
+      "reason": "過去3営業日で8.3%下落後に持ち直し。ウルフ・リサーチは『大幅な希薄化を避けられた』と評価",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "スーパー・マイクロ（SMCI）",
+      "change_pct_approx": "5%超高（CNBC、引け前後）",
+      "reason": "エヌビディア製品の対中密輸事件で『当社は捜査の対象ではない』と声明",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "決算・個別",
+      "detail": "シノプシス8%超高（好決算・強気見通し）、ルルレモン7%超安（10-12月見通しが予想を大幅に下回る）、ペトコは時間外14%安、シティグループ2%安（FT報道：同意命令継続）、AT&T 3%超安、トール・ブラザーズ5%安（いずれもCNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "マクロ指標",
+      "detail": "7-9月期の非農業部門労働生産性は+4.9%で2020年以来の高さ（予想4.5%、BLS、CNBC）。NFIB中小企業楽観指数は約2年ぶり低水準（CNBC）。ビットコインは2.1%安の4万6595ドル、3カ月で40%超下落（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-08.md（日本時間12/10木 4:00のFOMC）",
+      "result": "未到来。12/8から2日間の会合が始まった。FF金利先物は25bp利上げ（4.00〜4.25%へ）の確率約95%（CNBC）。ウォーシュ議長の会見は日本時間12/10 4:30（@federalreserve）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "FRB公式X",
+          "url": "https://x.com/federalreserve/status/2130327929234075958"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-07.md・12-08.md（エヌビディア10-Q遅延）",
+      "result": "延長期限は12/9（水）。取締役会の一部がさらなる延期を検討とSemaforが報道（ロイター）。12/8時点で提出は確認できず。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-08.md（12/10木 22:30 CPI、前回3.7%・予想3.7%）",
+      "result": "未到来。予定どおり。",
+      "sources": [
+        {
+          "outlet": "BLS公式",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-08.md（今週のブロードコム、コストコ決算）",
+      "result": "未到来。ブロードコム・アドビは12/9（水）引け後（日本時間12/10朝）、コストコは12/10引け後の予定（前日の調査ファイルによる。今回は再確認していない）。",
+      "sources": []
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-08（火）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-09（水）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25金はクリスマスで休場）"
+      },
+      "low_volume_note": "通常取引。出来高の特記は5媒体で未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-08（火）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2027/1/1〜1/3も休業）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_12_08": "60,012.33円（前日比388.97円高、+0.65%、3営業日ぶり反発・6万円回復。日経、ロイター）。朝方は一時1000円ほど下落（日経）",
+    "sources": [
+      "https://www.nikkei.com/article/DGXZQOFL07BU00X01C26A2000000/",
+      "https://www.reuters.com/jp/markets/japan/3EYKOQR3SBNVDHL3MCSB64IN6E-2026-12-08/"
+    ]
+  },
+  "limitations": [
+    "ロイター英語版は本文を取得できず、検索結果の見出し・要約部分のみ確認（ナスダック・S&P500の途中経過、エヌビディア1.1%安は取引時間中の数字）",
+    "エヌビディア、マイクロソフト、テスラなど個別株の正確な終値・終値ベース騰落率は5媒体で確認できず（CNBC・ロイターの概数を明記して使用）",
+    "ドル円の現在値は共同通信（日本時間6時）。ロイター・ブルームバーグ・日経の早朝の数字は未確認。NY時間だけの高値・安値は未確認で、12/8全体の参考レンジ（トレーダーズ・ウェブ）を使用",
+    "ブルームバーグのメガスピード幹部と中国情報機関の接触報道はX投稿のみで本文未確認",
+    "@realDonaldTrump の窓内の投稿は検索で見つからず",
+    "ブロードコム・アドビ・コストコの決算日は今回再確認していない"
+  ]
+}
