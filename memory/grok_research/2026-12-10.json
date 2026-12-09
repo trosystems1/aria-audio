@@ -1,0 +1,445 @@
+{
+  "generated": "2026-12-10T06:34:15+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-09（水）米国セッション（通常取引）。FOMC結果は日本時間12/10 4:00",
+    "japan": "2026-12-10（木）配信回",
+    "x_window_utc": "2026-12-09T09:00:00Z〜2026-12-09T21:30:00Z",
+    "notes": "①FRBが全会一致で0.25%利上げ（4.00〜4.25%）、2027年も少なくとも2回の追加利上げを示唆（FRB声明・CNBC）。②ドル円は発表後に一時161.68円（7/30以来の高値）、NY終値161.19円（OANDA・フィスコ・ロイター）。③3指数は一時1.2〜1.5%安から引けにかけ急速に戻し、ほぼ横ばい（S&P+0.01%、ナスダック+0.16%、ダウ−3.63ドル、CNBC）。④マイクロン+11%（自社株買い制限の失効）、エヌビディア+2%超（10-Q期限日）、テスラ−4%台、アドビ−5.66%＋時間外も下落、ブロードコムは好決算で時間外2〜3%高。⑤今夜22:30に米11月CPI、日本時間12/11 4:00にフアンCEOの下院情報委（非公開）。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "160円超えが続くなか、FOMCのタカ派利上げで一時161.68円（7月30日以来、約4カ月ぶりの円安水準）。1日1円以上の変動ではないが、7月の日米協調介入の前の水準163円が視野に入ったとロイターが報じ、日銀の12/17〜18会合（1.5%への利上げ観測）も控える。日本の視聴者へのインパクトは指数より大きい",
+    "usdjpy_now": "161円11〜12銭（共同通信、日本時間12/10 6:00時点）",
+    "change_vs_prev_day": "共同の表示で前日比0円10銭の円安・ドル高。ロイターはNY時間に0.44%高の161.46円（発表直後時点）、FXStreetは約0.25%高と報道。前日12/9朝6時の共同は160円78〜79銭",
+    "session_high": "161.68円（日本時間12/10 4:15、FOMC発表直後。OANDA・フィスコ）",
+    "session_low": "160.95円（日本時間12/10 5:04、議長会見中。OANDA・フィスコ）",
+    "ny_close": "161.19円（フィスコ）",
+    "milestones": [
+      "FOMC発表前161.25円近辺→発表直後161.48円→4:15に161.68円（7/30以来の高値）（OANDA）",
+      "日経は『161円60銭台、およそ4カ月ぶりの円安・ドル高水準』と報道（4:26 JST）",
+      "ロイター分析: 7月の協調介入の前の水準163円が視野。政府関係者は『現時点で直ちに行動が必要な状況ではない』"
+    ],
+    "reasons": [
+      "FRBの全会一致の0.25%利上げと、2027年末のドット中央値4.6%（9月4.1%）＝あと2回の利上げ示唆で日米金利差拡大の見方（FRB・OANDA・CNBC）",
+      "会見中は、米長期金利の低下とウォーシュ議長が来年の道筋を示さなかったことで一時売り戻し（CNBC・FXStreet・フィスコ）",
+      "日銀は12/17〜18会合で1.25%→1.5%へ利上げの公算（ロイター関係筋、共同）。ただ連続・大幅利上げには慎重との声（ロイター）"
+    ],
+    "authorities": [
+      "木原官房長官: 日米当局は高い緊張感をもって為替を注視（ロイター、12/9）",
+      "12/9〜10朝に財務省・日銀の介入の公式発表は確認できず"
+    ],
+    "sources": [
+      {
+        "outlet": "Reuters（Euronext掲載）",
+        "url": "https://live.euronext.com/en/financial-news/us-dollar-jumps-after-fed-delivers-hawkish-rate-hike"
+      },
+      {
+        "outlet": "日経",
+        "url": "https://www.nikkei.com/article/DGXZQOGN09DAI0Z01C26A2000000/"
+      },
+      {
+        "outlet": "Reuters（分析記事、Investing.com掲載）",
+        "url": "https://www.investing.com/news/economy-news/analysisyens-quiet-unraveling-set-to-test-tokyos-nerve-5075440"
+      },
+      {
+        "outlet": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike"
+      },
+      {
+        "outlet": "共同通信（沖縄タイムス掲載、6時）",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1985138"
+      },
+      {
+        "outlet": "OANDA証券",
+        "url": "https://www.oanda.jp/lab-education/market_news/fomc-dec-2026-review/"
+      },
+      {
+        "outlet": "フィスコ（ザイFX!掲載）",
+        "url": "https://zai.diamond.jp/articles/-/500514"
+      },
+      {
+        "outlet": "ロイター（日銀関係筋、Yahoo!ニュース掲載）",
+        "url": "https://news.yahoo.co.jp/articles/2b7fb8c3af3c155742ac4a77a6b28320fb7751ed"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@federalreserve",
+      "post_url": "https://x.com/federalreserve/status/2130739491954712849",
+      "time_jst": "2026-12-10T04:00:56+09:00",
+      "gist": "FOMC声明を公表。0.25%利上げで4.00〜4.25%、12対0の全会一致。『委員会は物価の安定を実現する』。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "FRB公式（FOMC声明）",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "note": "CNBCも全会一致・2027年に少なくとも2回の追加利上げ示唆と報道"
+      }
+    },
+    {
+      "account": "@federalreserve",
+      "post_url": "https://x.com/federalreserve/status/2130739562838470690",
+      "time_jst": "2026-12-10T04:01:13+09:00",
+      "gist": "経済見通し（ドット・チャート）を公表。2027年末の中央値4.6%（9月4.1%）。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+        "note": "2027年に少なくとも2回、3回目まであと1票だった"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2130760653639991425",
+      "time_jst": "2026-12-10T05:25:02+09:00",
+      "gist": "ウォーシュ議長、トランプ政権（ハープ補佐官）からの利下げ要求メールは自分は受け取っておらず、他の理事から聞いたと説明。決定は大統領の圧力から独立。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+        "note": "ハープ補佐官がFRB理事にトランプ氏の利下げ要求を伝えたとCNBCが報道"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2130765689518465179",
+      "time_jst": "2026-12-10T05:45:02+09:00",
+      "gist": "ウォーシュ議長『金融環境を見るとき、まず株式市場を見るわけではない』。株安を気にして政策を変えない姿勢。",
+      "tickers": [
+        "SPX"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2130740594037211232",
+      "time_jst": "2026-12-10T04:05:19+09:00",
+      "gist": "ブルームバーグ: FRBは0.25%利上げし、2027年に追加で50bpの利上げを想定。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "FRB公式（FOMC声明）",
+        "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2130747162795372644",
+      "time_jst": "2026-12-10T04:31:25+09:00",
+      "gist": "円が161円台後半、一時4カ月ぶり安値に下落。NYダウは500ドル超下げ（その後ほぼ横ばいで引け）。",
+      "tickers": [
+        "USDJPY",
+        "DJI"
+      ],
+      "news_article": {
+        "outlet": "日経",
+        "url": "https://www.nikkei.com/article/DGXZQOGN09DAI0Z01C26A2000000/"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2130757732386963463",
+      "time_jst": "2026-12-10T05:13:25+09:00",
+      "gist": "【日経特報】東証が取引時間の延長を検討へ。米国の23時間取引化に対抗し、夕方・早朝を視野。",
+      "tickers": [
+        "8697.T"
+      ],
+      "news_article": {
+        "outlet": "日経（X投稿のリンク先、本文は会員限定で未確認）",
+        "url": "https://x.com/nikkei/status/2130757732386963463"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2130663505657516295",
+      "time_jst": "2026-12-09T22:59:00+09:00",
+      "gist": "エヌビディアのフアンCEOが12/10に議会（下院情報委）に出席予定。中国スパイ疑惑の人物との関係と中国のAI半導体入手が焦点。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "米下院委員会カレンダー（公式）",
+        "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632",
+        "note": "12/10（木）14:00 ET＝日本時間12/11 4:00、非公開"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2130691458399162614",
+      "time_jst": "2026-12-10T00:50:04+09:00",
+      "gist": "メガスピード、エヌビディア製品の密輸捜査で名前の出たシャオ氏に自社を代表する権限を与えたことはないと表明。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg（X投稿のみ、本文未確認）",
+        "url": "https://x.com/business/status/2130691458399162614"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "name": "S&P500",
+      "change_pct": 0.01,
+      "close": 7258.07,
+      "reason": "FOMC後に一時1.4%安まで売られたが、長期金利の低下で引けにかけ急速に戻す。銀行・小売りが軟調、半導体が下支え（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": 0.16,
+      "close": 24063.38,
+      "reason": "一時1.5%安から切り返して続伸。マイクロン・エヌビディアなど半導体が支え（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "ダウ工業株30種",
+      "change_pct": -0.01,
+      "change_points": -3.63,
+      "close": 50735.17,
+      "reason": "一時600ドル近く（約1.2%）下げた後、ほぼ横ばいで引け（CNBC、日経マーケットデータ安値50,151.32）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "日経マーケットデータ",
+          "url": "https://www.nikkei.com/marketdata/quote/DJI/"
+        }
+      ]
+    },
+    {
+      "name": "マイクロン（MU）",
+      "change_pct": 11,
+      "reason": "CHIPS法に伴う2年間の大規模自社株買い制限が12/9で失効。約351.6億ドルの自社株買い枠が使えるとの思惑（CNBCは『11%高』）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Investing.com（ロイター系、補足）",
+          "url": "https://www.investing.com/news/stock-market-news/micron-jumps-10-as-35-billion-buyback-authorization-becomes-available-5077113"
+        }
+      ]
+    },
+    {
+      "name": "エヌビディア（NVDA）",
+      "change_pct": "2%超（Investing.comの表で+2.35%、132.82ドル）",
+      "reason": "延長された10-Q提出期限（12/9 17:30 ET＝日本時間12/10 7:30）に間に合うとのSemafor報道で5日続落から反発。日本時間6:30時点でSEC EDGARに10-Qはまだ無し",
+      "sources": [
+        {
+          "outlet": "Investing.com（ロイター系）",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "SEC EDGAR",
+          "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q"
+        }
+      ]
+    },
+    {
+      "name": "テスラ（TSLA）",
+      "change_pct": "約−4.3%（Investing.comの表、349.02ドル）",
+      "reason": "スペースXとの合併協議打ち切り後3日続落、4日続落（バロンズ）。5媒体での終値確認はできず",
+      "sources": [
+        {
+          "outlet": "Barron's（WSJ系列）",
+          "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-robo-taxi-35e7b4c5"
+        }
+      ]
+    },
+    {
+      "name": "アドビ（ADBE）",
+      "change_pct": -5.66,
+      "close": 208.1,
+      "reason": "通常取引で5.66%安。引け後の9〜11月期決算は予想を上回ったが、2027年度売上高見通し（279〜281億ドル）が市場予想（290億ドル）に届かず時間外でさらに6.5%超安",
+      "sources": [
+        {
+          "outlet": "Investing.com（ロイター配信写真付き記事）",
+          "url": "https://www.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5077409"
+        }
+      ]
+    },
+    {
+      "name": "ブロードコム（AVGO）",
+      "change_pct": "時間外で約2%高（CNBC）",
+      "reason": "8〜10月期は売上高354.4億ドル（予想348.8億ドル）、調整後EPS3.91ドル（予想3.81ドル）。AI半導体売上高は前年比245%増の223億ドル。11〜1月期の売上高見通し387億ドル（予想372億ドル）。株価は4カ月連続下落で6月の最高値から3分の1超下げていた",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        }
+      ]
+    },
+    {
+      "name": "ノーザン・トラスト（NTRS）",
+      "change_pct": -6.49,
+      "close": 158.29,
+      "reason": "ゴールドマン・サックスの金融会議で2026年の収入見通しを引き下げ（独aktiencheck）。銀行株ETFは8日続落ペース（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "ビットコイン・暗号資産株",
+      "change_pct": "ビットコイン+6.5%（5万ドル台回復）、コインベース+9%、ストラテジー+8%",
+      "reason": "グーグルの量子計算の論文で、量子コンピューターによる解読懸念が和らいだ（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-08.md・12-09.md（日本時間12/10 4:00のFOMC）",
+      "result": "0.25%利上げで4.00〜4.25%、全会一致（10月は10対2）。2027年末ドット中央値4.6%＝あと2回の利上げ示唆。ウォーシュ議長『委員会は物価の安定を実現する』。株は一時大幅安からほぼ横ばいに戻す",
+      "sources": [
+        {
+          "outlet": "FRB公式（FOMC声明）",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "OANDA証券",
+          "url": "https://www.oanda.jp/lab-education/market_news/fomc-dec-2026-review/"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-07.md〜12-09.md（エヌビディア10-Q、期限12/9）",
+      "result": "期限は12/9 17:30 ET（日本時間12/10 7:30）。Semaforは期限内に提出予定と報道。日本時間6:30時点でSEC EDGARに10-Qは未掲載で、提出の有無は配信時点で未確定の可能性",
+      "sources": [
+        {
+          "outlet": "Investing.com（ロイター系）",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818"
+        },
+        {
+          "outlet": "SEC EDGAR",
+          "url": "https://data.sec.gov/submissions/CIK0001045810.json"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-08.md（ブロードコム・アドビ決算、12/9引け後）",
+      "result": "ブロードコムは予想超え・強い見通しで時間外約2%高。アドビは予想超えも来期見通しが弱く時間外6.5%超安",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        },
+        {
+          "outlet": "Investing.com",
+          "url": "https://www.investing.com/news/earnings/adobe-shares-fall-after-q4-beat-as-fy27-outlook-disappoints-5077409"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-08.md（12/10木 22:30 米11月CPI）",
+      "result": "未到来。予想は前年比3.7%、前月比−0.1%、コア前月比+0.2%（Kiplinger、ブルームバーグ調査も3.7%）",
+      "sources": [
+        {
+          "outlet": "BLS公式",
+          "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+        },
+        {
+          "outlet": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/economy/november-cpi-report-what-the-inflation-data-is-expected-to-show"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-08.md（コストコ決算）",
+      "result": "未到来。12/10（木）引け後（コール13:15 PT＝日本時間12/11 6:15ごろ）、コストコIR",
+      "sources": [
+        {
+          "outlet": "Costco IR",
+          "url": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Results-2026-Z57h_BiEq5/default.aspx"
+        }
+      ]
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-09（水）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-10（木）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25金はクリスマスで休場）"
+      },
+      "low_volume_note": "通常取引。出来高の特記は5媒体で未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-09（水）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2027/1/1〜1/3も休業）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_12_09": {
+      "close": 59354.99,
+      "change": -657.34,
+      "change_pct": -1.1,
+      "source": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261209&idx=nk225"
+    },
+    "boj_meeting": "12/17（木）〜18（金）。1.5%への利上げ観測（ロイター関係筋・共同、日経QUICKの日銀ウオッチャー調査でもほぼ全員が予想）",
+    "tse_hours": "東証が取引時間の延長を検討（日経特報、X投稿で確認、本文未確認）"
+  },
+  "limitations": [
+    "ロイターの為替記事はEuronext掲載版、ロイターの分析記事・エヌビディア・アドビ記事はInvesting.com掲載版で確認",
+    "ドル円の前日比は資料で差がある（共同+0.10円、ロイター+0.44%は発表直後時点、FXStreet約+0.25%）。NY時間だけの高値・安値はOANDA・フィスコの数字（ロイター・ブルームバーグでは未確認）",
+    "テスラ・エヌビディア・アドビ・ノーザン・トラストの終値と騰落率はInvesting.comのデータ表によるもので、5媒体の記事では確認できず。テスラの下落理由はバロンズ（WSJ系列）",
+    "エヌビディアの10-Qは日本時間6:30時点でEDGAR未掲載。期限（日本時間7:30）前のため、提出の有無は未確定",
+    "ブロードコム・アドビの時間外の値動きは引け直後の数字で、配信時点では変わっている可能性",
+    "@realDonaldTrump の窓内の投稿は見つからず。トランプ氏の利下げ要求はCNBCの報道（ハープ補佐官のメール）とTruth Social投稿の報道で確認",
+    "東証の取引時間延長検討とメガスピードの声明は、日経・ブルームバーグのX投稿のみで本文未確認",
+    "NYSE・JPXの休場カレンダーは今回再確認しておらず、前回確認の内容を使用"
+  ]
+}
