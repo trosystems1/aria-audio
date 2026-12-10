@@ -1,0 +1,470 @@
+{
+  "generated": "2026-12-11T06:35:40+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-10（木）米国セッション（通常取引）。米11月CPIは日本時間12/10 22:30",
+    "japan": "2026-12-11（金）配信回",
+    "x_window_utc": "2026-12-10T09:00:00Z〜2026-12-10T21:35:00Z",
+    "notes": "①3指数が約3%の急落。ダウ−1,586.58ドル（−3.13%）の49,148.59で11/5以来最悪の日、S&P500−2.91%の7,046.57、ナスダック−3.03%の23,334.34、VIXは26超（CNBC）。②原因はエヌビディア出資のNscaleがアンソロピック向けウェストバージニアのデータセンター建設を資金調達難で一時停止（WSJ報道→ロイター・CNBC）したことによるAI投資の資金繰り懸念と、根強いインフレ（CPI前年比3.7%）による追加利上げ観測。③ドル円は161.74円まで上昇し7/30以来の高値を更新、NY引け161.69円（フィスコ）。④エヌビディア−5.46%（年初来安値に接近）、キャタピラー約−8%、AMD・インテル約−7%、ブロードコムは唯一上昇のハイテク株（+1.99%）。⑤大取の日経平均先物夜間は1,730円安の58,300円。今日は日本のメジャーSQ。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "160円超えが続くなか、米CPI後のドル買いで一時161.74円と7月の日米協調介入以来（7/30以来）の円安水準を2日連続で更新。1日1円以上の変動ではないが、ドル指数も2025年3月以来の高値で、政府・日銀の介入警戒が強まっている。日本の視聴者へのインパクトは指数より大きい",
+    "usdjpy_now": "161.69円（ダイヤモンド・オンライン マーケットラボ、日本時間12/11 6:22更新。フィスコのNY終値も161円69銭）",
+    "change_vs_prev_day": "約0.6円の円安・ドル高（マーケットラボ表示で前日比+0.62円。CNBC掲載のロイター記事は0.4%の円安で161.70円）",
+    "session_high": "161.74円（フィスコ。DZHは日本時間12/11 0時前後に一時161.70円＝7/30以来の高値と報道。161.74円の正確な時刻は未確認）",
+    "session_low": "160.96円（フィスコ、NY時間の安値）",
+    "ny_close": "161.69円（フィスコ）",
+    "milestones": [
+      "12/10 22:30のCPI発表直後は小動き、その後米10年債利回りが4.99%台へ上がるとドル買いが進み、24時時点で161.64円、一時161.70円（DZH）→161.74円（フィスコ）",
+      "前日（FOMC直後）の高値161.68円を上回り、7月下旬の協調介入以来の円安水準（TBS・ブルームバーグ）",
+      "ドル指数は1%高の105.71で2025年3月以来の高値、ユーロは2025年4月以来の安値（CNBC掲載のロイター記事）"
+    ],
+    "reasons": [
+      "米11月CPIは前年比3.7%、コア2.9%と予想どおりだが高止まり。FOMCが示した2027年の2回利上げ観測が続き、1月の追加利上げ確率は約80%（CME FedWatch、CNBC/ロイター）",
+      "米株急落の中でも、金利差に支えられたドル買いが優勢（CNBC掲載のロイター記事『The dollar is still king』）",
+      "日銀は12/17〜18会合で利上げに前向きな姿勢を明確にしなければ円が一段安になり、介入警戒が再燃する恐れ（ブルームバーグ、12/10）"
+    ],
+    "authorities": [
+      "財務省関係者『効果がなければ介入は行わない』との声、一方で投機筋けん制で踏み切る可能性も（テレビ朝日、12/10 19:42。5媒体外）",
+      "ロイター（12/9）: 政府内で協調介入の機運は高まらず、『次の一手』を定められず",
+      "12/10〜11朝に財務省・日銀による介入やレートチェックの公式発表は確認できず"
+    ],
+    "sources": [
+      {
+        "outlet": "CNBC（ロイター配信）",
+        "url": "https://www.cnbc.com/2026/12/10/dollar-federal-reserve-hike-yen.html"
+      },
+      {
+        "outlet": "Reuters（Euronext掲載）",
+        "url": "https://live.euronext.com/en/financial-news/dollar-nears-21-month-highs-after-us-inflation-data"
+      },
+      {
+        "outlet": "ブルームバーグ（TBS CROSS DIG掲載）",
+        "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3148701?display=1"
+      },
+      {
+        "outlet": "ロイター（dメニュー掲載）",
+        "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261209054"
+      },
+      {
+        "outlet": "フィスコ（ザイFX!掲載、補足）",
+        "url": "https://zai.diamond.jp/articles/-/500600"
+      },
+      {
+        "outlet": "DZHフィナンシャルリサーチ（ザイFX!掲載、補足）",
+        "url": "https://zai.diamond.jp/articles/-/500583"
+      },
+      {
+        "outlet": "ダイヤモンド・オンライン マーケットラボ（補足）",
+        "url": "https://diamond.jp/list/market/chart-detail"
+      },
+      {
+        "outlet": "テレビ朝日（補足）",
+        "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554247.html"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2131133410429034939",
+      "time_jst": "2026-12-11T06:06:14+09:00",
+      "gist": "ダウが1,500ドル下げ、11月初め以来最悪の日。エヌビディアは2026年の安値に迫る。",
+      "tickers": [
+        "^DJI",
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+      }
+    },
+    {
+      "account": "@WSJ",
+      "post_url": "https://x.com/WSJ/status/2131097998062940527",
+      "time_jst": "2026-12-11T03:45:31+09:00",
+      "gist": "速報: 新たなインフレ指標とAIの資金繰り不安で、ダウが1,400ドル安。",
+      "tickers": [
+        "^DJI"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com掲載）",
+        "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2131099897407402254",
+      "time_jst": "2026-12-11T03:53:04+09:00",
+      "gist": "エヌビディアのフアンCEOが下院情報委への書面証言で、中国のスパイとされる人物との不倫は『重大な個人的過ち』で『安全保障上の判断を誤った』と謝罪。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2131125560751304896",
+      "time_jst": "2026-12-11T05:35:02+09:00",
+      "gist": "フアン氏が議員に、中国によるAI半導体へのアクセス管理を強化すると説明。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Devdiscourse掲載）",
+        "url": "https://www.devdiscourse.com/article/international/4019693-nvidia-ceo-unveils-plans-to-keep-ownership-of-some-chips-in-smuggling-crackdown",
+        "note": "CNBCも、海外でAIシステムの所有権をエヌビディアが持ち続け、クラウド事業者に顧客の開示を求める販売方式の見直しと報道"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2131136729377624182",
+      "time_jst": "2026-12-11T06:19:25+09:00",
+      "gist": "NVIDIA、『半導体レンタル』で密輸防止。議会聴取でフアン氏表明。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2131102549054791994",
+      "time_jst": "2026-12-11T04:03:36+09:00",
+      "gist": "エヌビディア株は、フアン氏のCEO復帰後に積み上げた9,520億ドルの上昇分を12営業日ほどで帳消しにするペース。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+        "note": "CNBCも『フアン氏復帰前の水準を下回った』と報道"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2131118013050974477",
+      "time_jst": "2026-12-11T05:05:03+09:00",
+      "gist": "データセンター開発会社がウェストバージニアの建設を停止し、AI投資ブームの持続性に疑問。キャタピラー株が急落。",
+      "tickers": [
+        "CAT"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com掲載）",
+        "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2131092140994297968",
+      "time_jst": "2026-12-11T03:22:14+09:00",
+      "gist": "『トランプ大統領の経済政策が成果』として、11月の消費者物価がガソリン安で下がったとのアクシオス記事を引用。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+        "note": "CNBC: CPIは前月比−0.1%、前年比3.7%、コア前月比+0.2%・前年比2.9%、いずれも予想どおり"
+      }
+    },
+    {
+      "account": "@federalreserve",
+      "post_url": "https://x.com/federalreserve/status/2131070143409086746",
+      "time_jst": "2026-12-11T01:54:50+09:00",
+      "gist": "FRB・FDIC・OCCが、銀行の自己資本規制の枠組みを見直す最終規則を公表（GSIBサーチャージなど）。",
+      "tickers": [
+        "KBWB"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+        "note": "同日、銀行株ETF（KBWB）は3%安で直近高値から20%超下落（CNBC）。規則との因果は未確認"
+      }
+    }
+  ],
+  "x_statements_notes": "トランプ大統領の『金利政策は狂っている（INSANE!）』はTruth Social投稿でX（@realDonaldTrump）では窓内に見つからず。CNBCが報道: https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+  "move_causes": [
+    {
+      "name": "ダウ工業株30種",
+      "change_pct": -3.13,
+      "change_points": -1586.58,
+      "close": 49148.59,
+      "reason": "11/5以来最悪の日。データセンター建設停止を受けたキャタピラー急落（約8%安）が指数を押し下げ、CPI後の追加利上げ懸念で銀行株も安い（CNBC・ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+        }
+      ]
+    },
+    {
+      "name": "S&P500",
+      "change_pct": -2.91,
+      "close": 7046.57,
+      "reason": "11業種すべて下落、情報技術が最大の重し。AIの資金繰り懸念＋インフレ高止まりによる利上げ懸念、年末の節税売りも（ロイター）。IBのソズニック氏は7,000の支持線を再び試すと予想（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": -3.03,
+      "close": 23334.34,
+      "reason": "半導体指数も急落。エヌビディア・AMD・インテル安（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "VIX",
+      "value": "26超",
+      "reason": "急落で恐怖指数が上昇（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "エヌビディア（NVDA）",
+      "change_pct": -5.46,
+      "close": 125.57,
+      "reason": "直近7営業日で6日目の下落、2026年の安値に接近。10-Qで修正再表示はなかったが『重要な不備』を開示し、データセンター提携先の資金・土地・電力確保の難しさを初めて警告、パートナー向け保証の最大額は95億ドル増の1,180億ドル。フアン氏の報酬を年1ドルに減額。同日、下院情報委の非公開聴取で謝罪し、海外向けは所有権を保持する販売方式に見直すと表明（ロイター・CNBC）",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-filing-calms-investor-fears-over-restatement-but-worries-linger-5079962"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        }
+      ]
+    },
+    {
+      "name": "キャタピラー（CAT）",
+      "change_pct": "約−8%（CNBC『almost 8%』）",
+      "reason": "Nscaleと組んで天然ガス発電を供給予定だったウェストバージニアのデータセンター（アンソロピック向け）が資金調達難で建設停止。年初来でマイナスに転落（CNBC・ブルームバーグ）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "コアウィーブ（CRWV）・ネビウス（NBIS）",
+      "change_pct": "約−6%・約−10%（CNBC）",
+      "reason": "ネオクラウド銘柄がNscaleの資金難報道で売られる（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "AMD・インテル",
+      "change_pct": "いずれも約−7%（CNBC）",
+      "reason": "半導体株全面安（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "ブロードコム（AVGO）",
+      "change_pct": 1.99,
+      "close": 322.66,
+      "reason": "2027年度のAI半導体売上見通しを引き上げ、ハイテク株で唯一の上昇（ロイター）。日中は一時4%高（CNBC）",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "シエナ（CIEN）",
+      "change_pct": "−11%超（CNBC、日中）",
+      "reason": "8〜10月期の調整後EPS 1.89ドルが予想2.08ドルに届かず（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "アドビ（ADBE）",
+      "change_pct": "下落（ロイター。率は5媒体で未確認）",
+      "reason": "2027年度売上見通しの中央値が市場予想を下回る（ロイター）",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-10.md（12/10 22:30 米11月CPI）",
+      "result": "前月比−0.1%、前年比3.7%、コア前月比+0.2%・前年比2.9%。すべて予想どおり。10月は総合+0.4%・コア+0.3%。株は発表後に急落",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-10.md（今週のコストコ決算）",
+      "result": "9〜11月期（11/22まで）の売上高757.7億ドル（予想750.4億ドル）、1株利益5.66ドル（予想4.95ドル）でともに予想超え。株は時間外でほぼ横ばいの1,074ドル前後（ロイター）。通常取引は1.38%安の1,066.32ドル（CNBCの株価ページ）",
+      "sources": [
+        {
+          "outlet": "Reuters（StreetInsider掲載）",
+          "url": "https://www.streetinsider.com/Reuters/Costco+beats+quarterly+estimates+on+resilient+demand/27463052.html"
+        },
+        {
+          "outlet": "Costco公式（GlobeNewswire）",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3419636/0/en/costco-wholesale-corporation-reports-first-quarter-fiscal-year-2027-operating-results.html"
+        },
+        {
+          "outlet": "CNBC（株価ページ）",
+          "url": "https://www.cnbc.com/quotes/COST"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-10.json（エヌビディア10-Q、期限12/9）",
+      "result": "期限内に提出（SEC受付12/9 16:41 ET＝日本時間12/10 6:41）。修正再表示なし、内部統制の『重要な不備』を開示。それでも株は12/10に5.46%安",
+      "sources": [
+        {
+          "outlet": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000101-index.htm"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-filing-calms-investor-fears-over-restatement-but-worries-linger-5079962"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-10.json（日本時間12/11 4:00 フアンCEOの下院情報委・非公開）",
+      "result": "書面証言で不倫を『重大な個人的過ち』と謝罪、エヌビディアの半導体が中国に流出したことを認めた。海外の一部顧客向けにAIシステムの所有権を保持し、クラウド事業者に顧客開示を求める販売方式の見直しを表明",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+        },
+        {
+          "outlet": "Reuters（Devdiscourse掲載）",
+          "url": "https://www.devdiscourse.com/article/international/4019693-nvidia-ceo-unveils-plans-to-keep-ownership-of-some-chips-in-smuggling-crackdown"
+        }
+      ]
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-10（木）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-11（金）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25金はクリスマスで休場）"
+      },
+      "low_volume_note": "通常取引。出来高の特記は5媒体で未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-10（木）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2027/1/1〜1/3も休業）"
+      },
+      "today_note": "12/11（金）は12月限のメジャーSQ（日経225先物・オプションの清算値が朝の始値で決まる）",
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_12_10": {
+      "close": 59814.04,
+      "change": 459.05,
+      "change_pct": 0.77,
+      "note": "前日の米半導体株高で反発。米国のデータセンター建設計画の遅れ報道で一時下げる場面も（日経）",
+      "source": "https://www.nikkei.com/article/DGXZQOFL105RO0Q6A211C2000000/"
+    },
+    "nikkei_futures_night": {
+      "contract": "2027年3月限",
+      "close": 58300,
+      "change": -1730,
+      "vs_cash_close": -1514.04,
+      "source": "https://www.nikkei.com/article/DGXZQOFL1102L0R11C26A2000000/"
+    },
+    "upcoming": "米国は来週に11月小売売上高・PPI、12/18にトリプルウィッチング。日銀会合は12/17（木）〜18（金）"
+  },
+  "limitations": [
+    "ドル円の高値161.74円の正確な時刻（日本時間）は未確認。NY時間の高値・安値・終値はフィスコの数字で、ロイター・ブルームバーグではNY終値を確認できず",
+    "ロイター記事はInvesting.com・Euronext・StreetInsider・Devdiscourse・dメニュー掲載版で確認。ブルームバーグ記事はTBS CROSS DIG掲載版",
+    "ダウ・S&P・ナスダックの終値はCNBCの確定値を採用（ロイターの速報値はS&P −2.88%・7,048.73など僅差）",
+    "エヌビディア（−5.46%、125.57ドル）とブロードコム（+1.99%、322.66ドル）の終値はロイター記事ページ掲載の表。キャタピラー・AMD・インテル・コアウィーブ・ネビウスはCNBCの概数のみ。アドビの下落率とシエナの終値は未確認",
+    "コストコの通常取引終値はCNBCの株価ページの数字。決算説明会の内容は未確認",
+    "トランプ大統領のFRB批判はTruth Social投稿をCNBCが報道したもので、@realDonaldTrumpの窓内のX投稿は見つからず",
+    "FRBの自己資本規制の最終規則と銀行株安の因果関係は確認していない",
+    "メジャーSQ・来週の予定の出典は5媒体外（JPXの用語説明・民間カレンダー）"
+  ]
+}
