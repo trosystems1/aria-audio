@@ -1,0 +1,764 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-11T08:52:43+09:00",
+ "source": "vault: ARIA米国株速報/失敗DB/読み",
+ "note": "ローカルの生成物。本番（n8n・GitHub）はこのファイルを読まない。verified の規則だけが自動置き換えの元になる。",
+ "counts": {
+  "notes": 54,
+  "by_pattern": {
+   "A": 18,
+   "B": 4,
+   "C": 6,
+   "D": 9,
+   "E": 4,
+   "F": 1,
+   "G": 6,
+   "H": 6
+  },
+  "by_status": {
+   "open": 21,
+   "recurring": 4,
+   "resolved": 29
+  },
+  "verified_rules": 0,
+  "watch": 22
+ },
+ "rules": [],
+ "watch": [
+  {
+   "id": "RD-0009",
+   "surface": "難しい",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "なんしい",
+   "correct_reading": "むずかしい",
+   "tests": 1
+  },
+  {
+   "id": "RD-0010",
+   "surface": "コスト増",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "コストぞう",
+   "correct_reading": "コストぞう",
+   "tests": 1
+  },
+  {
+   "id": "RD-0011",
+   "surface": "生産者物価指数",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "生産者もの 歌詞数",
+   "correct_reading": "せいさんしゃぶっかしすう",
+   "tests": 2
+  },
+  {
+   "id": "RD-0015",
+   "surface": "CNN・ANTHROPIC・OPENAI",
+   "pattern": "D",
+   "status": "open",
+   "heard_as": "略語の読みを検品が報告",
+   "correct_reading": "",
+   "tests": 3
+  },
+  {
+   "id": "RD-0017",
+   "surface": "Muse",
+   "pattern": "D",
+   "status": "open",
+   "heard_as": "ニュース",
+   "correct_reading": "みゅーず",
+   "tests": 2
+  },
+  {
+   "id": "RD-0019",
+   "surface": "急伸",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "休止",
+   "correct_reading": "きゅうしん",
+   "tests": 3
+  },
+  {
+   "id": "RD-0021",
+   "surface": "地合い",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "試合",
+   "correct_reading": "じあい",
+   "tests": 2
+  },
+  {
+   "id": "RD-0022",
+   "surface": "フアン",
+   "pattern": "D",
+   "status": "open",
+   "heard_as": "FOM",
+   "correct_reading": "ふぁん",
+   "tests": 3
+  },
+  {
+   "id": "RD-0025",
+   "surface": "会合",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "開業",
+   "correct_reading": "かいごう",
+   "tests": 3
+  },
+  {
+   "id": "RD-0027",
+   "surface": "拮抗",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "傾向",
+   "correct_reading": "きっこう",
+   "tests": 1
+  },
+  {
+   "id": "RD-0029",
+   "surface": "底堅い",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "底が高",
+   "correct_reading": "そこがたい",
+   "tests": 2
+  },
+  {
+   "id": "RD-0031",
+   "surface": "値動き",
+   "pattern": "A",
+   "status": "recurring",
+   "heard_as": "音動き",
+   "correct_reading": "ねうごき",
+   "tests": 3
+  },
+  {
+   "id": "RD-0033",
+   "surface": "評価",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "強化",
+   "correct_reading": "ひょうか",
+   "tests": 3
+  },
+  {
+   "id": "RD-0034",
+   "surface": "繰り返す中",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "くりかえすちゅう",
+   "correct_reading": "くりかえすなか",
+   "tests": 1
+  },
+  {
+   "id": "RD-0036",
+   "surface": "イーライ",
+   "pattern": "D",
+   "status": "open",
+   "heard_as": "依頼",
+   "correct_reading": "いーらい",
+   "tests": 3
+  },
+  {
+   "id": "RD-0037",
+   "surface": "終値",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "終わり年",
+   "correct_reading": "おわりね",
+   "tests": 3
+  },
+  {
+   "id": "RD-0040",
+   "surface": "相場",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "あいば",
+   "correct_reading": "そうば",
+   "tests": 3
+  },
+  {
+   "id": "RD-0041",
+   "surface": "重荷",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "主に（字幕）",
+   "correct_reading": "おもに",
+   "tests": 3
+  },
+  {
+   "id": "RD-0042",
+   "surface": "46銘柄",
+   "pattern": "E",
+   "status": "open",
+   "heard_as": "英語のように読んだ",
+   "correct_reading": "よんじゅうろくめいがら",
+   "tests": 2
+  },
+  {
+   "id": "RD-0043",
+   "surface": "全面高・全面安・自社株買い・値幅・始値・ドル安・売買代金・上下両院・海外投資家（9語）",
+   "pattern": "A",
+   "status": "open",
+   "heard_as": "ぜんめんこう・かぶかい・めはば・だいけん・たいがい ほか",
+   "correct_reading": "",
+   "tests": 4
+  },
+  {
+   "id": "RD-0048",
+   "surface": "値動き",
+   "pattern": "C",
+   "status": "recurring",
+   "heard_as": "年動き（要耳確認）",
+   "correct_reading": "ねうごき",
+   "tests": 2
+  },
+  {
+   "id": "RD-0054",
+   "surface": "値動き（恐怖指数の定型文）",
+   "pattern": "C",
+   "status": "recurring",
+   "heard_as": "ね・動き（12/2〜12/11 の10本すべて）",
+   "correct_reading": "ねうごき（1語で）",
+   "tests": 2
+  }
+ ],
+ "dict_audit": {
+  "dict_path": "/Users/junichi/Development/aria-audio/memory/dict/tts_reading.json",
+  "entries": 46,
+  "kana_only": 36,
+  "kana_only_unverified": 36,
+  "kana_only_list": [
+   {
+    "from": "Muse",
+    "to": "みゅーず",
+    "added": "2026-09-22",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0017"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "米国債",
+    "to": "べいこくさい",
+    "added": "2026-09-23",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0018"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "急伸",
+    "to": "きゅうしん",
+    "added": "2026-09-24",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0019"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "地合い",
+    "to": "じあい",
+    "added": "2026-09-26",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0021"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "フアン",
+    "to": "ふぁん",
+    "added": "2026-09-29",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0022"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "会合",
+    "to": "かいごう",
+    "added": "2026-10-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0025"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "拮抗",
+    "to": "きっこう",
+    "added": "2026-10-09",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0027"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 1,
+     "made": 2
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "総じて底堅",
+    "to": "そうじてそこがた",
+    "added": "2026-10-14",
+    "verified_in_sentence": false,
+    "notes": [],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 1,
+     "made": 2
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "逆行高",
+    "to": "ぎゃっこうだか",
+    "added": "2026-10-17",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0030"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "値動き",
+    "to": "ねうごき",
+    "added": "2026-10-17",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0031",
+     "RD-0048",
+     "RD-0054"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "第1四半期",
+    "to": "だいいちしはんき",
+    "added": "2026-10-17",
+    "verified_in_sentence": false,
+    "notes": [],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "第2四半期",
+    "to": "だいにしはんき",
+    "added": "2026-10-17",
+    "verified_in_sentence": false,
+    "notes": [],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 2,
+     "made": 1
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "第3四半期",
+    "to": "だいさんしはんき",
+    "added": "2026-10-17",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0024",
+     "RD-0032"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "第4四半期",
+    "to": "だいよんしはんき",
+    "added": "2026-10-17",
+    "verified_in_sentence": false,
+    "notes": [],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "先物",
+    "to": "さきもの",
+    "added": "2026-10-17",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0028",
+     "RD-0032"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "ディフェンシブ",
+    "to": "でぃふぇんしぶ",
+    "added": "2026-10-17",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0023"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "評価",
+    "to": "ひょうか",
+    "added": "2026-10-20",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0033"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "繰り返す中",
+    "to": "くりかえすなか",
+    "added": "2026-10-20",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0034"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 1,
+     "made": 2
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "相場",
+    "to": "そうば",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0040"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "重荷",
+    "to": "おもに",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0041"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "終値",
+    "to": "おわりね",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0032",
+     "RD-0037"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "イーライ",
+    "to": "いーらい",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0036"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "1四半期",
+    "to": "いちしはんき",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "2四半期",
+    "to": "にしはんき",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "3四半期",
+    "to": "さんしはんき",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0024",
+     "RD-0032"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "4四半期",
+    "to": "よんしはんき",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "全面高",
+    "to": "ぜんめんだか",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "全面安",
+    "to": "ぜんめんやす",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "自社株買い",
+    "to": "じしゃかぶがい",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "値幅",
+    "to": "ねはば",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 1,
+     "made": 2
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "始値",
+    "to": "はじめね",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "made": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "ドル安",
+    "to": "どるやす",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 2,
+     "made": 1
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "売買代金",
+    "to": "ばいばいだいきん",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "made": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "上下両院",
+    "to": "じょうげりょういん",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_script": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "海外投資家",
+    "to": "かいがいとうしか",
+    "added": "2026-11-06",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0043"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "made": 3
+    },
+    "verified_by_synthesis": false
+   },
+   {
+    "from": "ベイ",
+    "to": "べい",
+    "added": "2026-11-11",
+    "verified_in_sentence": false,
+    "notes": [
+     "RD-0045"
+    ],
+    "test_sentences": 3,
+    "test_origin": {
+     "past_tts_input": 3
+    },
+    "verified_by_synthesis": false
+   }
+  ],
+  "kana_with_3plus_tests": 36,
+  "corpus_path": "/Users/junichi/Development/aria-context/yomi_db/verification_corpus.json"
+ },
+ "validation": {
+  "errors": [],
+  "warnings": [
+   "RD-0007 スーパーマイクロコンピュータ: 試し文が3件未満 (1)",
+   "RD-0009 難しい: 試し文が3件未満 (1)",
+   "RD-0010 コスト増: 試し文が3件未満 (1)",
+   "RD-0011 生産者物価指数: 試し文が3件未満 (2)",
+   "RD-0012 GAFAM: 試し文が3件未満 (1)",
+   "RD-0017 Muse: 試し文が3件未満 (2)",
+   "RD-0020 タカ派: 試し文が3件未満 (2)",
+   "RD-0021 地合い: 試し文が3件未満 (2)",
+   "RD-0024 第3四半期・3四半期: 試し文が3件未満 (2)",
+   "RD-0027 拮抗: 試し文が3件未満 (1)",
+   "RD-0029 底堅い: 試し文が3件未満 (2)",
+   "RD-0030 逆行高: 試し文が3件未満 (2)",
+   "RD-0034 繰り返す中: 試し文が3件未満 (1)",
+   "RD-0042 46銘柄: 試し文が3件未満 (2)",
+   "RD-0047 米国: 試し文が3件未満 (2)",
+   "RD-0048 値動き: 試し文が3件未満 (2)",
+   "RD-0049 チャンネル名（ARIAの米国株速報）: 試し文が3件未満 (2)",
+   "RD-0050 べい連邦公開市場委員会: 試し文が3件未満 (2)",
+   "RD-0051 CPI（消費者物価指数）など括弧の略語: 試し文が3件未満 (2)",
+   "RD-0054 値動き（恐怖指数の定型文）: 試し文が3件未満 (2)"
+  ]
+ }
+}
