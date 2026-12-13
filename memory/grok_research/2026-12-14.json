@@ -1,0 +1,419 @@
+{
+  "generated": "2026-12-14T06:37:37+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-11（金）米国セッション（通常取引）＋週末（12/12〜12/13）のニュース",
+    "japan": "2026-12-14（月）配信回（週報）",
+    "x_window_utc": "2026-12-11T21:35:00Z〜2026-12-13T21:40:00Z",
+    "notes": "金曜の数字は12/12回で扱い済み（ナスダック+1.09%の23,587.96、S&P500+0.28%の7,066.17、ダウ−0.31%の48,993.88）。S&P500は10/6の最高値から9.6%下、年初来+3.2%まで縮小（ロイター週間展望）。週末の主な材料：①今週の米国はオラクル決算（12/14月 引け後）、マイクロン決算（12/17木 引け後）、11月小売売上高（水曜）、ラトニック商務長官の上院銀行委証言（12/17木、エヌビディア問題の輸出管理）（ロイター）。②G20首脳会議が12/14（月）からトランプ氏のドラル（フロリダ）で2日間。ベトナムとの貿易協定に月曜署名予定、インドとも可能性。米中首脳の夕食会は火曜、1/10期限の米中貿易休戦の延長が焦点（ロイター）。③ドル円は週明けオセアニアで161.30円台と小動き（DZH）。金曜NYは161.35〜45銭で4日ぶり反発（日経）。ブルームバーグは『円は7週のうち6週下落』と報道。④日銀は12/17〜18会合で1.5%への利上げがロイター調査で70人全員の予想。⑤WSJ報道：オープンAIが第4四半期の法人向け売上目標を42%下回る（ブルームバーグ）、ペプシコ取締役会がラグアルタCEOの後任候補を検討（CNBC）。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "160円超えの円安水準（161円台）が週をまたいで続いている。7月末の協調介入以来の水準で、財務相・財務官の口先介入後も161円台前半。週末の新たな当局発言や実弾介入は確認できず。1日1円以上の変動ではない",
+    "usdjpy_now": "161.30円台（DZH、12/14月 6:05 JST 週明けオセアニア）",
+    "change_vs_prev_day": "金曜NY終値（161.35〜45銭、日経）からほぼ横ばい。金曜NYは前日比25銭の円高・ドル安（日経）",
+    "session_high": "金曜NYのドル高値161.42円（日経『円の安値161円42銭』）。時刻は未確認",
+    "session_low": "金曜NYのドル安値161.10円（日経『円の高値161円10銭』）。時刻は未確認",
+    "ny_close": "161.35〜45銭（日経、12/11 NY）",
+    "milestones": [
+      "160円超えが続き、12/10 NYで一時161円台後半＝約4カ月ぶりの円安（日経）",
+      "ブルームバーグ（@business 12/12 7:20 JST）：円は7週のうち6週目の下落で、今年の日米協調介入の水準近辺",
+      "週明け早朝は161.30円台で小動き（DZH）"
+    ],
+    "reasons": [
+      "FRBの追加利上げ観測：フェドウオッチで2027年1月の利上げ確率は約8割（日経）",
+      "金曜は週末前の持ち高調整と原油安（WTI−5.8%）で円買い（日経）",
+      "財務省の円安けん制（片山財務相『いつでもちゅうちょなく果断な措置』、三村財務官『行きすぎた動きは当然是正される』）で介入警戒（日経）",
+      "日銀12/17〜18会合で1.5%への利上げ予想（ロイター調査で70人全員）。ただFRBのペースに追いつけるかが疑問視（ロイター）",
+      "日経 12/13『円安5年、着地点見えぬ介入の限界』：介入は投機には効くが実需の円売りには効きにくい"
+    ],
+    "authorities": [
+      "週末（12/12〜13）の財務省・日銀の新たな為替発言は確認できず",
+      "実弾介入・レートチェックの公式発表は確認できず"
+    ],
+    "sources": [
+      {
+        "outlet": "日経（NQN）",
+        "url": "https://www.nikkei.com/article/DGXZQOFL11CSC0R11C26A2000000/"
+      },
+      {
+        "outlet": "DZH（ザイFX!掲載、補足）",
+        "url": "https://zai.diamond.jp/articles/-/500678"
+      },
+      {
+        "outlet": "Bloomberg（@business）",
+        "url": "https://x.com/business/status/2131514396002185521"
+      },
+      {
+        "outlet": "Reuters（Investing.com掲載、日銀調査）",
+        "url": "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661"
+      },
+      {
+        "outlet": "日経",
+        "url": "https://www.nikkei.com/article/DGXZQOCD112UQ0R11C26A2000000/"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@SecScottBessent",
+      "post_url": "https://x.com/SecScottBessent/status/2132173227434643822",
+      "time_jst": "2026-12-14T02:58:05+09:00",
+      "gist": "G20を前に、最新のGDPで米国が他の先進国を引き離していると投稿。個人消費が支え、第3四半期の実質GDPは年率4.3%成長。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "なし",
+        "url": "",
+        "note": "数字は本人投稿のみ。5媒体での裏付けは未確認"
+      }
+    },
+    {
+      "account": "@SecScottBessent",
+      "post_url": "https://x.com/SecScottBessent/status/2132115946873442411",
+      "time_jst": "2026-12-13T23:10:29+09:00",
+      "gist": "G20首脳会議の前夜、KKRのジョー・ベイ共同CEOとJPモルガンのジェイミー・ダイモンCEOと、米国を世界一の投資先にする政策について議論。",
+      "tickers": [
+        "KKR",
+        "JPM"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com掲載）",
+        "url": "https://www.investing.com/news/world-news/weakened-trump-goes-to-g20-in-florida-in-search-of-win-5083926",
+        "note": "ベッセント長官らがG20準備で先にマイアミ入り"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2132124344394387715",
+      "time_jst": "2026-12-13T23:43:51+09:00",
+      "gist": "（@RapidResponse47のリポスト）グリアUSTR代表がG20を展望、『いくつか貿易協定を用意した。ベトナムと協定に署名する』。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "Reuters（Investing.com掲載）",
+        "url": "https://www.investing.com/news/world-news/weakened-trump-goes-to-g20-in-florida-in-search-of-win-5083926",
+        "note": "ベトナムは米国の工業製品の関税をすべてゼロに、農産品もほぼ撤廃。月曜に署名予定"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2131514396002185521",
+      "time_jst": "2026-12-12T07:20:08+09:00",
+      "gist": "円は7週のうち6週目の下落、今年の日米協調介入を招いた水準の近くにとどまる。",
+      "tickers": [
+        "USDJPY"
+      ],
+      "news_article": {
+        "outlet": "日経（NQN）",
+        "url": "https://www.nikkei.com/article/DGXZQOFL11CSC0R11C26A2000000/"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2132222800626631124",
+      "time_jst": "2026-12-14T06:15:05+09:00",
+      "gist": "『アメリカ売り』から1年、ドルは新年に向けて急伸している。",
+      "tickers": [
+        "DXY"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg",
+        "url": "https://x.com/business/status/2132222800626631124",
+        "note": "記事本文は未確認"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2131578547374334394",
+      "time_jst": "2026-12-12T11:35:03+09:00",
+      "gist": "WSJ報道：オープンAIが第4四半期の売上目標を多くの事業で下回り、法人向け製品は目標比42%未達。",
+      "tickers": [
+        "MSFT",
+        "ORCL"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2131881797877105043",
+      "time_jst": "2026-12-13T07:40:03+09:00",
+      "gist": "WSJ報道：ペプシコの取締役会がラグアルタCEOの交代を検討。",
+      "tickers": [
+        "PEP"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2132146043437420599",
+      "time_jst": "2026-12-14T01:10:04+09:00",
+      "gist": "投資家は年末反発のきっかけを待ち続けているが、期待したイベントはことごとく空振り。",
+      "tickers": [
+        "^GSPC"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Devdiscourse掲載、週間展望）",
+        "url": "https://www.devdiscourse.com/article/international/4020553-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2131635173754012076",
+      "time_jst": "2026-12-12T15:20:03+09:00",
+      "gist": "NY連銀が準備金管理のための買い入れ（RMP）を再開。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://x.com/Reuters/status/2131635173754012076",
+        "note": "記事本文は未確認"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2131957638837465366",
+      "time_jst": "2026-12-13T12:41:25+09:00",
+      "gist": "円安5年、着地点見えぬ介入の限界。2027年はさらなる剣が峰も。",
+      "tickers": [
+        "USDJPY"
+      ],
+      "news_article": {
+        "outlet": "日経",
+        "url": "https://www.nikkei.com/article/DGXZQOCD112UQ0R11C26A2000000/"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2132204772304273860",
+      "time_jst": "2026-12-14T05:03:26+09:00",
+      "gist": "日経平均7万円台回復をにらむ、2027年の証券各社予想。非AIで利益成長。",
+      "tickers": [
+        "^N225"
+      ],
+      "news_article": {
+        "outlet": "日経",
+        "url": "https://x.com/nikkei/status/2132204772304273860",
+        "note": "記事本文は未確認"
+      }
+    },
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2131804590106431526",
+      "time_jst": "2026-12-13T02:33:15+09:00",
+      "gist": "『仕事や家のものを買う前にGrokに最良の製品と価格を調べさせれば、すぐに何千ドルも節約できる』と投稿。",
+      "tickers": [
+        "TSLA"
+      ],
+      "news_article": {
+        "outlet": "なし",
+        "url": "",
+        "note": "報道の裏付けなし。本人の投稿としてのみ"
+      }
+    }
+  ],
+  "x_statements_notes": "@realDonaldTrump・@federalreserve の窓内の市場関連X投稿は見つからず。@elonmusk はほかに短文・リポスト中心（テスラ、スターリンク、ボーリング・カンパニーのベガス2駅追加など）。",
+  "move_causes": [
+    {
+      "name": "S&P500（週間）",
+      "change_pct": "週間で3%超安、2週続落（12/12回既報、CNBC）",
+      "close": 7066.17,
+      "reason": "FOMCの利上げと2027年の追加利上げ示唆、AI投資の持続性への不安（Nscaleのデータセンター建設停止）で週間大幅安。10/6の最高値から9.6%下、年初来+3.2%（ロイター）",
+      "sources": [
+        {
+          "outlet": "Reuters（Devdiscourse掲載）",
+          "url": "https://www.devdiscourse.com/article/international/4020553-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合・ダウ（12/11金）",
+      "change_pct": "ナスダック+1.09%、ダウ−0.31%",
+      "close": "ナスダック23,587.96、ダウ48,993.88",
+      "reason": "12/12回既報。ハイテクの買い戻しと原油安、エネルギー株安（CNBC・ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "ペプシコ（PEP）",
+      "change_pct": "週末のニュースのため値動きなし（月曜の反応に注目）",
+      "reason": "WSJ報道で取締役会がラグアルタCEOの後任候補と、ボトリング事業の再フランチャイズ化などを検討（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html"
+        }
+      ]
+    },
+    {
+      "name": "オープンAI関連（MSFT・ORCLなど）",
+      "change_pct": "週末のニュースのため値動きなし",
+      "reason": "WSJ報道：法人向け売上が目標比42%未達、11月は主要顧客向け売上が急減（ブルームバーグ）。今夜のオラクル決算でAIデータセンターの資金調達が焦点（ロイター）",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-12.md（月曜の週報で来週のPPI発表を伝える／日本時間12/16 22:30）",
+      "result": "ロイター週間展望では、今週は生産者物価・製造業・住宅の指標、水曜に11月小売売上高。PPIの正確な発表日時は今回は公式で再確認できず（前回台本の日本時間12/16 22:30を引き継ぎ）",
+      "sources": [
+        {
+          "outlet": "Reuters（Devdiscourse掲載）",
+          "url": "https://www.devdiscourse.com/article/international/4020553-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-12.json（12/17〜18 日銀会合）",
+      "result": "ロイター調査でエコノミスト70人全員が1.5%への0.25%利上げを予想",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/economy-news/boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year-reuters-poll-5077661"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-07.json upcoming（ラトニック商務長官の上院銀行委証言 12/17）",
+      "result": "12/17（木）に予定どおり。エヌビディア問題を受け輸出管理の監督が焦点（ロイター）",
+      "sources": [
+        {
+          "outlet": "Reuters（Devdiscourse掲載）",
+          "url": "https://www.devdiscourse.com/article/international/4020553-wall-st-week-ahead-investors-seek-balm-in-tech-earnings-after-bruising-week"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-12.json（為替介入警戒）",
+      "result": "週末の新たな当局発言・介入発表は確認できず。週明けは161.30円台",
+      "sources": [
+        {
+          "outlet": "DZH（ザイFX!掲載）",
+          "url": "https://zai.diamond.jp/articles/-/500678"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "event": "G20首脳会議（フロリダ・ドラル）",
+      "time_jst": "12/14（月）〜15（火）米国時間",
+      "note": "ベトナムと貿易協定署名（月曜）、米中首脳夕食会（火曜）、1/10期限の米中休戦延長（ロイター）"
+    },
+    {
+      "event": "オラクル 第2四半期決算",
+      "time_jst": "12/14（月）米国引け後＝12/15（火）朝",
+      "note": "オラクル公式・ロイター。クラウド売上とデータセンターの資金調達が焦点"
+    },
+    {
+      "event": "米11月小売売上高",
+      "time_jst": "水曜（米国時間）",
+      "note": "ロイター。時刻は未確認"
+    },
+    {
+      "event": "米PPI",
+      "time_jst": "12/16（水）22:30（前回台本より、今回未再確認）",
+      "note": ""
+    },
+    {
+      "event": "ラトニック商務長官の上院銀行委証言",
+      "time_jst": "12/17（木）米国時間",
+      "note": "ロイター"
+    },
+    {
+      "event": "マイクロン 第1四半期決算",
+      "time_jst": "12/17（木）米国引け後＝12/18（金）朝",
+      "note": "ロイター"
+    },
+    {
+      "event": "ナイキ、ゼネラル・ミルズ、レナー決算",
+      "time_jst": "今週",
+      "note": "ロイター"
+    },
+    {
+      "event": "日銀金融政策決定会合",
+      "time_jst": "12/17〜18",
+      "note": "1.5%への利上げ予想（ロイター調査70人全員）"
+    },
+    {
+      "event": "米国トリプルウィッチング",
+      "time_jst": "12/18（金）米国時間",
+      "note": "前回ファイルより引き継ぎ"
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-11（金）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-12（土）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（翌12/25金はクリスマスで休場）"
+      },
+      "low_volume_note": "通常取引。出来高の数字は5媒体で未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-11（金）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2027/1/1〜1/3も休業）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_12_11": {
+      "close": 57564.61,
+      "change": -2249.43,
+      "change_pct": -3.76,
+      "source": "https://www.nikkei.com/article/DGXZQOFL115630R11C26A2000000/",
+      "note": "12/12回既報"
+    },
+    "nikkei_futures_night_12_11": {
+      "close": 58580,
+      "change": 820,
+      "note": "12/12ファイルより（株探、5媒体外）"
+    },
+    "outlook": "日経：2027年の証券各社予想は日経平均7万円台回復をにらむ（@nikkei 12/14 5:03）"
+  },
+  "limitations": [
+    "週明け早朝のドル円はDZH（ザイFX!）の『161.30円台』のみで、ロイター・ブルームバーグの週明け水準は未確認",
+    "金曜NYのドル円の高値・安値の時刻は未確認",
+    "週末の財務省・日銀幹部の為替発言は見つからなかった",
+    "ベッセント長官の『第3四半期GDP年率4.3%』は本人投稿のみで、5媒体の記事では未確認",
+    "米PPIの発表日時は今回は公式で再確認していない（前回台本の12/16 22:30を引き継ぎ）。小売売上高の発表時刻も未確認",
+    "ブルームバーグの『ドル急伸』記事、NY連銀の買い入れ再開記事、日経の2027年予想記事は見出し（X投稿）のみで本文未確認",
+    "WSJ原文は未確認（ブルームバーグ・CNBCの転電で確認）",
+    "@realDonaldTrump の窓内のX投稿は見つからなかった（Truth Socialは確認していない）",
+    "NYSE・東証の休場日程は前回ファイルの確認結果を引き継ぎ、今回は公式ページを再取得していない",
+    "ロイター記事はInvesting.com・Devdiscourse掲載版で確認"
+  ]
+}
