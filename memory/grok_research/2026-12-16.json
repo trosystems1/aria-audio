@@ -1,0 +1,537 @@
+{
+  "generated": "2026-12-16T06:33:24+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-15（火）米国セッション（通常取引）",
+    "japan": "2026-12-16（水）配信回",
+    "x_window_utc": "2026-12-15T09:00:00Z〜2026-12-15T21:35:00Z",
+    "notes": "ドル円が7月30日（日米協調介入）以来、約4カ月半ぶりに162円台。NYでは米コアPPI上振れ後に162.14円まで上昇、その後161円後半に押し戻し。米株は3指数そろって下落、ダウは786ドル安で5日続落・年初来マイナス転落、ナスダックも年初来マイナス。エヌビディアは対中輸出（規制準拠品）停止報道で3%超安・年初来安値。オラクルは決算好感で約10%高。米コアPPIは前月比+0.4%（予想+0.2%）、NY連銀ウィリアムズ総裁は来年の追加利上げを示唆。G20最終日、米中首脳の夕食会は作成時点で結果未確認。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "心理的節目の162円を7月30日（政府・日銀の円買い介入日）以来、約4カ月半ぶりに突破。東京16時台に162.02円（ロイター）、NY時間は米コアPPI上振れ後に162.14円（Fisco）まで円安。その後は株安による米金利低下で161円後半へ押し戻し。1日1円以上の変動ではない（NY時間の値幅は約0.47円）",
+    "usdjpy_now": "161.76〜161.77円（日経、12/16 6:23 JST）。ロイターNY終盤の最終値は161.775円",
+    "change_vs_prev_day": "前日比0.09円の円高・ドル安（日経、12/16 6:23 JST時点）。東京17時時点では前日比17銭（日経）〜21銭（産経）の円安だった",
+    "session_high": "162.14円（Fisco：NY市場、米コアPPI発表後。共同は日本時間12/15 22:40に162.05〜15円と報道）。東京時間の高値は162.02円（ロイター・日経、16時台）",
+    "session_low": "161.67円（Fisco：NY市場、株安・米金利低下で反落した後。日本時間12/16 4時前後）",
+    "milestones": [
+      "162円台は7月30日以来、約4カ月半ぶり（ロイター・日経・時事）。7月30日は政府・日銀が円買い介入を実施（時事＝Japan Times）",
+      "東京では仲値にかけて161.96円まで上昇も162円手前で反落、その後16時台に162.02円（ロイター）",
+      "NY朝（日本時間22:40）162.05〜15円（共同）、高値162.14円（Fisco）",
+      "ドル指数は一時106台と2025年3月以来の高値、8週連続上昇をうかがう（ロイター）"
+    ],
+    "reasons": [
+      "米国の追加利上げ観測と日米金利差の拡大観測（ロイター・日経・産経）。FRBは先週25bp利上げし、2027年にあと2回の利上げを見込む（ロイター）",
+      "米11月コアPPIが前月比+0.4%と予想（+0.2%）を上回り、ドル買い（Fisco・CNBC）",
+      "NY連銀ウィリアムズ総裁『来年もいくらかの追加引き締めが適切となる可能性が高い』（CNBC・ロイター）",
+      "介入警戒が上値を抑制：『162〜164円ではいつ介入が入ってもおかしくない』（国内銀行ディーラー、ロイター）。トレイダーズ証券・井口氏は円売りポジションが大きくなく介入効果は限定的と指摘（ロイター）",
+      "日銀会合（12/17〜18）では利上げ予想（ロイター・FXStreet）。日経は米の協調介入はFRB利上げと『チグハグ』でハードルが高いと分析"
+    ],
+    "authorities": [
+      "12/15の財務省・日銀幹部の新たな円安けん制発言は確認できず（財務省の12/15会見概要ページは作成時点で未掲載）",
+      "直近の公式発言は12/11片山財務相『必要があればいつでもちゅうちょなく果断な措置』（NHK・財務省会見概要）",
+      "実弾介入・レートチェックの公式発表は確認できず"
+    ],
+    "sources": [
+      {
+        "outlet": "ロイター（外為オンライン掲載）",
+        "url": "https://www.gaitameonline.com/reuters/outdir/20261215nRTROPT20261215071838KCN3XK0SQ.html"
+      },
+      {
+        "outlet": "ロイター（外為オンライン掲載、東京午後3時）",
+        "url": "https://www.gaitameonline.com/reuters/outdir/20261215nRTROPT20261215063158KCN3XK0N0.html"
+      },
+      {
+        "outlet": "Reuters（Investing.com掲載）",
+        "url": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+      },
+      {
+        "outlet": "日経（マーケットトップ、レート）",
+        "url": "https://www.nikkei.com/markets/"
+      },
+      {
+        "outlet": "日経（米の円買い協調介入にハードル）",
+        "url": "https://www.nikkei.com/article/DGXZQOCD148AH0U6A211C2000000/"
+      },
+      {
+        "outlet": "Fisco（NY為替概況、補足）",
+        "url": "https://home.kingsoft.jp/news/pr/fisco/0009340020261216007.html"
+      },
+      {
+        "outlet": "共同通信（Yahoo!ニュース掲載、補足）",
+        "url": "https://news.yahoo.co.jp/articles/7bdd9b42d1c534a6d9ef409cba147360a3284c60"
+      },
+      {
+        "outlet": "産経（補足）",
+        "url": "https://www.sankei.com/article/20261215-ZHYPZS4CUFLCLDLPF4YN4KM7NY/"
+      },
+      {
+        "outlet": "時事（Japan Times掲載、補足）",
+        "url": "https://www.japantimes.co.jp/business/2026/12/15/economy/us-dollar-tops-162/"
+      },
+      {
+        "outlet": "財務省 12/11会見概要（公式）",
+        "url": "https://www.mof.go.jp/public_relations/conference/my20261211.html"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2132871227039416589",
+      "time_jst": "2026-12-16T01:11:42+09:00",
+      "gist": "EU加盟国がテスラの監視付きFSD（欧州名『アシステッド・ドライビング』）を圧倒的多数で承認したことに謝意。",
+      "tickers": [
+        "TSLA"
+      ],
+      "news_article": {
+        "outlet": "Reuters（@Reuters）/ CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+        "note": "ロイターは『EV競争で追い風』と報道（https://x.com/Reuters/status/2132893488911917506）。テスラ株は上昇（ロイター）"
+      }
+    },
+    {
+      "account": "@NewYorkFed",
+      "post_url": "https://x.com/NewYorkFed/status/2132929654784750019",
+      "time_jst": "2026-12-16T05:03:52+09:00",
+      "gist": "ウィリアムズ総裁の講演を紹介。総裁は来年もいくらかの追加引き締めが適切となる可能性が高いとの見方。",
+      "tickers": [
+        "^GSPC",
+        "USDJPY"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+        "note": "講演原文はNY連銀公式 https://www.newyorkfed.org/newsevents/speeches/2026/wil261215 。CME FedWatchで1月利上げ確率は82.7%（ロイター）"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2132941298004849116",
+      "time_jst": "2026-12-16T05:50:08+09:00",
+      "gist": "オラクルは急伸したが米株は原油安によるエネルギー株安などで下落。",
+      "tickers": [
+        "ORCL",
+        "XLE"
+      ],
+      "news_article": {
+        "outlet": "Reuters（Investing.com掲載）",
+        "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
+        "note": "オラクルはグーグル・メタと計420億ドルの新規契約"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2132924157104898152",
+      "time_jst": "2026-12-16T04:42:01+09:00",
+      "gist": "エヌビディアが米規制準拠のAI半導体の対中輸出を停止とのロイター報道を紹介。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters（CNBC掲載）",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+        "note": "L20、RTX Pro 5000、RTX Pro 6000Dなど4製品。RTX Pro 5500の12月出荷も中止。中国・香港向け売上は直近四半期110.5億ドル"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2132926874242158988",
+      "time_jst": "2026-12-16T04:52:49+09:00",
+      "gist": "トランプ大統領は習主席とAIの『ガードレール（安全策）』を協議すると発言。ホワイトハウスは夕食会での大きな進展への期待を抑制（@business 2132889628092846463）。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "日経（@nikkei）",
+        "url": "https://x.com/nikkei/status/2132946808263381253",
+        "note": "日経『トランプ氏、国際的なAI規制「断固拒否」 中国と案件ごとに対応』（本文未確認）"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2132928796160389212",
+      "time_jst": "2026-12-16T05:00:27+09:00",
+      "gist": "ラトニック商務長官、対中半導体の対応を巡り上院の追及を受けバイデン前政権を批判。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters（CNBC掲載）",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+        "note": "ラトニック氏は12/17に上院銀行委員会でエヌビディアと対中輸出管理について証言予定"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2132943956686028920",
+      "time_jst": "2026-12-16T06:00:42+09:00",
+      "gist": "共和党議員がトランプ政権に中国の米半導体アクセス取り締まりの拡大を要請。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://x.com/Reuters/status/2132943956686028920",
+        "note": "記事本文は未確認"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2132945530011484575",
+      "time_jst": "2026-12-16T06:06:57+09:00",
+      "gist": "トランプ大統領が記者会見（G20閉幕時）。内容は作成時点で未確認。",
+      "tickers": [],
+      "news_article": {
+        "outlet": "日経（@nikkei）",
+        "url": "https://x.com/nikkei/status/2132948819549577353",
+        "note": "日経『G20首脳宣言、規制緩和で成長促進 エネルギー安定へ安全な航行訴え』（本文未確認）"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2132945536533598331",
+      "time_jst": "2026-12-16T06:06:58+09:00",
+      "gist": "エヌビディアは3%超下落し年初来安値、ダウの重荷に。前日の約3%安と合わせ、ファンCEO復帰後の上昇分を帳消し。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+        "note": "年初来の下落率は36%超（CNBC）"
+      }
+    }
+  ],
+  "x_statements_notes": "@realDonaldTrump の窓内のX投稿は検索で見つからず（G20関連は@WhiteHouseが発信）。@elonmuskの他の投稿（中国の太陽光発電など）は市場材料として弱いため除外。日本の財務省・日銀幹部の窓内の為替発言はX・報道とも確認できず。",
+  "move_causes": [
+    {
+      "name": "ダウ平均",
+      "change_pct": "−1.62%（−786.04ドル、5日続落）",
+      "close": 47713.51,
+      "reason": "米コアPPI上振れとウィリアムズ総裁の追加利上げ示唆でFRBの利上げ継続観測が強まり、エヌビディア安が重荷（CNBC・日経）。年初来でマイナスに転落、11月20日以来（CNBC・ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "日経（マーケット）",
+          "url": "https://www.nikkei.com/markets/"
+        },
+        {
+          "outlet": "時事（補足）",
+          "url": "https://equity.jiji.com/market_conditions/2026121600246"
+        }
+      ]
+    },
+    {
+      "name": "S&P500",
+      "change_pct": "−1.30%",
+      "close": 6893.46,
+      "reason": "オラクル高もハイテク全体の買いにつながらず。11業種中プラスは不動産のみ、エネルギーは原油の4カ月ぶり安値で2%超安、金融は5日続落（ロイター）。月初来では9%超安で4カ月連続安の見通し、実現すれば1941年以来（ロイター）。情報技術セクターは高値から20%超下落の弱気相場（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": "−0.87%",
+      "close": 23106.43,
+      "reason": "朝方は+0.9%で始まるも失速（CNBC）。年初来でマイナス（−0.6%）に（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "時事（補足）",
+          "url": "https://equity.jiji.com/market_conditions/2026121600246"
+        }
+      ]
+    },
+    {
+      "name": "SOX（フィラデルフィア半導体株指数）",
+      "change_pct": "−0.51%（−45.897）",
+      "close": 8840.186,
+      "reason": "ロイターの速報段階では約1%高だったが、引けにかけてマイナスに（日経の確定値）",
+      "sources": [
+        {
+          "outlet": "日経（マーケット）",
+          "url": "https://www.nikkei.com/markets/"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+        }
+      ]
+    },
+    {
+      "name": "エヌビディア（NVDA）",
+      "change_pct": "3%超安、年初来安値。一時119.76ドル（CNBC）",
+      "close": "120ドル割れ（Yahoo Finance、5媒体外）",
+      "reason": "米輸出規制に準拠したAI半導体（L20、RTX Pro 5000/6000Dなど4製品）の対中出荷を停止したとロイターが報道。ファンCEOとアリス・ファン氏の関係を巡る米国の超党派の追及が背景。記録的高値から約50%安（ロイター）。年初来36%超安（CNBC）",
+      "sources": [
+        {
+          "outlet": "Reuters（CNBC掲載）",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+        }
+      ]
+    },
+    {
+      "name": "オラクル（ORCL）",
+      "change_pct": "+9.9%（CNBC）。日経は一時11.5%高",
+      "close": "約108ドル（終値は5媒体で未確認。Exa掲載データで108.35ドル）",
+      "reason": "9〜11月期は売上高221億ドル・調整後EPS2.04ドルで予想超え、12〜2月期売上高は前年比36〜40%増を予想（CNBC）。グーグル・メタと計420億ドルの新規契約、S&P500で上昇率首位（ロイター）。一方、受注残は6,380億ドルに減少、四半期FCFは−244億ドル、負債は約1,350億ドル（CNBC）。年初来はなお44%安（CNBC）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+        },
+        {
+          "outlet": "日経（マーケット見出し）",
+          "url": "https://www.nikkei.com/markets/"
+        }
+      ]
+    },
+    {
+      "name": "テスラ（TSLA）",
+      "change_pct": "上昇（ロイター）。寄り前は+2.5%（CNBC）。終値の率は5媒体で未確認（Exa掲載データで+1.00%、366.18ドル）",
+      "reason": "EU加盟国が監視付き運転支援（FSD、欧州名アシステッド・ドライビング）の域内展開を承認（CNBC・ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+        }
+      ]
+    },
+    {
+      "name": "ファイザー（PFE）",
+      "change_pct": "日中4.6%安（CNBC、2025年5月以来の大幅安ペース）。終値の率は未確認",
+      "reason": "2027年は売上・利益とも5%超の減少見通し（特許切れ）（ロイター）。ヘルスケアETF（XLV）は7日続落ペース（CNBC）",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/pfizer-forecasts-downbeat-2027-as-patent-cliff-looks-too-steep-5087120"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "銀行・金融株",
+      "change_pct": "金融セクターは5日続落（ロイター）。率は未確認",
+      "reason": "FRBの利上げが行き過ぎて景気を大きく減速させる政策ミスへの懸念（CNBC）。欧州でもStoxx600銀行株指数が2.2%安と6月以来の安値（CNBC）",
+      "sources": [
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "米国債・原油",
+      "change_pct": "米10年債利回り4.835%（2bp超低下）、2年債4.683%（5bp超低下）（CNBC）。WTIは反落し76.08ドル（時事）",
+      "reason": "PPI直後は10年債利回りが4.877%まで上昇（Fisco）も、株安で安全資産買い（CNBC）。原油は4カ月ぶり安値でエネルギー株安（ロイター）",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-15.md（『明日の配信では、本日夜発表のPPIの結果をお伝えします』。予想PPI−0.1%、コア+0.2%）",
+      "result": "11月PPIは前月比−0.1%（予想通り）、前年比+5.7%（10月+6.3%）。コアPPIは前月比+0.4%と予想（+0.2%）を上回り、前年比+4.9%。コア上振れで利上げ継続観測が強まり、ダウ786ドル安の一因に",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/economy-news/us-producer-prices-ease-in-november-amid-lower-energy-prices-5087531"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-15.json（オラクル決算後の動き）",
+      "result": "通常取引で+9.9%と急伸、S&P500の上昇率首位。ただ指数全体の買いには波及せず",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+        },
+        {
+          "outlet": "Reuters（Investing.com掲載）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-15.json（米中首脳の夕食会は火曜）",
+      "result": "12/15夜（米東部）にドラルで夕食会。トランプ氏はAIの安全策を協議すると発言、ホワイトハウスは大きな進展への期待を抑制（@business）。結果は作成時点で未確認",
+      "sources": [
+        {
+          "outlet": "Bloomberg（@business）",
+          "url": "https://x.com/business/status/2132889628092846463"
+        },
+        {
+          "outlet": "Reuters（@Reuters）",
+          "url": "https://x.com/Reuters/status/2132933760060436696"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-15.json（エヌビディア輸出管理）",
+      "result": "規制準拠品の対中出荷停止をロイターが報道、株価は3%超安で年初来安値",
+      "sources": [
+        {
+          "outlet": "Reuters（CNBC掲載）",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-15.json（アンソロピックのロックアップ解除は火曜）",
+      "result": "最大3億300万株が売却可能に。株価は上昇（IBD、5媒体外。率は未確認）",
+      "sources": [
+        {
+          "outlet": "Investor's Business Daily（補足）",
+          "url": "https://www.investors.com/news/technology/anthropic-stock-ipo-lock-up-expiration/"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-15.json（162円目前・介入警戒）",
+      "result": "162円を突破（東京162.02円、NY162.14円）。当局の新たな発言・介入は確認できず",
+      "sources": [
+        {
+          "outlet": "ロイター（外為オンライン掲載）",
+          "url": "https://www.gaitameonline.com/reuters/outdir/20261215nRTROPT20261215071838KCN3XK0SQ.html"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "event": "米11月小売売上高",
+      "time_jst": "12/16（水）22:30",
+      "note": "米東部8:30（各社プレビュー）。市場予想は前月比0.0%（ブルームバーグ調査、Finimize経由で5媒体本文は未確認）"
+    },
+    {
+      "event": "ラトニック商務長官の上院銀行委員会証言（エヌビディア・対中輸出管理）",
+      "time_jst": "12/17（木）米国時間",
+      "note": "ロイター"
+    },
+    {
+      "event": "日銀金融政策決定会合",
+      "time_jst": "12/17（木）〜18（金）",
+      "note": "利上げ予想（ロイター）"
+    },
+    {
+      "event": "ECB・英中銀の会合",
+      "time_jst": "12/17（木）",
+      "note": "ECBは今年3回目の利上げ予想、英中銀は25bp利上げ確率約80%（ロイター）"
+    },
+    {
+      "event": "マイクロン決算",
+      "time_jst": "12/17（木）米国引け後",
+      "note": "前回ファイル（ロイター・CNBC）から引き継ぎ"
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-15（火）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-16（水）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日の短縮取引。翌12/25（金）はクリスマスで休場（NYSE公式で再確認）"
+      },
+      "low_volume_note": "通常取引。出来高の数字は5媒体で未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-15（火）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2027/1/1〜1/3も休業。JPX公式で再確認）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "japan_reference": {
+    "nikkei225_12_15": {
+      "close": 58198.21,
+      "change": -485.35,
+      "change_pct": -0.83,
+      "source": "https://www.nikkei.com/markets/",
+      "note": "AI・半導体株安で反落、一時5万8000円割れ（ロイター見出し）。日経平均先物は12/16 6:00の夜間取引で57,710円（620円安）"
+    },
+    "japan_adr": "日本株ADRはほぼ全面安、みずほFG・三菱UFJ安、ホンダは上昇（日経）"
+  },
+  "limitations": [
+    "ドル円のNY終値（日本時間7:00）は作成時点で未確定。現在値は日経の161.76〜161.77円（6:23 JST）",
+    "NY時間の高値162.14円・安値161.67円はFisco（5媒体外）で、正確な時刻は未確認（高値はPPI発表後、安値は株安後と記述）",
+    "東京時間の162円突破の正確な時刻は未確認（ロイター16:18配信・時事速報16:23から16時台と判断）",
+    "12/15の財務省・日銀幹部の為替発言は確認できず（財務省会見概要ページは未掲載）",
+    "エヌビディアは『3%超安』（CNBC）までで正確な終値・騰落率は5媒体で未確認",
+    "オラクル・テスラの終値はExa掲載データ（5媒体外）。ファイザーは日中の下落率のみ",
+    "S&P500・ナスダックの終値はCNBCの確定値を採用（ロイター速報値は6,893.59・23,108.32、ダウ47,719.03と小差）",
+    "米中首脳夕食会の結果、トランプ大統領の閉幕会見の内容、G20首脳宣言の本文は未確認",
+    "@realDonaldTrumpのX投稿は窓内で見つからず、Truth Socialは確認していない",
+    "小売売上高の市場予想0.0%は5媒体の本文で未確認",
+    "ロイター記事はInvesting.com・外為オンライン・CNBC掲載版で確認"
+  ]
+}
