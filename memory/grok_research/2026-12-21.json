@@ -1,0 +1,397 @@
+{
+  "generated": "2026-12-21T06:32:17.257+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-18（金）米国セッション（通常取引・トリプルウィッチング）＋週末（12/19〜12/20）のニュース",
+    "japan": "2026-12-21（月）配信回（週報）",
+    "x_window_utc": "2026-12-18T21:35:00Z〜2026-12-20T21:28:51Z",
+    "notes": "金曜の終値は12/19回で扱い済み（ダウ+1.22%の49,574.63、S&P500+1.46%の7,301.33、ナスダック+1.91%の24,888.18）。S&P500は年初来+6.7%を維持する一方、月間では4カ月連続下落ペース（1941年以来初の年末4カ月続落ペース、ロイター）。週末〜今週の主な材料：①ドル円は日銀の1.5%利上げ（本日12/21適用）にもかかわらず12/18 NY終値161円75〜85銭へ反落し、160円超えの円安圧力が継続（日経、ロイター）。②米上院が12/20未明、エヌビディアを巡る懸念を受け対中先端AIチップ輸出管理法案（AI Overwatch Act・Chip Security Act・MATCH Actの条項を含む）を全会一致で可決、米下院は12/21（月）にも審議見通し（ロイター、CNBC、ブルームバーグ）。③オープンAIの信用力への懸念から融資団が条件を厳格化とFT報道（ロイター）。④今週は12/24（木）短縮取引・12/25（金）休場のクリスマス週で薄商い見込み。12/23（水）の米11月PCE物価指数、第3四半期GDP改定値、消費者信頼感指数が焦点。12/24からサンタクロース・ラリー期間入り（ロイター）。⑤主要金融機関ストラテジスト22人の平均予想は2027年末S&P500=8,250（現水準から+13%、ブルームバーグ）。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "160円超えの円安水準（161円台後半）が週をまたいで継続。12/18（金）は日銀が31年ぶり高水準となる1.50%へ利上げ（本日12/21適用）した直後に東京市場で一時160円75銭近辺まで円高が進んだものの、NY市場では『想定通りの結果』と受け止められて反落し、前日比30銭円安・ドル高の161円75〜85銭（一時161円87銭）で取引を終えた（日経）。12/18通日の値幅は1円超（160円75銭近辺〜161円87銭）に達し、ドルは2023年7月以来の8週続伸・円は4週続落の見通し（ロイター）。日経（12/20）も2027年1月のFRB利上げ観測から当面は円売り圧力が続くと指摘しており、日本人投資家へのインパクトが極めて大きい局面。",
+    "usdjpy_now": "161円75〜85銭（日経、12/18金 NY終値。12/21月早朝のオセアニア・東京早朝水準は5媒体で未確認）",
+    "change_vs_prev_day": "12/18 NY終値は前日比30銭の円安・ドル高（日経）",
+    "session_high": "161円87銭（日経、12/18 NY時間の円安値＝ドル高値。時刻は未確認）",
+    "session_low": "161円47銭（日経、12/18 NY時間の円高値＝ドル安値。東京時間の日銀会合公表後は一時160円75銭近辺＝12/19回既報）",
+    "ny_close": "161円75〜85銭（日経、12/18 NY）",
+    "milestones": [
+      "160円超えの円安水準が継続し、12/18 NYで一時161円87銭まで円安が進行（日経）",
+      "日銀の政策金利1.50%（31年ぶり高水準、年3回利上げは1989年以来）が本日12/21（月）から適用開始（日銀公式）",
+      "ドルは2023年7月以来の8週続伸の見通し、円は週間で4週続落の見通し（ロイター）"
+    ],
+    "reasons": [
+      "日銀は12/18に1.50%への利上げと利上げ継続姿勢を示したが、NY市場では『想定通りの結果』（スコシア・キャピタルのオズボーン氏）と受け止められ円買いが続かなかった（日経）",
+      "NY連銀ウィリアムズ総裁が12/18のCNBCでAI関連投資によるインフレ圧力に言及し、2%目標到達は2029年・2027年に一段の引き締めが必要との見解を示したことで、FRB利上げ継続観測からドル買い（日経、ブルームバーグ）",
+      "12/18の米株3指数続伸（AI・半導体株の持ち直し）でリスク選好の円売り・ドル買い（日経）",
+      "暗号技術への不透明感からビットコインへの売り圧力が強く、ドル買いにつながったとの指摘（日経）",
+      "通貨当局による円買い介入警戒感が円の下値を支える一方、日経（12/20）は2027年1月のFRB利上げ見込みと日銀の当面の据え置き観測から円売り圧力が続くと指摘"
+    ],
+    "authorities": [
+      {
+        "who": "日本銀行（12/18金融政策決定会合公表文）",
+        "summary": "無担保コール翌日物金利の誘導目標を1.25%程度から1.5%程度へ引き上げ（賛成7、反対2）。本日12月21日（月）から適用。",
+        "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      },
+      {
+        "who": "財務省・日銀（週末12/19〜20）",
+        "summary": "週末の新たな為替口先介入発言、実弾介入・レートチェックの公式発表は確認できず。",
+        "url": ""
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL18D0E0Y6A211C2000000/"
+      },
+      {
+        "outlet": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQODL2009Z0Q6A221C2000000/"
+      },
+      {
+        "outlet": "Reuters（日本語）",
+        "url": "https://www.reuters.com/jp/opinion/TZUKPPHM5FKKLC6UPDSCLHIXPY-2026-12-18/"
+      },
+      {
+        "outlet": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents"
+      },
+      {
+        "outlet": "日本銀行",
+        "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2134751979976966502",
+      "time_jst": "2026-12-21T05:45:08+09:00",
+      "gist": "米上院がエヌビディアを巡る懸念を受け、先端AIチップの輸出管理法案を可決。米下院は12/21（月）に審議する見通し。法案は議会に先端チップ輸出の監督権限を与え、不正流出対策として企業にチップ追跡義務を課す内容。",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2134706328849220091",
+      "time_jst": "2026-12-21T02:43:44+09:00",
+      "gist": "米上院がエヌビディア関連の不祥事（Megaspeedのチップ不正転用調査を巡る報道）を受け、AI Overwatch Act・Chip Security Act・MATCH Actの条項を盛り込んだ対中AIチップ輸出規制法案を全会一致で可決し下院へ送付。",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "SMH"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2134749697986187357",
+      "time_jst": "2026-12-21T05:36:04+09:00",
+      "gist": "米国債市場は年末年始の休暇の先を見据え、米10年債利回りが数十年ぶり高水準に近い5%前後にとどまるかどうかを見極めるため、来月のインフレ・雇用指標に注目している。",
+      "tickers": [
+        "TLT",
+        "IEF"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2134692823978897793",
+      "time_jst": "2026-12-21T01:50:04+09:00",
+      "gist": "オープンAIの信用力に対する懸念が高まるなか、融資団が同社に対して一段と厳しい条件を課していると英フィナンシャル・タイムズ（FT）が日曜に報じたとロイターが速報。",
+      "tickers": [
+        "MSFT",
+        "NVDA",
+        "ORCL"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2134691563930300489",
+      "time_jst": "2026-12-21T01:45:04+09:00",
+      "gist": "NY連銀ウィリアムズ総裁が先週『米国のインフレ率2%目標到達は2029年まで遅れる』『2027年に一段の金融引き締めが必要』と発言したことを振り返り、PIMCOのクレセンジ氏が来年のキーワードはディスインフレにつながる『バランス』とコメント。",
+      "tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "news_article": {
+        "outlet": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL18D0E0Y6A211C2000000/"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2134653816825938189",
+      "time_jst": "2026-12-20T23:15:04+09:00",
+      "gist": "主要銀行・運用会社のストラテジスト22人の平均予想では、S&P500は2027年末に8,250ポイントへ上昇（現水準から+13%）する見通し。",
+      "tickers": [
+        "SPY",
+        "VOO"
+      ],
+      "news_article": {
+        "outlet": "Bloomberg（公式X投稿）",
+        "url": "https://x.com/business/status/2134653816825938189",
+        "note": "記事本文はペイウォールのため公式X投稿の記載値のみ引用"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2134397136301183165",
+      "time_jst": "2026-12-20T06:15:07+09:00",
+      "gist": "FRBが重視する11月の基調インフレ指標（PCE、今週12/23発表）は鈍化した公算だが、政策当局が利上げ路線からの転換を検討するほどではない見通し。",
+      "tickers": [
+        "SPY",
+        "TLT"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2134236061026959579",
+      "time_jst": "2026-12-19T19:35:03+09:00",
+      "gist": "トランプ大統領は12/18、ベッセント財務長官とラトニック商務長官が対中チップ輸出を巡る意見対立を『解決した（straightened out）』と発言。",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/world/us/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-2026-12-19/"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2134575537930588415",
+      "time_jst": "2026-12-20T18:04:01+09:00",
+      "gist": "『日銀利上げでも円安圧力、日経平均には上昇余地も 今週の市場・予定』——2027年1月のFRB利上げ見込みに対し日銀の追加利上げは当面見込まれず円売り圧力が続く一方、日経平均はAI関連株の荒い値動きで『売られ過ぎ』との見方から売りが一巡すれば上昇余地も。",
+      "tickers": [
+        "EWJ"
+      ],
+      "news_article": {
+        "outlet": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQODL2009Z0Q6A221C2000000/"
+      }
+    },
+    {
+      "account": "@OpenAI",
+      "post_url": "https://x.com/OpenAI/status/2134053666172940345",
+      "time_jst": "2026-12-19T07:30:17+09:00",
+      "gist": "カスタムAIチップ企業Etchedと協業し、学習データ外の独自チップ上でKimi-K3 MLAカーネルを一から構築・28時間で推定性能上限の97%まで最適化したと公表。",
+      "tickers": [
+        "NVDA",
+        "AVGO",
+        "MSFT"
+      ],
+      "news_article": {
+        "outlet": "なし",
+        "url": "",
+        "note": "企業公式アカウントの発表のみ。5媒体での裏付けは未確認"
+      }
+    }
+  ],
+  "x_statements_notes": "2026-12-18T21:35:00Z〜2026-12-20T21:28:51Zの週末期間に、@realDonaldTrump・@elonmusk・@federalreserve・@USTreasury・@nvidia・@Apple等から米国株・為替に直接関わる新規投稿は確認されなかった（@WhiteHouseは移民・国内政治関連のみ、@samaは数学・Windowsアプリ関連のみ）。そのため主要報道機関公式（@Reuters、@CNBC、@business、@nikkei）および@OpenAIの市場関連投稿を中心に採用。",
+  "move_causes": [
+    {
+      "name": "S&P500（12/18終値・週間動向）",
+      "change_pct": "+1.46%（12/18、3日続伸。年初来+6.7%だが月間では4カ月続落ペース）",
+      "close": 7301.33,
+      "reason": "12/18はAI関連株の持ち直しや大型ハイテク・サイバーセキュリティ株の上昇で3日続伸し、週間でも堅調な上昇（12/19回既報）。ただ年末まで残り10営業日未満となるなか、月間では4カ月連続下落ペース（1941年以来初の年末4カ月続落ペース）にあり、今週のPCEインフレ指標と12/24からのサンタクロース・ラリーに期待がかかる（ロイター週間展望）。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合 / ダウ平均（12/18終値）",
+      "change_pct": "ナスダック +1.91%、ダウ +1.22%（+600.84ドル、いずれも3日続伸）",
+      "close": "ナスダック 24,888.18 / ダウ 49,574.63（12/19回既報）",
+      "reason": "AI・大型ハイテク株の買い戻しが相場を牽引。一方、好決算ながら次期見通しが強気予想に届かなかったマイクロン（MU）や、中国売上減のナイキ（NKE）が下落し、半導体株全体の上昇を一服させた（ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "name": "エヌビディア（NVDA）ほか半導体株（週末材料）",
+      "change_pct": "週末材料のため週明け12/21の反応待ち",
+      "close": null,
+      "reason": "米上院が12/20未明、エヌビディアのチップ不正転用調査（Megaspeed関連報道）を背景に、議会による先端AIチップ輸出の監督強化と企業へのチップ追跡義務を盛り込んだ超党派の対中輸出規制法案（AI Overwatch Act、Chip Security Act、MATCH Actの条項）を全会一致で可決。下院は12/21（月）にも審議予定で、週明け半導体株の最大材料となる（ロイター、CNBC、ブルームバーグ）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+        }
+      ]
+    },
+    {
+      "name": "AIインフラ・クラウド関連（オープンAI融資条件厳格化報道）",
+      "change_pct": "週末材料のため週明け12/21の反応待ち",
+      "close": null,
+      "reason": "オープンAIの信用力への懸念が高まるなか、融資団が同社に一段と厳しい条件を課しているとFTが日曜に報道（ロイター確認）。巨額AIデータセンター投資の資金調達環境に対する市場の警戒感を刺激しやすい材料。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/"
+        }
+      ]
+    },
+    {
+      "name": "米10年債利回り / 米国債",
+      "change_pct": "5%前後で高止まり（12/18は4.98%＝12/19台本記載）",
+      "close": null,
+      "reason": "NY連銀ウィリアムズ総裁が『2%目標到達は2029年、2027年に一段の利上げが必要』と発言したことで高金利長期化が意識されている。米国債市場は年末年始の休暇を越えて来月のインフレ・雇用指標を注視（ブルームバーグ）。",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-19.md（12月31日木曜・日本時間4:00のFOMC議事要旨公開を予告）",
+      "result": "発表予定日は12/31（木）であり未到来。引き続き来週の注目イベントとして持ち越し。",
+      "sources": []
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-19.md（『次回は月曜朝の週報でお待ちしています』）",
+      "result": "本日12/21（月）が週報回。今週は12/23（水）の米11月PCE物価指数、第3四半期GDP改定値、消費者信頼感指数、12/24（木）米国短縮取引・サンタクロース・ラリー入り、12/25（金）米国クリスマス休場が主要イベント。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/"
+        }
+      ]
+    }
+  ],
+  "upcoming": [
+    {
+      "date": "2026-12-21（月）",
+      "event": "日銀の新政策金利1.50%が適用開始／米下院が上院可決の対中AIチップ輸出管理法案を審議見通し",
+      "sources": [
+        {
+          "outlet": "日本銀行",
+          "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23（水）",
+      "event": "米11月PCE（個人消費支出）物価指数発表（今週最大の経済指標。ほかに第3四半期GDP改定値、消費者信頼感指数も今週予定）",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24（木）",
+      "event": "米NYSE短縮取引（米東部時間13:00終了＝日本時間12/25 03:00終了）。経験則上の『サンタクロース・ラリー』期間（12/24〜1/5、1950年以降7営業日平均+1.2%）が開始",
+      "sources": [
+        {
+          "outlet": "NYSE",
+          "url": "https://www.nyse.com/markets/hours-calendars"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25（金）",
+      "event": "米NYSE休場（クリスマス）。東証は通常取引",
+      "sources": [
+        {
+          "outlet": "NYSE",
+          "url": "https://www.nyse.com/markets/hours-calendars"
+        },
+        {
+          "outlet": "JPX",
+          "url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+        }
+      ]
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-18（金）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-19（土）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日の短縮取引。翌12/25（金）はクリスマスで休場（NYSE公式）"
+      },
+      "low_volume_note": "今週は12/24短縮・12/25休場のクリスマス週にあたり、ロイター週間展望は『年末に向けて投資家が休暇に入るため出来高の減少が見込まれる（trading volumes expected to wane toward year-end）』と指摘。具体的な出来高株数は未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars",
+        "https://www.reuters.com/business/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week-investors-2026-12-18/"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-18（金）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日。2027/1/1（金）元日、1/2・1/3も休業日（JPX公式）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+      ]
+    }
+  },
+  "limitations": [
+    "12/21（月）早朝（オセアニア・東京早朝）のドル円リアルタイム気配および日曜夜の米株先物（CME再開後）の正確な水準は、ロイター・ブルームバーグ・WSJ・CNBC・日経の5媒体では本稿作成時点（日本時間6:30頃）で未確認。",
+    "週末にホルムズ海峡でのイランによるタンカー攻撃・緊張激化が報じられた（ロイターアラビア語記事等）が、週明けのWTI原油先物の価格反応は5媒体で未確認のため数値は記載していない。",
+    "ロイター（reuters.com）およびブルームバーグ（bloomberg.com）の一部記事はアクセス制限・ペイウォールのため、検索スニペットおよび公式X投稿で確認できた範囲のみ記載。",
+    "12/23（水）の米11月PCE物価指数・第3四半期GDP改定値・消費者信頼感指数の市場予想コンセンサス数値は、5媒体の無料閲覧範囲では未確認。"
+  ]
+}
