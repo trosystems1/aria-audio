@@ -1,0 +1,396 @@
+{
+  "generated": "2026-12-22T06:35:20+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-21（月）米国セッション（通常取引、クリスマス短縮週の初日・薄商い）",
+    "japan": "2026-12-22（火）配信回",
+    "x_window_utc": "2026-12-20T21:30:00Z〜2026-12-21T21:33:00Z",
+    "notes": "12/21（月）の米国株はクリスマス短縮週の初日で薄商いとなるなか主要3指数がそろって4日続伸。S&P500は+0.66%の7,349.16（2025年4月以来最良の4連騰ペース）、ナスダックは+0.52%の25,017.28で25,000台回復、ダウは+225.20ドル（+0.45%）の49,799.83と5万ドル大台に接近（CNBC）。アルファベット（新型AI「Gemini Helium」期待で+2%超・一時5%高）やメタ・マイクロソフト・ブロードコムなど大型テックが相場をけん引した一方、半導体ETF（SMH）は米対中チップ輸出規制法案や利益確定売りで2%安と3日ぶり反落、Nasdaq-100に新規採用されたアンソロピックは採用初日に約8〜10%急落した（CNBC、ロイター、日経、WSJ）。為替はドル円が161円台後半（160円超えの円安水準）で高止まり継続（日経、ブルームバーグ）。またアンソロピック（Claude Opus/Sonnet 5.6）とOpenAI（Voyager/GPT-Ada、GPT-6.2 Cyber）の新型AI発表、エヌビディアのフアンCEOの従業員宛て謝罪メール、FRBによる大手銀行G-SIB追加資本要件の2027年末までの据え置き発表などが相次いだ。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "ドル円は160円超えの円安水準（161円台後半）での推移が継続。12/21（月）は日銀の政策金利1.50%の適用開始日だったものの、FRBの追加利上げ観測（CME FedWatchでは1月0.25%利上げ確率85%＝CNBC）を背景に日米金利差の拡大継続が意識され、東京市場17時時点で161円73〜74銭（前週末17時比60銭の円安・ドル高＝日経）、NY市場でも161円台後半にとどまった（ブルームバーグ）。160円超えの円安水準は日本人投資家の円建て資産・生活コストへの影響が極めて大きく、指数の1%未満の上昇より優先して伝えるべき局面。",
+    "usdjpy_now": "161円台後半（12/21東京17時時点=161円73〜74銭＝日経、12/21 NY市場も161円台後半＝ブルームバーグ）",
+    "change_vs_prev_day": "東京17時時点で前週末17時比60銭の円安・ドル高（日経）。12/18 NY終値（161円75〜85銭＝日経）比では161円台後半のほぼ横ばい圏（ブルームバーグは『円は上げ縮小161円台後半』と報道）",
+    "session_high": "161円91銭（12/21日次レンジ161.54〜161.91円＝Bloomberg Linea。5媒体本紙でのNY時間帯の高値・時刻は未確認）",
+    "session_low": "161円54銭（12/21日次レンジ161.54〜161.91円＝Bloomberg Linea。5媒体本紙でのNY時間帯の安値・時刻は未確認）",
+    "ny_close": "161円台後半（ブルームバーグ。正確なNY引け値の銭単位は5媒体本紙では未確認）",
+    "milestones": [
+      "160円超えの円安水準（161円台後半）が継続（日経、ブルームバーグ）",
+      "12/21（月）から日銀の政策金利1.50%（31年ぶり高水準）が適用開始されたが、円高方向への持続的な戻りは限定的（日経、ブルームバーグ）",
+      "米金利先物市場（CME FedWatch）では来年1月のFRB0.25%利上げ確率が85%（政策金利4.25〜4.50%へ）織り込まれている（CNBC）"
+    ],
+    "reasons": [
+      "FRBの利上げ継続観測（NY連銀ウィリアムズ総裁が12/18に「AI関連投資がインフレ圧力につながっている」と追加利上げの必要性を示唆、市場は1月利上げ確率85%を織り込み）を背景に、日米金利差は当面開いたままとの見方から円売り・ドル買いが優勢（日経、CNBC）。",
+      "一方、東京市場では日本政府・日銀による円買い為替介入への警戒感から持ち高調整の円買い・ドル売りも入り、円相場の下値は堅かった（日経）。",
+      "NY市場ではリスク選好の改善による米株高でドル指数自体はやや弱含んだものの、クリスマス休暇を控えた薄商いのなか円は上げ幅を縮小し161円台後半にとどまった（ロイター、ブルームバーグ）。"
+    ],
+    "sources": [
+      {
+        "outlet": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL216U30R21C26A2000000/"
+      },
+      {
+        "outlet": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL2106A0R21C26A2000000/"
+      },
+      {
+        "outlet": "Bloomberg",
+        "url": "https://www.bloomberg.com/jp/news/articles/2026-12-21/TQEGNVKK3NYB00"
+      },
+      {
+        "outlet": "Bloomberg",
+        "url": "https://www.bloomberg.com/jp/news/articles/2026-12-21/TQ5T9MKK3NY900"
+      },
+      {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/world/africa/dollar-off-highs-supported-traders-prepare-stand-down-holidays-2026-12-21/"
+      },
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@federalreserve",
+      "post_url": "https://x.com/federalreserve/status/2135119713374277964",
+      "time_jst": "2026-12-22T06:06:22+09:00",
+      "gist": "米連邦準備理事会（FRB）が、大手・最複雑銀行（G-SIB）に対する追加資本要件について、改定最終規則が発効するまでの間、2027年12月31日まで2026年水準に据え置くと発表。",
+      "tickers": [
+        "JPM",
+        "BAC",
+        "C",
+        "GS",
+        "MS",
+        "WFC"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/legal/transactional/wall-street-banks-set-win-capital-relief-fed-finalizes-overhaul-2026-12-10/"
+      }
+    },
+    {
+      "account": "@AnthropicAI",
+      "post_url": "https://x.com/AnthropicAI/status/2135097431272693850",
+      "time_jst": "2026-12-22T04:37:50+09:00",
+      "gist": "アンソロピックがコーディングや専門業務性能を高めた新型AIモデル「Claude Opus 5.6」「Claude Sonnet 5.6」を発表。同日のNasdaq-100採用初日に同社株が急落するなかでの新モデル投入。",
+      "tickers": [
+        "GOOGL",
+        "MSFT",
+        "AMZN",
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+      }
+    },
+    {
+      "account": "@OpenAI",
+      "post_url": "https://x.com/OpenAI/status/2135114759423078503",
+      "time_jst": "2026-12-22T05:46:41+09:00",
+      "gist": "OpenAIが脆弱性発見・パッチ作成・検証に特化したサイバーセキュリティ向け新モデル「GPT-6.2 Cyber」を発表（承認制プログラムDaybreak Red経由で提供）。同日先には新プログラム「OpenAI Voyager」を通じ未公開モデル「GPT-Ada」を一部企業・研究者に提供すると発表（https://x.com/OpenAI/status/2135014448427565210）。",
+      "tickers": [
+        "MSFT",
+        "CRWD",
+        "PANW",
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2135106174131245470",
+      "time_jst": "2026-12-22T05:12:34+09:00",
+      "gist": "エヌビディアのジェンスン・フアンCEOが従業員宛てのホリデー書簡で、不倫疑惑報道や議会証言などここ数週間の騒動について「皆を失望させた（I let you down）」と謝罪し、信頼回復へ「たゆまず働く」と表明。",
+      "tickers": [
+        "NVDA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2135115612955238900",
+      "time_jst": "2026-12-22T05:50:05+09:00",
+      "gist": "アンソロピックがNasdaq-100採用初日に急落し、指数採用による需給の買い支え期待が試される展開と報道。",
+      "tickers": [
+        "QQQ",
+        "CRWV"
+      ],
+      "news_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2135106377177784381",
+      "time_jst": "2026-12-22T05:13:23+09:00",
+      "gist": "トランプ政権の子ども向け非課税投資口座「Trump Accounts」について、Uberが対象ドライバー・配達員の子ども向けに政府拠出1,000ドルと同額を上乗せ拠出する計画を発表したと告知。同日にはSpaceX株の口座付与も予定より前倒しで開始。",
+      "tickers": [
+        "UBER"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+      }
+    },
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2135124215925707195",
+      "time_jst": "2026-12-22T06:24:16+09:00",
+      "gist": "SpaceXの大型宇宙船スターシップの打ち上げでブースター回収に成功（「We caught the Booster!!」）と投稿。本稿作成直前の出来事のため5媒体による打ち上げ詳報は未確認。",
+      "tickers": [
+        "TSLA"
+      ],
+      "news_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "name": "S&P500",
+      "change_pct": "+0.66%",
+      "close": 7349.16,
+      "reason": "クリスマス短縮週の初日で薄商いとなるなか、アルファベットやメタ、マイクロソフトなど大型ハイテク株の上昇に支えられ4営業日続伸。2025年4月以来最良の4連騰ペースとなった（CNBC、ブルームバーグ、ロイター）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合指数",
+      "change_pct": "+0.52%",
+      "close": 25017.28,
+      "reason": "大型テック株高に支えられ4日続伸し25,000台を回復。一方、半導体株の下落やアンソロピックの急落が上値を抑えた。なおナスダックは52週高値から約9%下、S&P情報技術セクターは約16%下の水準にとどまり、AI投資の見通しやFRBの追加利上げ懸念がくすぶる（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
+        }
+      ]
+    },
+    {
+      "name": "ダウ工業株30種平均",
+      "change_pct": "+0.45%（+225.20ドル）",
+      "close": 49799.83,
+      "reason": "4営業日続伸し、節目の5万ドル大台に接近。構成銘柄のアルファベットや景気敏感株の一角に買いが入り、取引時間中には一時300ドル超高となる場面があった（CNBC、日経）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL21B7D0R21C26A2000000/"
+        },
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL21BO70R21C26A2000000/"
+        }
+      ]
+    },
+    {
+      "name": "アルファベット（GOOGL）",
+      "change_pct": "+2%超（取引時間中に一時+5%高）",
+      "close": null,
+      "reason": "傘下グーグルの最新AIモデル（Gemini Helium）について、相対的に低コストで高い性能を示したとの見方が広がり買いが集中。ダウ平均やS&P500の上昇を主導した（日経、CNBC）。",
+      "sources": [
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL21B7D0R21C26A2000000/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "ブロードコム（AVGO）・メタ（META）・マイクロソフト（MSFT）・パランティア（PLTR）",
+      "change_pct": "AVGO +2%超、META・MSFT・PLTR 各+1%超",
+      "close": null,
+      "reason": "前週後半からの大型テック株反発の流れが継続し指数を押し上げた。パランティアは著名テックアナリストのダン・アイブス氏（Yorkville Ives）がクラウドストライクとともに2027年トップピックに挙げたことも材料視された（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "アンソロピック（Anthropic）",
+      "change_pct": "約8〜10%安（場中・終値報道）",
+      "close": null,
+      "reason": "12/21寄り付き前にファストエントリー規則でCoreWeaveに代わりNasdaq-100に正式採用された初日に急落し、6連騰が途切れた。WSJは『上場来最悪の1日』と指摘。同日に新モデルClaude Opus 5.6 / Sonnet 5.6を発表したが売り優勢だった（CNBC、ロイター、WSJ）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
+        },
+        {
+          "outlet": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026/card/uh-oh-anthropic-is-having-its-worst-day-ever-after-joining-nasdaq-100-XwR52lW7KsUBWsvyMF3j"
+        }
+      ]
+    },
+    {
+      "name": "半導体セクター（SMH・KLAC・AMAT・LRCX・ALAB・NVDA）",
+      "change_pct": "SMH 約2%安、KLAC 5%超安、AMAT・LRCX 4%超安、ALAB 約9%安",
+      "close": null,
+      "reason": "前週までの3連騰後の利益確定売りに加え、米上院が12/20に対中先端AIチップ輸出規制強化法案を可決し下院が12/21に採決を予定していることが重荷となった（CNBC、ロイター、日経）。エヌビディアは時間外取引で軟調と報じられたほか、フアンCEOが従業員宛てに騒動への謝罪書簡を送付した（日経、CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+        },
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL2116D0R21C26A2000000/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+        }
+      ]
+    },
+    {
+      "name": "X-Energy・ビストラ（VST）・アマゾン（AMZN）",
+      "change_pct": "X-Energy・VST 各+6%超",
+      "close": null,
+      "reason": "X-Energyがビストラおよびアマゾンと協力し、ペンシルベニア州Beaver Valley原発で小型モジュール炉（SMR）12基（出力960MW、PJM送電網向け）の開発を検討すると発表し、原子力・AI電力関連として急伸（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html"
+        }
+      ]
+    },
+    {
+      "name": "日経平均株価（12/21東証大引け・参考）",
+      "change_pct": "+956円高",
+      "close": 61438,
+      "reason": "前週末の米ハイテク株高と161円台後半の円安を受け3日続伸。一時1,100円高となり、12/3以来2週間半ぶりに6万1000円台を回復。自動車や防衛関連にも買いが広がった一方、東京エレクトロンは失速した（日経、ブルームバーグ）。",
+      "sources": [
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL214PJ0R21C26A2000000/"
+        },
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL214PU0R21C26A2000000/"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/jp/news/articles/2026-12-21/TQ5T9MKK3NY900"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-21.md（ブロードコムの先週+11.47%高の評価が今週も続くか注目）",
+      "result": "12/21（月）の米国市場でブロードコム（AVGO）は+2%超と続伸し、半導体ETF（SMH）が2%安と軟調ななかでも大型テック主導の上昇に加わった。",
+      "sources": [
+        "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+      ]
+    },
+    {
+      "promised_in": "memory/grok_research/2026-12-21.json（米下院が12/21に対中先端AIチップ輸出規制強化法案を審議見通し）",
+      "result": "ロイターによると米下院は12/21に法案の討論を終え、米東部時間16時（日本時間12/22 6:00）ごろに採決予定。本稿作成時点（日本時間6:35頃）では最終採決結果の5媒体報道は未確認のため、明朝回で結果を確認要。",
+      "sources": [
+        "https://www.reuters.com/world/us-house-vote-sweeping-chips-export-control-legislation-2026-12-21/"
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-21.md（日本時間水曜早朝の12月CB消費者信頼感指数、水曜夜の11月コアPCE・Q3 GDP確定値を今週の注目イベントとして予告）",
+      "result": "いずれも発表前。12月CB消費者信頼感指数は今夜（米12/22火10:00 ET＝日本12/23水00:00）、11月コアPCE物価指数とQ3 GDP確定値は明日（米12/23水8:30 ET＝日本22:30）に発表予定。",
+      "sources": [
+        "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-19.md（12月31日木曜・日本時間4:00のFOMC議事要旨公開を予告）",
+      "result": "発表予定日（12/31）未到来のため引き続き持ち越し。",
+      "sources": []
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-21（月）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-22（火）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（Christmas Eve）の短縮取引。翌12/25（金）はクリスマスで休場（NYSE公式、CNBC）"
+      },
+      "low_volume_note": "ブルームバーグは12/21（月）について『クリスマス短縮週の初日で薄商いのなかS&P500が小高く推移した（drifted higher Monday in thin trading at the start of a holiday-shortened week）』と報道。具体的な出来高株数は5媒体の無料閲覧範囲では未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars",
+        "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+        "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-21（月）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2026年の大納会は12/30水）。2027/1/1（金）〜1/3（日）も休業日で、大発会は2027/1/4（月）（JPX公式）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
+        "https://www.jpx.co.jp/corporate/news/news-releases/0061/20261127-01.html"
+      ]
+    }
+  },
+  "limitations": [
+    "12/21（月）NY外為市場のドル円正確な引け値（銭単位）およびNY時間帯の高値・安値と到達時刻は、ロイター・ブルームバーグ・WSJ・CNBC・日経の5媒体の無料閲覧範囲では本稿作成時点（日本時間6:35頃）で未確認。日経（東京17時時点161円73〜74銭）とブルームバーグ（NYも161円台後半）、参考としてBloomberg Lineaの日次レンジ（161.54〜161.91円）を記載した。",
+    "個別株（GOOGL、META、MSFT、AVGO、PLTR、Anthropic、SMH、NVDA等）の正確な最終終値（ドル）と小数点第2位までの確定騰落率は、ロイター・ブルームバーグ・WSJのアクセス制限・ペイウォールのため、CNBC・日経で確認できた概数（+2%超、+1%超、約8〜10%安等）のみを記載している。",
+    "米下院による対中先端AIチップ輸出規制強化法案の最終採決（米東部時間16時＝日本時間6:00ごろ予定）の結果は、本稿作成時点では5媒体の続報が未確認。",
+    "FRBによるG-SIB追加資本要件の2027年末据え置き発表（日本時間6:06）およびSpaceXスターシップのブースター回収成功（日本時間6:24）は本稿作成直前の公式X投稿であり、当日分の5媒体記事は未確認。",
+    "12/21（月）のNYSE総出来高の具体的株数は5媒体の無料閲覧範囲では未確認。"
+  ]
+}
