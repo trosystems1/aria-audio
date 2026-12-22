@@ -14,10 +14,9 @@ def shimmer(at,g):
     for i,f in enumerate([1174.7,1760,2349.3,2637,3520,4698.6]):
         d=i*.045;e=np.exp(-np.maximum(s-d,0)/.8)*(s>d)*np.minimum(np.maximum(s-d,0)/.01,1);v=np.sin(2*np.pi*f*t+3*np.sin(2*np.pi*4*t)*.05)*e/(1+i*.35);p=.5+.4*np.sin(i*2.1);x+=np.stack([v*(1-p),v*p],1)
     return g*x
-m+=noise(30,110)*.10*np.clip(1-(t-1.4)/.3,0,1)[:,None]            # deep-space rumble
-m+=hit(.62,.22)+whoosh(1.62,.55,.45,.22)+hit(1.62,.34)            # sunrise / cut to the ship
-m+=whoosh(3.32,1.0,.6,.22)                                        # through the window
-m+=whoosh(5.62,.75,.6,.26)+hit(5.62,.42)+hit(6.62,.20)+shimmer(5.95,.05)
+m+=noise(30,110)*.10*np.clip(1-(t-5.3)/.3,0,1)[:,None]            # deep-space rumble
+m+=hit(1.62,.20)+whoosh(2.62,.6,.5,.22)+hit(2.62,.36)             # sunrise / cut to the ship
+m+=whoosh(5.35,1.1,.6,.26)+hit(5.62,.30)+shimmer(5.7,.04)          # through the bridge window
 m*=np.minimum(t/.05,1)[:,None]*np.clip((8-t)/.35,0,1)[:,None]
 m=np.tanh(m*1.05);m*=.89/np.abs(m).max()
 w=wave.open(sys.argv[2],'wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((m*32767).astype('<i2').tobytes())

@@ -24,7 +24,7 @@ hsv=cv2.cvtColor(im,cv2.COLOR_BGR2HSV);skin=((hsv[...,0]<28)|(hsv[...,0]>345))&(
 skin=cv2.GaussianBlur(skin.astype(np.float32),(0,0),4)*soft(1-np.hypot((X-970)/170,(Y-310)/250),.08)
 fg=lin*(1+.055*pore*skin)[...,None]                             # pore-scale texture, locked to the skin
 def rm(i,x,y):return cv2.remap(i,x.astype(np.float32),y.astype(np.float32),cv2.INTER_LANCZOS4,borderMode=cv2.BORDER_REFLECT)
-def frame(n):
+def frame(n,plate=False):
     t=n/24;p=n/max(N-1,1);z=1+.030*p;hx=.9*np.sin(t*2.1)+.5*np.sin(t*5.3+1);hy=.7*np.sin(t*1.7+.6)+.35*np.sin(t*4.1)   # push-in + operator
     x=(X-960-hx)/z+960;y=(Y-430-hy)/z+430
     zb=1+.012*p;xb=(X-960-hx*.6)/zb+960+3.0*p;yb=(Y-430-hy*.6)/zb+430
@@ -39,6 +39,8 @@ def frame(n):
             yu=lid(np.clip(xx,e[0],e[1]),e,e[3])-1;yl=lid(np.clip(xx,e[0],e[1]),e,e[4])+1;top=yu-15;yn=yu+k*(yl-yu)*.96
             r=inx&(yy>top)&(yy<yn);s=np.clip((yy-top)/np.maximum(yn-top,1),0,1);yy=np.where(r,top+s*(yu-top),yy)
     F=rm(fg,xx,yy);A=np.clip(rm(a,xx,yy),0,1);A=np.clip((A-.04)/.92,0,1)[...,None]
+    if plate:A=A*0
+    else:cv2.imwrite(f'{out}/a{n:04d}.png',(A[...,0]*255+.5).astype(np.uint8))   # matte, for seating her in the 3D cabin
     wrap=cv2.GaussianBlur(B,(0,0),16)*np.clip(1-cv2.GaussianBlur(A[...,0],(0,0),7),0,1)[...,None]
     c=(F+wrap*.16)*A+B*(1-A)
     c+=cv2.GaussianBlur(np.maximum(c-.6,0),(0,0),20)*.35
@@ -46,6 +48,7 @@ def frame(n):
     hi=np.clip(c-.62,0,None);c=np.minimum(c,.62)+.34*(1-np.exp(-hi/.34))
     c=np.clip(c,0,1)**(1/2.2)
     g=np.random.default_rng(100+n).standard_normal((H,W,1)).astype(np.float32);g=cv2.GaussianBlur(g,(0,0),.7)[...,None]*1.7;c+=g*.0105*(1.15-c.mean(2,keepdims=True))
-    cv2.imwrite(f'{out}/{n:04d}.jpg',(np.clip(c,0,1)*255+.5).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,97])
+    cv2.imwrite(f'{out}/bg.jpg' if plate else f'{out}/{n:04d}.jpg',(np.clip(c,0,1)*255+.5).astype(np.uint8),[cv2.IMWRITE_JPEG_QUALITY,97])
 L=[int(v) for v in sys.argv[6].split(',')] if len(sys.argv)>6 else range(N)
+frame(8,True)                                                  # the room without her
 with ThreadPoolExecutor(3) as ex:list(ex.map(frame,L))
