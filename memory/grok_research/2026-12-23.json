@@ -1,0 +1,429 @@
+{
+  "generated": "2026-12-23T06:32:00+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-22（火）米国セッション（通常取引、クリスマス短縮週の2日目・薄商い）",
+    "japan": "2026-12-23（水）配信回",
+    "x_window_utc": "2026-12-21T21:30:00Z〜2026-12-22T21:30:00Z",
+    "notes": "12/22（火）の米国株は、米下院による対中先端AIチップ輸出規制強化法案の可決と、S&Pグローバル・レーティングスによるエヌビディア（NVDA）の信用格付け1段階引き下げ（AA→AA-、見通しネガティブ）のダブルパンチで半導体株が全面安。フィラデルフィア半導体株指数（SOX）は4.57%安、ナスダックは1.08%安、S&P500は0.42%安となり4営業日続伸が途切れた。一方ダウはディフェンシブ買いやメタ・アマゾンの堅調さに支えられ0.04%安（18.60ドル安）とほぼ横ばい圏にとどまった（CNBC、ロイター）。経済指標では12月CB消費者信頼感指数が前月比10.2ポイント急落の92.2と予想を大きく下回った（ロイター、ブルームバーグ、WSJ）。為替はドル円が161円台後半（160円超えの円安水準）で高止まりが継続し、今夜（日本時間12/23 22:30）の米11月PCE物価指数待ち（CNBC、日経）。個別ではギリアド・サイエンシズがFDAの血液がんCAR-T療法承認で+3.76%高となったほか、SpaceXが大型ロケット『スターシップ』史上初の機体・ブースター完全回収に成功した。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "ドル円は160円超えの円安水準（161円台半ば〜後半）での高止まりが継続。12/22（火）のNY引け時点（米東部時間16:29＝日本時間12/23 06:29）で161円65銭（前日比横ばい、日次レンジ161円38銭〜161円80銭＝CNBC）。先週の日銀利上げ（1.50%）後も円高方向への持続的な戻りは乏しく、FRBの2027年追加利上げ観測（FF金利先物は0.25%利上げ2回と3回目の可能性を織り込み＝CNBC）と今夜（日本時間12/23 22:30）の米11月PCE物価指数待ちを背景に円安基調が続く。160円超えの円安水準は日本人投資家・生活者への影響が極めて大きく、米主要指数の1%前後の下落より優先して扱うべき局面。",
+    "usdjpy_now": "161.65円（米12/22 16:29 EST＝日本12/23 06:29 JST時点＝CNBC JPY=）",
+    "change_vs_prev_day": "前日終値（161.65円）比ほぼ横ばい（UNCH＝CNBC）。東京市場15時時点は161円57銭（ロイター）、17時時点は161円台半ばへ小幅反発（日経）",
+    "session_high": "161.80円（12/22日次高値＝CNBC JPY=。正確な高値発生時刻は未確認）",
+    "session_low": "161.38円（12/22日次安値＝CNBC JPY=。正確な安値発生時刻は未確認）",
+    "ny_close": "161.65円（12/22 16:29 EST時点＝CNBC JPY=）",
+    "milestones": [
+      "160円超えの円安水準（161円台半ば〜後半）が継続（CNBC、日経、ロイター）",
+      "先週の日銀利上げ（1.50%）後も持続的な円高方向への戻りは限定的（CNBC）",
+      "今夜（日本時間12/23 22:30）の米11月PCE物価指数（ロイター調査予想：総合前年比3.7%、コア前年比3.4%）待ちで様子見ムード（CNBC）"
+    ],
+    "reasons": [
+      "FRBのタカ派姿勢と2027年追加利上げ観測（FF金利先物は0.25%利上げ2回、さらに3回目の可能性を織り込み＝CNBC）",
+      "米景気の底堅さに加え、半導体株安などリスク回避局面でもドル買いが入りやすい地合い（CNBC）",
+      "クリスマス休暇前の薄商いのなか、日本当局による為替介入警戒感と年末の持ち高調整の円買いが下値（161円台後半超え）を抑制（日経、ロイター）"
+    ],
+    "sources": [
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/quotes/JPY="
+      },
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/dollar-price-today-federal-reserve-euro.html"
+      },
+      {
+        "outlet": "Nikkei",
+        "url": "https://www.nikkei.com/article/DGXZQOFL2275S0S6A221C2000000/"
+      },
+      {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/jp/markets/currencies/"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2135486982276911523",
+      "time_jst": "2026-12-23T06:25:46+09:00",
+      "gist": "米半導体株指数が大幅安（約5%安）となり、米国の対中半導体輸出規制強化に伴う中国の報復警戒に加え、S&Pによるエヌビディアの格下げも相場の重荷になったと速報。",
+      "related_tickers": [
+        "NVDA",
+        "AMD",
+        "AVGO",
+        "INTC",
+        "MU",
+        "SOX"
+      ],
+      "backing_articles": [
+        {
+          "outlet": "Nikkei",
+          "url": "https://www.nikkei.com/article/DGXZQOGN22CT80S6A221C2000000/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "account": "@nvidia",
+      "post_url": "https://x.com/nvidia/status/2135433598224195809",
+      "time_jst": "2026-12-23T02:53:38+09:00",
+      "gist": "ジェンスン・フアンCEOがポッドキャスト（No Priors）に出演し、米国のAIリーダーシップ、オープンモデルの重要性、そして自社技術を保護するためのセーフガード（安全管理策）強化について語ったと発信。S&Pによる格下げ・輸出規制懸念が直撃した当日の発信。",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "backing_articles": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        }
+      ]
+    },
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2135465970013499459",
+      "time_jst": "2026-12-23T05:02:16+09:00",
+      "gist": "SpaceXの大型ロケット『スターシップ』について、史上初めて軌道ロケット全体（宇宙船とブースター双方）の完全回収に成功したと報告。双方とも良好な状態で再飛行させる予定だと強調。",
+      "related_tickers": [
+        "TSLA"
+      ],
+      "backing_articles": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/spacex-recovers-entire-starship-rocket-after-test-for-first-time"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        }
+      ]
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2135484548653986038",
+      "time_jst": "2026-12-23T06:16:06+09:00",
+      "gist": "トランプ大統領が超党派の医療パッケージ法案の成立を確保し、患者が医療費を把握しやすくするなど『Great Healthcare Plan』の目標を前進させたと発信。",
+      "related_tickers": [
+        "XLV"
+      ],
+      "backing_articles": [
+        {
+          "outlet": "WhiteHouse (X official)",
+          "url": "https://x.com/WhiteHouse/status/2135484548653986038"
+        }
+      ]
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2135483532323565757",
+      "time_jst": "2026-12-23T06:12:04+09:00",
+      "gist": "アンソロピックがデジタルウォレットの量子コンピューティング耐性に関する研究をGitHubで公開したことを受けてビットコインが反発したと報道。",
+      "related_tickers": [
+        "BTC"
+      ],
+      "backing_articles": [
+        {
+          "outlet": "Bloomberg (X official)",
+          "url": "https://x.com/business/status/2135483532323565757"
+        }
+      ]
+    }
+  ],
+  "move_causes": [
+    {
+      "name": "S&P500",
+      "change_pct": "-0.42%",
+      "close": 7318.07,
+      "reason": "米下院が対中先端AIチップ輸出規制強化法案を可決したことに加え、S&Pによるエヌビディア格下げで半導体・ITセクターが売られ、4営業日続伸が途切れた（CNBC確定値7,318.07 / -0.42%、ロイター速報値7,318.12 / -0.45%・-31.04ポイント）。12月がマイナスで終われば1941年以来の4カ月連続下落となる節目も意識された（ロイター）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": "-1.08%",
+      "close": 24745.98,
+      "reason": "半導体株の全面安が直撃し5営業日ぶりに反落（CNBC確定値24,745.98 / -1.08%、ロイター速報値24,737.66 / -1.08%・-279.63ポイント）。25,000の大台を再び割り込んだ。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+        }
+      ]
+    },
+    {
+      "name": "NYダウ",
+      "change_pct": "-0.04%",
+      "close": 49781.23,
+      "reason": "半導体売りやデータセンター向け機器のキャタピラー安が重荷となった一方、ディフェンシブ銘柄への買いが下支えし小幅反落にとどまった（CNBC確定値49,781.23 / -18.60ドル・-0.04%、ロイター速報値49,783.13 / -16.70ドル・-0.03%）。5万ドル大台の手前で足踏み。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+        },
+        {
+          "outlet": "Nikkei",
+          "url": "https://www.nikkei.com/article/DGXZQOFL22C6T0S6A221C2000000/"
+        }
+      ]
+    },
+    {
+      "name": "フィラデルフィア半導体株指数（SOX）",
+      "change_pct": "-4.57%",
+      "close": 9662.635,
+      "reason": "上院の全会一致可決に続き、下院も対中先端AIチップ輸出規制強化法案（議会への輸出監視権限付与、チップ追跡義務、同盟国への製造装置対中規制要求を含む）を可決しトランプ大統領の署名待ちとなったことで、中国の報復警戒とAI半導体需要への懸念が再燃。VanEck半導体ETF（SMH）も4%安（CNBC、ロイター、日経）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.SOX"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Nikkei",
+          "url": "https://www.nikkei.com/article/DGXZQOGN22CT80S6A221C2000000/"
+        }
+      ]
+    },
+    {
+      "name": "エヌビディア（NVDA）",
+      "change_pct": "-4.60%",
+      "close": 134.93,
+      "reason": "対中チップ輸出規制強化法案の下院可決に加え、S&Pグローバル・レーティングスが長期発行体格付けを『AA』から『AA-』へ1段階引き下げ（見通しネガティブ）。S&Pは『輸出規制違反の可能性と進行中の調査が信用力の下振れリスク』『経営陣の監督不足』を指摘した（CNBC、ロイター、ブルームバーグ、WSJ）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/NVDA"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure"
+        }
+      ]
+    },
+    {
+      "name": "インテル（INTC）",
+      "change_pct": "-3.94%",
+      "close": 56.87,
+      "reason": "ロイターが『インテルは中国で新型AIチップの大型購入コミットメントを獲得した』と報じた矢先に米下院が対中輸出規制強化法案を可決し、契約の先行きに不透明感が広がった（CNBC、ロイター）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/INTC"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+        }
+      ]
+    },
+    {
+      "name": "ブロードコム（AVGO）ほか主要半導体（AMD・MU・QCOM）",
+      "change_pct": "-2.71%（AVGO）",
+      "close": 388.94,
+      "reason": "対中輸出規制法案の可決を受けて半導体株が軒並み下落。ブロードコムが-2.71%の388.94ドルとなったほか、AMDが5%超安、マイクロン（MU）が約3%安、クアルコム（QCOM）が2%安（CNBC）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/AVGO"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "ギリアド・サイエンシズ（GILD）",
+      "change_pct": "+3.76%",
+      "close": 161.51,
+      "reason": "米食品医薬品局（FDA）が、再発・難治性の多発性骨髄腫（進行性血液がん）を対象とした同社のCAR-T細胞療法を承認したことを好感（CNBC、ロイター、ブルームバーグ）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/GILD"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/us-fda-approves-gileads-blood-cancer-cell-therapy-2026-12-22/"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/gilead-wins-us-approval-for-cell-therapy-for-multiple-myeloma"
+        }
+      ]
+    },
+    {
+      "name": "メタ（META）・アマゾン（AMZN）",
+      "change_pct": "+1.32%（META） / +1.19%（AMZN）",
+      "close": 732.04,
+      "reason": "マグニフィセント・セブンのなかで半導体輸出規制の直接影響を受けにくい両銘柄に買いが入り堅調（META終値732.04ドル/+1.32%、AMZN終値272.83ドル/+1.19%＝CNBC、ロイター）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/META"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/AMZN"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+        }
+      ]
+    },
+    {
+      "name": "12月米CB消費者信頼感指数（マクロ指標）",
+      "change_pct": "前月比-10.2ポイント",
+      "close": 92.2,
+      "reason": "12月の米コンファレンスボード消費者信頼感指数は92.2と前月比10.2ポイント急落し市場予想を下回った。株安や金利高、景気・労働市場への見通し悪化から、11月の中間選挙後に急上昇した分をほぼ帳消しにした（ロイター、ブルームバーグ、WSJ、CNBC）。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains"
+        },
+        {
+          "outlet": "WSJ",
+          "url": "https://www.wsj.com/economy/central-banking/u-s-consumer-confidence-reverses-from-november-recovery-c83d2dff"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/video/2026/12/22/december-consumer-confidence-comes-in-at-92-point-2-below-estimates.html"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/grok_research/2026-12-22.json（米下院の対中先端AIチップ輸出規制強化法案の最終採決結果）",
+      "result": "米下院は12/21に法案を可決（上院は週末に全会一致で可決済み）し、トランプ大統領の署名待ちとなった。12/22の米国市場ではこの可決が半導体株全面安（SOX -4.57%）の直接の引き金となった。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-21.md（日本時間12/23水早朝の12月CB消費者信頼感指数）",
+      "result": "12月CB消費者信頼感指数は92.2（前月比-10.2ポイント）と市場予想を下回り、11月の中間選挙後の上昇分をほぼ帳消しにした。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/markets/wealth/us-consumer-confidence-falls-december-amid-stock-market-selloff-2026-12-22/"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-22.md（日本時間12/23水 22:30の11月PCE価格指数・Q3 GDP確定値）",
+      "result": "今夜（日本時間12/23 22:30）発表予定のため未到来。ロイター調査の市場予想では11月PCE総合は前年比3.7%、コアは前年比3.4%（CNBC）。明朝回で結果をフォロー予定。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/dollar-price-today-federal-reserve-euro.html"
+        }
+      ]
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-19.md（12月31日木曜・日本時間4:00のFOMC議事要旨公開）",
+      "result": "発表予定日（12/31）未到来のため引き続き持ち越し。",
+      "sources": []
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-22（火）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-23（水）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（Christmas Eve）の短縮取引。翌12/25（金）はクリスマスで休場（NYSE公式）"
+      },
+      "low_volume_note": "ロイターはSiebert FinancialのCIOマーク・マレク氏のコメントとして『ホリデー前の薄商い（pre-holiday volume）のなかでの4連騰だった。薄い相場は薄い氷のようなもので、重い材料が落ちれば割れる』と伝え、CNBCもクリスマス休暇前で商いが薄い（trading thinned before the Christmas holiday）と報道。市場全体の具体的な出来高株数は5媒体の無料閲覧範囲では未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars",
+        "https://www.reuters.com/business/sp-500-nasdaq-futures-slip-chip-export-control-bill-rekindles-ai-jitters-2026-12-22/",
+        "https://www.cnbc.com/2026/12/22/dollar-price-today-federal-reserve-euro.html"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-22（火）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2026年の大納会は12/30水）。2027/1/1（金）〜1/3（日）も休業日で、大発会は2027/1/4（月）（JPX公式）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
+        "https://www.jpx.co.jp/corporate/news/news-releases/0061/20261127-01.html"
+      ]
+    }
+  },
+  "limitations": [
+    "日経・WSJ・ブルームバーグの一部有料会員記事は全文閲覧に制限があるため、数値および背景はCNBC・ロイター・日経無料閲覧範囲で確認できた内容のみを記載している。",
+    "S&P500・ナスダック・NYダウの終値はCNBC（通常取引確定値）とロイター（速報値）で数ポイントの軽微な差があるため、本文中に双方の数値を明記した。",
+    "ドル円の12/22日次高値（161.80円）・安値（161.38円）の正確な発生時刻（日本時間）はCNBCクオート上に記載がなく未確認。",
+    "12/22米国市場全体の具体的な出来高株数は5媒体の無料閲覧範囲では未確認（薄商いの定性記述のみ確認）。"
+  ]
+}
