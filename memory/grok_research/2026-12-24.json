@@ -1,0 +1,410 @@
+{
+  "generated": "2026-12-24T06:36:00+09:00",
+  "test_run": false,
+  "session_covered": "2026-12-23（水）米国株式市場（通常取引、日本時間12/24 06:00引け）",
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "ドル円は160円超えの円安水準が継続し、12/23（水）の米国セッションでは一時161円94銭と162円目前まで円安が進行。引け時点（米東部時間16:32＝日本時間12/24 06:32）は161円81銭（前日比+0.14円／+0.09%＝CNBC JPY=）。米11月コアPCEが3.4%（3年ぶり高水準）と予想を上回り、Q3 GDP確報値も4.3%と堅調だったことで、米10年債利回りが5.02〜5.03%台へ上昇し、1月FOMCでの追加利上げ織り込みが85%へ拡大（CNBC）。ドル指数も主要通貨に対し21カ月ぶり高値圏で推移した。ただし前日比の値幅自体は+0.14円と小幅（1円以上の急変ではない）なため、160円超え・162円目前の警戒水準である点を押さえつつ、当日の株式材料（米中休戦6カ月延長・NVDA急反発）とのバランスも意識したい局面。",
+    "usdjpy_now": "161.81円（米12/23 16:32 EST＝日本12/24 06:32 JST時点＝CNBC JPY=）",
+    "change_vs_prev_day": "+0.14円（+0.09%、前日終値161.67円比＝CNBC JPY=）",
+    "session_high": "161.94円（12/23日次高値＝CNBC JPY=。162円目前。正確な発生時刻は未確認）",
+    "session_low": "161.52円（12/23日次安値＝CNBC JPY=。正確な発生時刻は未確認）",
+    "ny_close": "161.81円（12/23 16:32 EST時点＝CNBC JPY=）",
+    "milestones": [
+      "160円超えの円安水準が継続し、日中高値161円94銭と162円目前に接近（CNBC JPY=）",
+      "米ドルは主要通貨に対して21カ月ぶり高値圏で堅調推移（CNBC）",
+      "米10年債利回りが5.02〜5.03%台へ上昇（CNBC）"
+    ],
+    "reasons": [
+      "米11月PCE物価指数が総合前年比3.8%（予想3.7%）、コア前年比3.4%（予想3.3%、2023年11月以来の3年ぶり高水準）と上振れ（CNBC、BEA）",
+      "米Q3 GDP確報値が年率4.3%（改定なし、3年ぶり高成長）と景気の底堅さを確認（CNBC、ロイター）",
+      "FF金利先物（CME FedWatch）で2027年1月26〜27日FOMCでの0.25%追加利上げ織り込みが85%へ上昇（発表前は約83%）、2027年は2回の利上げと3回目の可能性も意識（CNBC）",
+      "クリスマス休場前の薄商いのなか、東京市場12時時点でも161円台後半と円安基調が継続（日経）"
+    ],
+    "sources": [
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/quotes/JPY="
+      },
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/dollar-price-today-federal-reserve-forex-euro.html"
+      },
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+      },
+      {
+        "outlet": "Nikkei",
+        "url": "https://www.nikkei.com/article/DGXZQOFL232SB0T21C26A2000000/"
+      },
+      {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/jp/markets/currencies/"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2135784277367533998",
+      "time_jst": "2026-12-24T02:07:07+09:00",
+      "summary_ja": "テスラの自動運転専用車「Cybercab」について、「外部顧客への初の納車（First Cybercab delivery to an external customer）」と投稿。米当局の審査が続くなかでの民間顧客向け初納車という節目。",
+      "related_tickers": [
+        "TSLA"
+      ],
+      "corroborating_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2135761110259105889",
+      "time_jst": "2026-12-24T00:35:03+09:00",
+      "summary_ja": "米議会を通過したAIチップ輸出規制法案をめぐる対立のなかで、中国がより広範なレアアース輸出規制を検討していると関係者の話として独自報道。これを受け米レアアース関連株が急騰した。",
+      "related_tickers": [
+        "CRML",
+        "NVDA",
+        "AMD",
+        "INTC"
+      ],
+      "corroborating_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2135762241068696046",
+      "time_jst": "2026-12-24T00:39:33+09:00",
+      "summary_ja": "AI導入や売上成長の鈍化懸念がくすぶるなかでも、Anthropicの新AIモデルがウォール街で高い評価を獲得していると投稿。Jefferiesがトップピックを維持し、Anthropic株は日中10%超急反発した。",
+      "related_tickers": [
+        "NVDA",
+        "MSFT",
+        "AMZN"
+      ],
+      "corroborating_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+      }
+    },
+    {
+      "account": "@CNBC",
+      "post_url": "https://x.com/CNBC/status/2135759097471344884",
+      "time_jst": "2026-12-24T00:27:03+09:00",
+      "summary_ja": "11月の米PCE物価指数でインフレ高止まりが続き、コアPCEが数年ぶり高水準（3.4%）に達したことで、年明けのFRB追加利上げへの圧力が高まっていると速報。",
+      "related_tickers": [
+        "^GSPC",
+        "^IXIC",
+        "^DJI",
+        "USDJPY=X"
+      ],
+      "corroborating_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2135849148427735547",
+      "time_jst": "2026-12-24T06:24:53+09:00",
+      "summary_ja": "トランプ大統領が第1次政権以来となる5年間の包括的農業法「2026年農業法（2026 Farm Bill）」に署名し成立したと発表。",
+      "related_tickers": [],
+      "corroborating_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "target": "S&P 500 (.SPX)",
+      "close": "7,378.44",
+      "change": "+60.37 (+0.82%)",
+      "cause_ja": "ベッセント財務長官とグリアUSTR代表が米中貿易休戦を6カ月間（2027年7月10日まで）延長すると発表し、引けにかけて買いが加速。11月コアPCEの3年ぶり高水準（3.4%）を消化し、直近6営業日で5日上昇（6日間で+7%）。年末のサンタクロース・ラリーへの期待も支え。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.SPX"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        }
+      ]
+    },
+    {
+      "target": "Nasdaq Composite (.IXIC)",
+      "close": "25,028.96",
+      "change": "+282.98 (+1.14%)",
+      "cause_ja": "25,000の大台を回復。前日に急落したエヌビディアなど半導体・AI関連株の急反発と、米中貿易休戦の6カ月延長報道がハイテク株を押し上げた。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "target": "Dow Jones Industrial Average (.DJI)",
+      "close": "50,106.46",
+      "change": "+325.23 (+0.65%)",
+      "cause_ja": "50,000の大台を回復。米中貿易休戦延長の発表で引けにかけて上げ幅を拡大。ディズニーなど主力株の上昇も寄与。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "target": "PHLX Semiconductor Index (.SOX)",
+      "close": "9,831.265",
+      "change": "+168.63 (+1.75%)",
+      "cause_ja": "前日の-4.57%急落から反発。AIチップ輸出規制法案に対するトランプ大統領の署名判断待ちが続くなか（期限は2027年1月2日見込み）、米中貿易休戦の6カ月延長とエヌビディアの大型受注報道（SpaceX向け）が投資家心理を改善させた。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.SOX"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        }
+      ]
+    },
+    {
+      "target": "NVIDIA (NVDA)",
+      "close": "140.81ドル",
+      "change": "+5.88 (+4.36%)",
+      "cause_ja": "前日の-4.60%急落から急反発。NYTが「SpaceXが2027年に約2,500億ドル相当のNVDA製チップを購入する見通し（NVDAの予想売上7,000億ドルの約3分の1）」と報じたほか、Altimeterのブラッド・ガーストナー氏がCNBCで「安すぎて無視できない」と評価。米中休戦6カ月延長も追い風。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/NVDA"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html"
+        }
+      ]
+    },
+    {
+      "target": "AMD (AMD) / Intel (INTC) / Marvell Technology (MRVL)",
+      "close": "AMD 487.62ドル / INTC 58.00ドル / MRVL 164.58ドル",
+      "change": "AMD +2.52% / INTC +1.99% / MRVL +1.89%",
+      "cause_ja": "トランプ大統領が対中チップ輸出規制による貿易戦争リスクに言及した影響で序盤は弱含む場面もあったが、NVDA高と米中貿易休戦の6カ月延長発表を受けて揃って反発して引けた。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/AMD"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/INTC"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/MRVL"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+        }
+      ]
+    },
+    {
+      "target": "Walt Disney (DIS)",
+      "close": "134.94ドル",
+      "change": "+2.79 (+2.11%)",
+      "cause_ja": "ゴールドマン・サックス、グッゲンハイム、ニーダムの3社が一斉に2027年向け目標株価を引き上げ。コスト削減や映画興行の好調を評価され、5日続伸し52週高値（日中135.44ドル）を更新。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/DIS"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+        }
+      ]
+    },
+    {
+      "target": "Tesla (TSLA)",
+      "close": "394.02ドル",
+      "change": "+1.86 (+0.47%)",
+      "cause_ja": "イーロン・マスク氏がXで外部顧客への初の「Cybercab」納車を報告し、ロイターも米当局の審査が続くなかでの民間顧客向け初納車を報道。小幅高で引けた。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/TSLA"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+        }
+      ]
+    },
+    {
+      "target": "Critical Metals Corp. (CRML)",
+      "close": "2.88ドル",
+      "change": "+0.36 (+14.29%)",
+      "cause_ja": "ロイターが「米AIチップ輸出規制法案への対抗として、中国がより広範なレアアース輸出規制を検討」と独自報道したことを受け、米レアアース関連株が急騰。日中は一時16%高。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/CRML"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+        }
+      ]
+    },
+    {
+      "target": "FTAI Aviation (FTAI)",
+      "close": "199.61ドル",
+      "change": "+9.83 (+5.18%)",
+      "cause_ja": "JefferiesのレポートでSpaceXが顧客であることが確認されたと伝わり上昇。テキサス州ビショップ近郊で最大129基の仮設天然ガスタービンの大気許可をSpaceX関連法人が申請した公文書が根拠。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/FTAI"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+        }
+      ]
+    },
+    {
+      "target": "Hub Group (HUBG)",
+      "close": "18.16ドル",
+      "change": "-2.38 (-11.59%)",
+      "cause_ja": "会計調査のなかで監査法人EY（アーンスト・アンド・ヤング）が再任を辞退し、ガバナンス懸念を指摘したことで急落（日中は一時19%近く下落）。Raymond Jamesもアウトパフォームからマーケットパフォームへ格下げ。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/HUBG"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+        }
+      ]
+    },
+    {
+      "target": "Anthropic",
+      "close": "未確認（5媒体の無料閲覧範囲では引け値未掲載）",
+      "change": "日中+10%超（CNBC報道）",
+      "cause_ja": "前日の急落（-7.2%）から大幅反発。Jefferiesのブレント・ティル氏がトップピックを維持し、新モデルのタスク当たりコスト優位性を高評価したことが買いを誘った。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in_script": "2026-12-23.md（日本時間12/23 22:30発表の米11月PCE物価指数：前回前月比+0.3%、市場予想+0.2%）",
+      "result_ja": "11月総合PCEは前月比+0.1%（ガソリン安で鈍化、ロイター調査予想通り）・前年比+3.8%（ダウ・ジョーンズ予想3.7%上振れ、10月分は3.9%へ上方修正）。変動の大きい食品・エネルギーを除くコアPCEは前月比+0.2%・前年比+3.4%（ダウ・ジョーンズ予想3.3%上振れ、2023年11月以来の3年ぶり高水準）。FRBの2%目標を大きく上回るインフレ高止まりが確認され、1月FOMCでの0.25%追加利上げ織り込みは85%へ上昇した。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+        },
+        {
+          "outlet": "BEA (Official)",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+        }
+      ]
+    },
+    {
+      "promised_in_script": "2026-12-23.md（日本時間12/23 22:30発表の米Q3 GDP確報値）",
+      "result_ja": "2026年第3四半期（7〜9月期）実質GDP確報値は前期比年率+4.3%で改定なし（市場予想通り）。3年ぶりの高成長となり、米景気の底堅さが改めて確認された。",
+      "sources": [
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        }
+      ]
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-23（水）",
+        "type": "通常",
+        "close_et": "16:00",
+        "close_jst": "2026-12-24（木）06:00"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（Christmas Eve）の短縮取引。翌12/25（金）はクリスマスで休場（NYSE公式）"
+      },
+      "low_volume_note": "CNBCは12/23（水）の為替記事で「金曜日のクリスマス休場を前に商いが薄くなっている（holiday-thinned trading / Trading volumes are thinning into the Christmas Day holiday on Friday）」と報道。CNBC Quote画面上の12/23出来高はNasdaq総合1,213,771,753株、ダウ平均433,511,931株（NYSE/S&P 500合算の市場全体出来高は5媒体の無料閲覧範囲では未確認）。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars",
+        "https://www.cnbc.com/2026/12/23/dollar-price-today-federal-reserve-forex-euro.html",
+        "https://www.cnbc.com/quotes/.IXIC",
+        "https://www.cnbc.com/quotes/.DJI"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-23（水）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2026年の大納会は12/30水）。2027/1/1（金）〜1/3（日）も休業日で、大発会は2027/1/4（月）（JPX公式）"
+      },
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
+        "https://www.jpx.co.jp/corporate/news/news-releases/0061/20261127-01.html"
+      ]
+    }
+  },
+  "limitations": [
+    "ロイター（reuters.com）はWebFetchで401拒否となり本文取得できなかったため、主にCNBCの本文・Quote画面、米商務省BEA公式リリース、およびロイター・ブルームバーグ・日経の検索結果スニペットとX公式投稿でクロスチェックした。",
+    "ドル円の日中レンジ高値（161.94円）・安値（161.52円）の正確な発生時刻（日本時間）はCNBC Quote画面に記載がなく未確認。",
+    "Anthropic株はCNBC報道で日中10%超の急反発を確認したが、5媒体の無料閲覧範囲では終値の確定ドル額を確認できなかった。",
+    "米国市場全体（NYSE/S&P 500合算）の総出来高株数は5媒体の無料閲覧範囲では未確認（CNBC Quoteで確認できたNasdaq総合とダウ平均の出来高のみ記載）。"
+  ]
+}
