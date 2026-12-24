@@ -1,0 +1,388 @@
+{
+  "generated": "2026-12-25T06:30:28.299+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-24（木）米国セッション（クリスマスイブ短縮取引：株式13:00 ET＝日本時間12/25 03:00終了、債券14:00 ET終了）",
+    "japan": "2026-12-25（金）配信回（12/24東証通常取引・本日12/25東証通常取引、今夜の米国市場はクリスマス休場）",
+    "x_window_utc": "2026-12-23T21:30:00Z〜2026-12-24T21:27:56Z",
+    "notes": "クリスマスイブの短縮取引・薄商いのなか、米株3指数はそろって続伸（ダウ+0.86%の50,539.15、S&P500+0.71%の7,430.93、ナスダック+0.63%の25,187.15）。米中貿易休戦の6カ月延長への楽観と年末のサンタクロース・ラリー期間入りが追い風となり、S&P500は節目の40週移動平均線を上抜けて引けた。一方、SOX指数は-0.90%と一服。ドル円は160円超えの円安水準が継続し、米国セッション中に一時162.03円と162円の節目を突破（引け時点161.92円）。米10年債利回りも一時5.044%と5%台で高止まり。今夜12/25（金）の米国市場はクリスマスで休場。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "ドル円は160円超えの円安水準が継続し、12/24（木）の米国セッションでは一時162.03円と162円の節目を突破した（CNBC JPY=）。16:26 EST（日本時間12/25 06:26）時点は161.92円（前日終値161.83円比+0.09円／+0.06%）。前日発表の米11月コアPCE前年比3.4%（予想3.3%上振れ）を受けたFRBの2027年1月追加利上げ観測と日銀の1月見送り見通しによる日米金利差拡大観測が円売り・ドル買いの背景（日経）。米10年債利回りも一時5.044%（引け5.028%）と5%台で高止まりしている。前日比の値幅自体は小幅だが、160円超えかつ162円台タッチという大きな節目であり、クリスマスイブの薄商い相場と合わせて最優先で押さえるべき局面。",
+    "usdjpy_now": "161.92円（米12/24 16:26 EST＝日本12/25 06:26 JST時点＝CNBC JPY=）",
+    "change_vs_prev_day": "+0.09円（+0.06%、前日終値161.83円比＝CNBC JPY=）。東京17時時点は161.91〜161.92円で前日同時点比+0.19円の円安・ドル高（日経）",
+    "session_high": "162.03円（12/24日次高値＝CNBC JPY=。162円の節目を一時突破。正確な発生時刻は未確認）",
+    "session_low": "161.73円（12/24日次安値＝CNBC JPY=。正確な発生時刻は未確認）",
+    "ny_close": "161.92円（12/24 16:26 EST時点＝CNBC JPY=）",
+    "milestones": [
+      "160円超えの円安水準が継続し、12/24米国セッション中に一時162.03円と162円の節目を突破（CNBC JPY=）",
+      "米10年債利回りは一時5.044%（年初来+89bp、2022年以来の年間最大上昇ペース）、引け時点5.028%と5%台で高止まり（CNBC）",
+      "ドル指数は106.13（-0.21%）と対ユーロで小幅反落も、年間では約+8%と2022年以来の大幅高ペース（CNBC）"
+    ],
+    "reasons": [
+      "12/23発表の米11月コアPCE前年比3.4%（予想3.3%上振れ）を受け、FRBが12月に続き2027年1月FOMCでも利上げを継続するとの観測が根強い一方、日銀は1月利上げ見送り見通しで、目先の日米金利差拡大を見込んだ円売り・ドル買いが優勢（日経）",
+      "クリスマス休場（12/25）を控えて海外市場参加者が減少し、東京時間午前の値幅は10銭程度と薄商いのなかで161円台後半〜162円近辺で推移（ロイター、日経、CNBC）",
+      "トランプ大統領が対イラン即時軍事行動を否定したことを受けたWTI原油続落（$80.88、-0.5%）は日本の貿易収支悪化懸念を和らげ、円の下値を支えた（日経、CNBC）"
+    ],
+    "sources": [
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/quotes/JPY="
+      },
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/us-china-trade-truce-lends-christmas-lift-to-stocks.html"
+      },
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+      },
+      {
+        "outlet": "Nikkei",
+        "url": "https://www.nikkei.com/article/DGXZQOFL2479C0U6A221C2000000/"
+      },
+      {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/jp/opinion/RL4K7J5W5NMIXFZAH3WQ5UW2EI-2026-12-24/"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@SecScottBessent",
+      "post_url": "https://x.com/SecScottBessent/status/2136182088835781019",
+      "time_jst": "2026-12-25T04:27:52+09:00",
+      "summary_ja": "ベッセント米財務長官が、ホルムズ海峡で石油タンカーが機雷に接触しているとするイラン革命防衛隊（IRGC）側の主張を「嘘」と否定し、米軍の作戦でイラン海軍は撃沈されたと強調。原油市場ではトランプ大統領の即時軍事行動否定も相まって供給懸念が後退し、WTI・ブレント原油が続落。",
+      "related_tickers": [
+        "USO",
+        "XOM",
+        "CVX"
+      ],
+      "corroborating_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+      }
+    },
+    {
+      "account": "@WhiteHouse",
+      "post_url": "https://x.com/WhiteHouse/status/2136207282018963643",
+      "time_jst": "2026-12-25T06:07:59+09:00",
+      "summary_ja": "トランプ大統領が「2026年農業法（2026 Farm Bill）」に署名し成立したと発表。2018年以来初の包括的な5カ年農業法で、米国の農家・畜産業者に長期的な見通しと支援を提供すると強調。",
+      "related_tickers": [
+        "DE",
+        "ADM",
+        "BG"
+      ],
+      "corroborating_article": {
+        "outlet": "White House (Official X)",
+        "url": "https://x.com/WhiteHouse/status/2135950734482882767"
+      }
+    },
+    {
+      "account": "@Tesla",
+      "post_url": "https://x.com/Tesla/status/2136175152350286205",
+      "time_jst": "2026-12-25T04:00:19+09:00",
+      "summary_ja": "テスラ公式が、画面上の「Reality View」で任意の場所をタップするだけでFSDが特定の駐車枠への駐車、路肩停車、ガレージからの出庫を行う新機能を展開中と発表。イーロン・マスク氏も別投稿でCybercabの電費性能（ガソリン換算200 MPGeの可能性）に言及。",
+      "related_tickers": [
+        "TSLA"
+      ],
+      "corroborating_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+      }
+    },
+    {
+      "account": "@coinbase",
+      "post_url": "https://x.com/coinbase/status/2136208904178843773",
+      "time_jst": "2026-12-25T06:14:26+09:00",
+      "summary_ja": "コインベース公式が「Coinbase for Agents」上で予測市場（Prediction markets）が稼働開始したと発表。ビットコインが48,000ドルを突破するなか、同社株は+3.55%高となった。",
+      "related_tickers": [
+        "COIN"
+      ],
+      "corroborating_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2136177610472169845",
+      "time_jst": "2026-12-25T04:10:05+09:00",
+      "summary_ja": "ロイター公式が、クリスマスイブの米株式市場は米中貿易休戦延長をめぐる楽観と大型ハイテク株高に支えられて上昇して引けたと速報。別投稿では来週の注目材料としてFOMC議事要旨を挙げた。",
+      "related_tickers": [
+        "SPY",
+        "QQQ",
+        "DIA"
+      ],
+      "corroborating_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2136166785476931608",
+      "time_jst": "2026-12-25T03:27:04+09:00",
+      "summary_ja": "ブルームバーグ公式が「厳しい数カ月を経て今週のウォール街には年末の祝祭ムードが戻ったが、2027年がより予測しやすい相場になると期待するのは慎重であるべき」と論評。",
+      "related_tickers": [
+        "SPY",
+        "QQQ"
+      ],
+      "corroborating_article": {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+      }
+    }
+  ],
+  "move_causes": [
+    {
+      "target": "S&P 500 (.SPX)",
+      "close": "7,430.93",
+      "change": "+52.49 (+0.71%)",
+      "cause_ja": "クリスマスイブの短縮取引（13:00 ET終了）で続伸。米中貿易休戦の6カ月延長への楽観が引き継がれたほか、年末5営業日＋年始2営業日の「サンタクロース・ラリー」期間が本日スタートしたことも買いを誘った。テクニカル面の節目である40週移動平均線を上抜けて引け、週間では2週連続高（週間約+2%）。史上最高値からは約5%下の水準。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.SPX"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/world/china/us-stock-futures-edge-higher-us-china-trade-truce-lifts-sentiment-2026-12-24/"
+        }
+      ]
+    },
+    {
+      "target": "Dow Jones Industrial Average (.DJI)",
+      "close": "50,539.15",
+      "change": "+432.69 (+0.86%)",
+      "cause_ja": "前日に50,000の大台を回復した流れを維持して432ドル高と3指数で最も強い上昇率。週間でも約+2%と2週連続高。出来高は2.34億株（前日4.34億株から約46%減）と短縮取引らしい薄商いだった。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.DJI"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "target": "Nasdaq Composite (.IXIC)",
+      "close": "25,187.15",
+      "change": "+158.19 (+0.63%)",
+      "cause_ja": "前日に回復した25,000台を維持して続伸。Microsoft・Oracle・Alphabet・Apple・Nvidia・Anthropicなど大手ハイテク・AI関連やサイバーセキュリティETF（複数銘柄が最高値更新）が上昇を牽引。出来高は7.67億株（前日12.14億株から約37%減）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "target": "Philadelphia SE Semiconductor Index (.SOX)",
+      "close": "9,743.25",
+      "change": "-88.01 (-0.90%)",
+      "cause_ja": "前日の急反発から一服し反落。Nvidia（+0.72%）は続伸した一方、Micron（-1.41%）、Broadcom（-0.32%）、米上場のSK Hynix（100億ドルの新規AIファンド投資発表を受け下落）などメモリ・一部半導体株に売りが出た。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.SOX"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+        }
+      ]
+    },
+    {
+      "target": "Oracle (ORCL) / Microsoft (MSFT) / Alphabet (GOOGL) / Apple (AAPL) / Meta (META) / Nvidia (NVDA)",
+      "close": "ORCL $120.04 / MSFT $466.63 / GOOGL $292.91 / AAPL $345.67 / META $736.89 / NVDA $141.83",
+      "change": "ORCL +1.88% / MSFT +1.40% / GOOGL +1.21% / AAPL +0.95% / META +0.91% / NVDA +0.72%",
+      "cause_ja": "11月下旬までのハイテク主導の調整局面からの買い戻しと、米中貿易休戦の6カ月延長を受けたリスク選好が継続。AI・クラウド大手に幅広く資金が流入した（Amazonも+0.35%の$274.21）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/ORCL"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/MSFT"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/NVDA"
+        }
+      ]
+    },
+    {
+      "target": "Coinbase Global (COIN)",
+      "close": "$101.72",
+      "change": "+$3.49 (+3.55%)",
+      "cause_ja": "ビットコインが$48,000を突破（16:28 EST時点で$48,485、+2.86%）したことに連動し、暗号資産関連株が寄り前から堅調に推移した。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/COIN"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/BTC.CM="
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+        }
+      ]
+    },
+    {
+      "target": "Generac Holdings (GNRC)",
+      "close": "$239.55",
+      "change": "+$14.43 (+6.41%)",
+      "cause_ja": "米東海岸の激しい暴風雨を受けた非常用発電機需要への思惑に加え、TD Cowenが「電力網の不安定化とAIデータセンター建設による電力需要急増」を理由に有望投資先として推奨したことが買い材料となった。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/GNRC"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+        }
+      ]
+    },
+    {
+      "target": "Tesla (TSLA)",
+      "close": "$393.52",
+      "change": "-$0.50 (-0.13%)",
+      "cause_ja": "前日の自動運転専用車「Cybercab」の民間顧客向け初納車を受け、時間外・寄り前は+0.5%高で始まったが、通常取引では小幅安に転じて引けた（米運輸省NHTSAの審査は継続中）。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/TSLA"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+        }
+      ]
+    },
+    {
+      "target": "米10年債利回り (US10Y) / 原油 (WTI・Brent) / 金 (Spot Gold)",
+      "close": "米10年債 5.028% / WTI $80.88 / Brent $90.53 / 金現物 $3,641.19",
+      "change": "米10年債 横ばい（日中一時5.044%） / WTI -0.5% / Brent -0.1% / 金現物 +0.5%",
+      "cause_ja": "米10年債利回りは根強いインフレ懸念から5%台で高止まり（2022年以来の年間最大上昇ペース）。原油はトランプ大統領が対イラン即時軍事行動を否定したことで中東供給懸念が後退し続落（ただし年間では40%以上上昇ペース）。金現物はドル小反落で反発も、FRB利上げ懸念から3週連続安ペース。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/US10Y"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html"
+        }
+      ]
+    },
+    {
+      "target": "日経平均株価 (.N225)（12/24東京市場）",
+      "close": "60,615.39円",
+      "change": "+418.76円 (+0.70%)",
+      "cause_ja": "前日の米株高（半導体株反発）や原油安を好感して反発。ただしクリスマス休暇で海外投資家の参加が減り、中盤以降は商いが薄く上値追いは限定的だった。",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/quotes/.N225"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/jp/markets/japan/QSX5NBG54ROLVPT62BOKLXSLYQ-2026-12-24/"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in_script": "2026-12-24.md（日本時間12/31木 午前4時公開予定の直近FOMC議事要旨）",
+      "result_ja": "まだ発表前（日本時間12/31木 04:00公開予定）。ロイターの来週の注目記事（Wall St Week Ahead）でも、2026年の荒い米株相場を締めくくる最重要イベントとしてFOMC議事要旨が挙げられている。なお12/24はクリスマスイブ短縮取引のため米主要経済指標の新規発表はなかった（週次新規失業保険申請件数は12/23に前倒し発表済み：18.1万件で歴史的低水準を維持＝ロイター）。",
+      "sources": [
+        {
+          "outlet": "Reuters (Official X)",
+          "url": "https://x.com/Reuters/status/2136190241916481637"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/"
+        }
+      ]
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-24（木）",
+        "type": "短縮",
+        "close_et": "13:00",
+        "close_jst": "2026-12-25（金）03:00",
+        "reason": "クリスマス前日（Christmas Eve）の短縮取引（株式13:00 ET終了、債券14:00 ET終了）"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-25（金）",
+        "type": "休場",
+        "reason": "クリスマス（Christmas Day）のため終日休場（NYSE公式）。次の休場は2027-01-01（金）元日（New Year's Day）"
+      },
+      "low_volume_note": "クリスマス前日の短縮取引（13:00 ET終了）により市場参加者が減り、出来高は大きく縮小。CNBCは「金曜日のクリスマス休場を前に薄商い（thin trading ahead of Friday's Christmas Day holiday）」と報道。CNBC Quote上の12/24出来高はダウ平均233,653,745株（前日433,511,931株から約46%減）、Nasdaq総合766,918,323株（前日1,213,771,753株から約37%減）。NYSE/S&P 500合算の市場全体出来高は5媒体の無料閲覧範囲では未確認。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars",
+        "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+        "https://www.cnbc.com/2026/12/24/us-china-trade-truce-lends-christmas-lift-to-stocks.html",
+        "https://www.cnbc.com/quotes/.DJI",
+        "https://www.cnbc.com/quotes/.IXIC"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-24（木）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2026年の大納会は12/30水）。2027/1/1（金）〜1/3（日）も休業日で、大発会は2027/1/4（月）（JPX公式）。※本日12/25（金）の東証は通常取引"
+      },
+      "low_volume_note": "ロイターは12/24の東京市場について「クリスマス休暇で参加者が減り、商いが薄く上値追いは限定的」と報道。",
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
+        "https://www.jpx.co.jp/corporate/news/news-releases/0061/20261127-01.html",
+        "https://www.reuters.com/jp/markets/japan/QSX5NBG54ROLVPT62BOKLXSLYQ-2026-12-24/"
+      ]
+    }
+  },
+  "limitations": [
+    "ロイター（reuters.com）はWebFetchで401拒否となり本文取得できなかったため、主にCNBCの本文・Quote画面、日経電子版の本文、およびロイター・ブルームバーグ・WSJの検索結果スニペットとX公式投稿でクロスチェックした。",
+    "ドル円の日次高値（162.03円）・安値（161.73円）の正確な発生時刻（日本時間）はCNBC Quote画面に記載がなく未確認。",
+    "Anthropic株・XPLR Infrastructure株（Aresによる$11買収合意で日中+94%急騰とCNBC報道）について、5媒体の無料閲覧範囲では確定終値ドル額を確認できなかったため、move_causesでは確定終値を確認できた主要指数・大型株を中心に記載した。",
+    "米国市場全体（NYSE/S&P 500合算）の総出来高株数は5媒体の無料閲覧範囲では未確認（CNBC Quoteで確認できたダウ平均とNasdaq総合の出来高のみ記載）。"
+  ]
+}
