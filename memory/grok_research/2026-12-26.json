@@ -1,0 +1,262 @@
+{
+  "generated": "2026-12-26T06:34:57.262+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-25（金）米国市場はクリスマス（Christmas Day）のため終日休場（株式・債券とも休場）。直近の米国セッションは12/24（木）クリスマスイブ短縮取引（13:00 ET＝日本時間12/25 03:00終了）。次回再開は12/28（月）通常取引。",
+    "japan": "2026-12-26（土）配信回（12/25金 東証通常取引・売買代金は2026年最低の薄商い。12/26土・12/27日は週末休場、次回12/28月通常取引、大納会は12/30水）。",
+    "x_window_utc": "2026-12-24T21:30:00Z〜2026-12-25T21:30:00Z",
+    "notes": "12/25（金）の米国市場はクリスマスで終日休場。為替市場ではドル円が160円超えの円安水準を維持し、日本時間25日早朝に一時162円台（CNBC JPY=日次高値162.00円）を付けた後、東京市場では「5・10日（ごとおび）」の実需の円買いや日本当局の介入警戒から3日ぶり反発（東京17時161円75〜88銭、米12/25 16:22 EST＝日本12/26 06:22 JST時点161.92円）。日本国内では12月東京都区部コアCPIが前年同月比+3.1%と2025年6月以来1年半ぶりの3%台に加速し、日銀の追加利上げ観測を後押し。東京株式市場では米AI半導体輸出規制強化法案への警戒を受けた前日の米半導体株安が波及し、日経平均は-0.61%の60,245.04円へ反落。海外勢不在で東証プライム売買代金は4兆3252億円と今年最低を記録した。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "米国市場はクリスマス休場だったものの、ドル円は160円超えの円安水準が継続し、日本時間12/25早朝に162円台（CNBC JPY=日次高値162.00円）へ下落する場面があった。米12/25 16:22 EST（日本時間12/26 06:22 JST）時点は161.92円（前日終値161.94円比-0.02円／-0.0124%）。東京17時時点は161円75〜88銭と前日同時点比16銭の円高・ドル安で3日ぶりに反発した（日経）。5・10日（ごとおび）の実需の円買いや日本当局による円買い介入警戒が支えた一方、FRBの連続利上げ観測による日米金利差の縮まりにくさが引き続き円の重荷。また同日朝の12月東京都区部コアCPIが+3.1%（1年半ぶり3%台）へ加速したことも日銀の追加利上げ観測を通じて注目材料。160円超え・162円攻防という大きな節目が続いており、米市場休場の今朝も最優先で扱うべきトピック。",
+    "usdjpy_now": "161.92円（米12/25 16:22 EST＝日本12/26 06:22 JST時点＝CNBC JPY=）",
+    "change_vs_prev_day": "-0.02円（-0.0124%、前日終値161.94円比＝CNBC JPY=）。東京17時時点は161円75〜88銭で前日同時点比16銭の円高・ドル安（3日ぶり反発＝日経）",
+    "session_high": "162.00円（12/25日次高値＝CNBC JPY=。日経は日本時間25日早朝に162円台に下落する場面があったと報道。正確な発生時刻は未確認）",
+    "session_low": "161.79円（12/25日次安値＝CNBC JPY=。正確な発生時刻は未確認）",
+    "ny_close": "米国市場休場（クリスマス）のためNYクローズなし。直近レートは161.92円（米12/25 16:22 EST＝日本12/26 06:22 JST時点＝CNBC JPY=）",
+    "milestones": [
+      "160円超えの円安水準が継続し、12/25も日次高値162.00円（日本時間25日早朝に162円台タッチ＝日経）と162円の節目攻防が続く（CNBC JPY=、日経）",
+      "東京17時時点は161円75〜88銭（前日同時点比16銭の円高・ドル安）と3日ぶりに反発。5・10日（ごとおび）の実需の円買いと当局の円買い介入警戒が支え（日経）",
+      "12月東京都区部コアCPIが前年同月比+3.1%と2025年6月以来1年半ぶりの3%台に加速し、日銀の追加利上げ観測が再意識された（日経、ロイター、ブルームバーグ）"
+    ],
+    "reasons": [
+      "クリスマス休暇で欧米市場が休場し海外勢の参加が少なく全体的に薄商いのなか、161円台後半〜162円近辺の狭いレンジで推移（日経、CNBC）",
+      "日本時間25日早朝に162円台へ円安が進んだことで、東京市場では日本政府・日銀の円買い介入への警戒感が円の打診買いにつながったほか、25日は「5・10日（ごとおび）」にあたり国内輸出企業など実需勢の円買い・ドル売りが支えとなった（日経）",
+      "一方、米FRBの連続利上げ観測で目先は日米金利差が縮まりにくいとの見方が引き続き円相場の重荷（日経）",
+      "政府が25日に閣議決定した2027年度予算案（一般会計歳出151兆6587億円で過去最大、新規国債発行は40兆円未満）は市場想定通りとされ、為替への影響は限定的だった（日経）"
+    ],
+    "sources": [
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/quotes/JPY="
+      },
+      {
+        "outlet": "日本経済新聞（外為17時）",
+        "url": "https://www.nikkei.com/article/DGXZQOFL254PD0V21C26A2000000/"
+      },
+      {
+        "outlet": "日本経済新聞（外為12時）",
+        "url": "https://www.nikkei.com/article/DGXZQOFL2523R0V21C26A2000000/"
+      },
+      {
+        "outlet": "日本経済新聞（東京都区部CPI）",
+        "url": "https://www.nikkei.com/article/DGXZQOUA211IJ0R21C26A2000000/"
+      },
+      {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2136361319963959663",
+      "time_jst": "2026-12-25T16:20:05+09:00",
+      "summary_ja": "日本の首都・東京（東京都区部）の12月コアインフレ率が1年半ぶり高水準（前年同月比+3.1%）に加速し、日銀の追加利上げに向けた根拠を一段と強めたと報道。",
+      "related_tickers": [
+        "USD/JPY",
+        "EWJ",
+        "DXJ"
+      ],
+      "corroborating_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2136434298869665900",
+      "time_jst": "2026-12-25T21:10:04+09:00",
+      "summary_ja": "米議会を通過した対中先端AI半導体輸出規制強化法案をめぐり、トランプ大統領が署名意向を示したこれまでの発言経緯と中国の対抗措置リスクを整理して報道。25日の東京市場でも半導体関連株の売り材料となった。",
+      "related_tickers": [
+        "NVDA",
+        "ASML",
+        "AMAT",
+        "LRCX",
+        "SOX"
+      ],
+      "corroborating_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/"
+      }
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2136431807952261443",
+      "time_jst": "2026-12-25T21:00:10+09:00",
+      "summary_ja": "中国が景気下支えのため2027年の財政支出を拡大・加速させる方針だと報道（ブルームバーグも同様に報道）。米中貿易休戦の6カ月延長と合わせ、中国関連・景気敏感株の材料。",
+      "related_tickers": [
+        "FXI",
+        "KWEB",
+        "BABA",
+        "JD"
+      ],
+      "corroborating_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/"
+      }
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2136420460833153047",
+      "time_jst": "2026-12-25T20:15:05+09:00",
+      "summary_ja": "中国人民銀行（PBOC）が債券市場のリスクに警鐘を鳴らし、主要投資家による非合理的な取引を注視すると表明。国債相場の上昇で利回りが過去最低水準まで低下したことへの警戒感を示す動き。",
+      "related_tickers": [
+        "FXI",
+        "ASHR"
+      ],
+      "corroborating_article": {
+        "outlet": "Reuters",
+        "url": "https://www.reuters.com/world/chinas-central-bank-vows-maintain-financial-market-stability-2026-12-25/"
+      }
+    },
+    {
+      "account": "@nikkei",
+      "post_url": "https://x.com/nikkei/status/2136561570729582762",
+      "time_jst": "2026-12-26T05:35:48+09:00",
+      "summary_ja": "「フィジカルAI相場再来、NITTOKU株が急騰 ちらつく米テスラの影」と報道。米テスラを軸としたフィジカルAI（ロボティクス・自動化）への期待が日本株の関連銘柄にも波及している点を指摘。",
+      "related_tickers": [
+        "TSLA",
+        "6145.T"
+      ],
+      "corroborating_article": {
+        "outlet": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL2487TTU6A221C2000000/"
+      }
+    },
+    {
+      "account": "@elonmusk",
+      "post_url": "https://x.com/elonmusk/status/2136330436267622853",
+      "time_jst": "2026-12-25T14:17:21+09:00",
+      "summary_ja": "イーロン・マスク氏が「デジタル超知能（Digital super intelligence）は2027年にほぼすべて（おそらくすべて）の人間をあらゆる面で上回る」と投稿。AI・フィジカルAI関連への強気姿勢を示す発言。",
+      "related_tickers": [
+        "TSLA",
+        "NVDA"
+      ],
+      "corroborating_article": null
+    }
+  ],
+  "move_causes": [
+    {
+      "target": "米国株式・債券市場（ダウ / S&P 500 / ナスダック / 米国債）",
+      "close": "休場（直近12/24終値: ダウ50,539.15 / S&P 500 7,430.93 / ナスダック25,187.15）",
+      "change": "休場（クリスマス）",
+      "cause_ja": "12/25（金）はクリスマス（Christmas Day）のため米国株式・債券市場とも終日休場。次回取引は12/28（月）通常取引（日本時間12/28 23:30開始）。年末のサンタクロース・ラリー期間（12/24〜年始2営業日）のさなかであり、来週は12/31（日本時間午前4時）のFOMC議事要旨公開が最大イベントとなる。",
+      "sources": [
+        {
+          "outlet": "NYSE",
+          "url": "https://www.nyse.com/markets/hours-calendars"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/24/us-china-trade-truce-lends-christmas-lift-to-stocks.html"
+        }
+      ]
+    },
+    {
+      "target": "日経平均株価 (.N225)",
+      "close": "60,245.04円",
+      "change": "-370.35円 (-0.61%)",
+      "cause_ja": "反落。トランプ米大統領が24日に対中先端半導体・製造装置の輸出規制強化法案への署名意向を示したことを受けた前日の米半導体株安が波及し、アドバンテストや東京エレクトロンなどAI・半導体関連株を中心に売りが広がった（一時400円超安）。フジクラなど電線株やみずほFGなど銀行株、ソフトバンクグループ（SBG）も下落。一方、ベイカレントや野村総研などソフトウエア関連、ファストリ、コナミG、テルモ、任天堂が下支え。米国・欧州・韓国などのクリスマス休場で海外勢が不在となり、東証プライム売買代金は概算4兆3252億円と2026年最低（2025年12月30日以来約1年ぶりの薄商い）。",
+      "sources": [
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL2553G0V21C26A2000000/"
+        }
+      ]
+    },
+    {
+      "target": "TOPIX (東証株価指数)",
+      "close": "3,910.96",
+      "change": "-14.37 (-0.37%)",
+      "cause_ja": "反落。AI・半導体関連や銀行株が売られた一方、ソフトウエアや一部内需・ゲーム株に買いが入り、東証プライムは値下がり776銘柄に対し値上がり708銘柄、横ばい65銘柄と売り買いが交錯。JPXプライム150指数も-6.05（-0.37%）の1,629.44へ反落した。",
+      "sources": [
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL2553G0V21C26A2000000/"
+        }
+      ]
+    },
+    {
+      "target": "東京都区部 12月消費者物価指数（生鮮食品除くコアCPI・マクロ指標）",
+      "close": "104.0（2025年=100）",
+      "change": "前年同月比 +3.1%（市場予想中央値+3.2%）",
+      "cause_ja": "2025年6月以来1年6カ月ぶりに3%台へ加速。中東情勢の悪化に伴うLNG供給制約などによるエネルギー価格の上昇（+12.9%、電気代+11.6%、都市ガス代+18.5%、ガソリン+6.8%）や生鮮食品を除く食料（+3.1%）、交通・通信（+4.6%）が押し上げた。全国統計の先行指標であり、ロイター・ブルームバーグとも日銀の追加利上げ路線を裏付ける内容と報道。2026年通年の東京都区部コアCPIは前年比+2.0%（2025年の+2.7%から鈍化）。",
+      "sources": [
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA211IJ0R21C26A2000000/"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-24/tokyo-inflation-exceeds-3-keeping-boj-on-track-for-more-hikes"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "promised_in_script": "2026-12-25.md（日本時間12/31木 午前4時公開予定の直近FOMC議事要旨）",
+      "result_ja": "まだ公開前（日本時間12/31木 04:00公開予定）。12/25（金）は米国市場がクリスマス休場のため米主要経済指標の新規発表はなかった。一方、日本側では12/25朝に12月東京都区部コアCPI（前年同月比+3.1%、1年半ぶり3%台）が発表され、米コアPCE上振れによるFRBの利上げ観測と日銀の追加利上げ観測の綱引きが、来週のFOMC議事要旨と合わせてドル円160円超え局面の焦点となっている。",
+      "sources": [
+        {
+          "outlet": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOUA211IJ0R21C26A2000000/"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/core-inflation-japans-capital-accelerates-cements-case-more-boj-hikes-2026-12-24/"
+        }
+      ]
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": {
+        "date": "2026-12-25（金）",
+        "type": "休場",
+        "reason": "クリスマス（Christmas Day）のため終日休場（NYSE公式）。直近取引は12/24（木）クリスマスイブ短縮取引（株式13:00 ET＝日本時間12/25 03:00終了）。次回再開は12/28（月）通常取引。"
+      },
+      "next_holiday_or_short": {
+        "date": "2027-01-01（金）",
+        "type": "休場",
+        "reason": "元日（New Year's Day）のため終日休場（NYSE公式）。※12/31（木）は株式通常取引（債券市場は14:00 ET短縮終了）"
+      },
+      "low_volume_note": "12/25（金）は米国市場がクリスマスで終日休場。欧米主要市場の休場により外為・アジア市場も参加者が細り、日経は25日の東京外為について「クリスマス休暇で海外勢が少なく、全体的に取引は低調」と報道。",
+      "sources": [
+        "https://www.nyse.com/markets/hours-calendars",
+        "https://www.nikkei.com/article/DGXZQOFL254PD0V21C26A2000000/"
+      ]
+    },
+    "japan_tse": {
+      "previous_session": {
+        "date": "2026-12-25（金）",
+        "type": "通常",
+        "close_jst": "15:30"
+      },
+      "next_holiday_or_short": {
+        "date": "2026-12-31（木）",
+        "type": "休場",
+        "reason": "年末の休業日（2026年の大納会は12/30水）。2027/1/1（金）〜1/3（日）も休業日で、大発会は2027/1/4（月）（JPX公式）。※12/26（土）・12/27（日）は週末休場、次回取引は12/28（月）通常取引"
+      },
+      "low_volume_note": "12/25（金）は米国や韓国など多くの海外市場がクリスマス休場となったことで海外投資家の参加が減少し、東証プライム市場の売買代金は概算4兆3252億円（売買高14億3754万株）と2026年最低を更新（2025年12月30日以来約1年ぶりの薄商い＝日経）。",
+      "sources": [
+        "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html",
+        "https://www.jpx.co.jp/corporate/news/news-releases/0061/20261127-01.html",
+        "https://www.nikkei.com/article/DGXZQOFL2553G0V21C26A2000000/"
+      ]
+    }
+  },
+  "limitations": [
+    "12/25（金）は米国株式・債券市場がクリスマスで終日休場だったため、米国主要指数・米個別株・米債利回りの新規終値はない。",
+    "ドル円（CNBC JPY=）の12/25日次高値（162.00円）・安値（161.79円）の正確な発生時刻（日本時間）はCNBC Quote画面に記載がなく未確認（日経は「日本時間25日早朝に162円台に下落する場面があった」と報道）。",
+    "ロイター（reuters.com）・ブルームバーグ（bloomberg.com）の本文はアクセス制限のため、日経電子版の本文・CNBC Quote画面、およびロイター・ブルームバーグのX公式投稿と検索スニペットで確認できた数字・事実のみを採用した。",
+    "@elonmusk の2027年デジタル超知能に関するX投稿はクリスマス当日の本人単独投稿であり、5媒体による独立した解説記事は現時点で未確認のため corroborating_article は null とした。"
+  ]
+}
