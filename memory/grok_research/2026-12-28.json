@@ -1,0 +1,135 @@
+{
+  "generated": "2026-12-28T06:28:54.914+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "【新しい米国セッションなし】12/25（金）米国市場はクリスマスで終日休場、12/26（土）・12/27（日）は週末。直近の米国営業日は12/24（木）クリスマスイブ短縮取引（13:00 ET＝日本時間12/25 03:00終了）で、その値動きは12/26配信回で扱い済み。本日12/28（月）の米国は通常取引で再開予定（日本時間12/28夜〜12/29朝）。",
+    "japan": "2026-12-28（月）配信回。東証は12/28（月）通常取引。年内最終売買日（大納会）は12/30（水）、12/31〜1/3は休場。",
+    "x_window_utc": "2026-12-25T21:30:00Z〜2026-12-27T21:30:00Z",
+    "notes": "米国株・指数の新しい値動きはない（クリスマス休場＋週末）。週末の材料は、中国が米国の貿易障壁に関する調査を完了し最終結論に達したが内容は公表を保留した件（ロイター、ブルームバーグ、CNBC）と、タンカー攻撃・サウジとフーシ派の敵対・イラン情勢で湾岸株が軒並み下落した件（ロイター）。ドル円は160円超えの円安水準のまま週末入り（直近161.92円）。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "週末で新しい値動きはないが、ドル円は160円超え・162円近辺の円安水準のまま越週。12/25に日次高値162.00円を付け、当局の円買い介入警戒が続いている。年末の薄商いで振れやすく、引き続き為替を最優先テーマとして扱う価値がある。",
+    "usdjpy_now": "161.92円（CNBC JPY=、最終更新 4:22 PM EST。週末のため更新なし）",
+    "change_vs_prev_day": "-0.02円（-0.0124%、CNBC JPY=）。週末のため新たな前日比はなし。",
+    "session_high": "米国新セッションなし。参考：12/25の日次高値162.00円（CNBC JPY=、12/26ファイルで確認済み）",
+    "session_low": "米国新セッションなし。参考：12/25の日次安値161.79円（CNBC JPY=、12/26ファイルで確認済み）",
+    "ny_close": "週末のためNYクローズの更新なし。直近値161.92円（CNBC JPY=）。",
+    "milestones": [
+      "160円超えの円安水準が継続、12/25に一時162円台（日次高値162.00円＝CNBC JPY=、日経）",
+      "NY円相場は12/24に161円95銭〜162円05銭で続落、方向感を欠いた（日経）"
+    ],
+    "reasons": [
+      "FRBの連続利上げ観測で日米金利差が縮まりにくいとの見方が円の重荷（日経、12/26ファイルで確認済み）",
+      "162円近辺では日本当局による円買い介入への警戒が円を下支え（日経、ロイター）"
+    ],
+    "sources": [
+      {
+        "outlet": "CNBC",
+        "url": "https://www.cnbc.com/quotes/JPY="
+      },
+      {
+        "outlet": "日本経済新聞（NY円相場）",
+        "url": "https://www.nikkei.com/article/DGXZQOFL24CJ20U6A221C2000000/"
+      },
+      {
+        "outlet": "日本経済新聞（外為17時・12/25）",
+        "url": "https://www.nikkei.com/article/DGXZQOFL254PD0V21C26A2000000/"
+      },
+      {
+        "outlet": "Reuters（介入をめぐるジレンマ・12/17）",
+        "url": "https://www.reuters.com/business/japans-yen-intervention-dilemma-when-act-will-it-work-2026-12-17/"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2137196824083488869",
+      "time_jst": "2026-12-27T23:40:04+09:00",
+      "summary_ja": "中国が米国の貿易障壁に関する調査を完了したが、結論の内容は公表を保留した。",
+      "tickers": [],
+      "corroboration": [
+        {
+          "outlet": "Bloomberg（@business）",
+          "url": "https://x.com/business/status/2137161840517849274",
+          "note": "中国は米国の貿易障壁とされるものについて2件の調査を完了し、最終結論に達したと表明"
+        },
+        {
+          "outlet": "CNBC（@CNBC）",
+          "url": "https://x.com/CNBC/status/2137141274675122208"
+        }
+      ]
+    },
+    {
+      "account": "@Reuters",
+      "post_url": "https://x.com/Reuters/status/2137240861041668317",
+      "time_jst": "2026-12-28T02:35:03+09:00",
+      "summary_ja": "タンカー攻撃、サウジとフーシ派の敵対、イラン情勢のリスクが重しとなり、湾岸株式市場の多くが下落。",
+      "tickers": [],
+      "corroboration": [
+        {
+          "outlet": "Reuters",
+          "url": "https://x.com/Reuters/status/2137240861041668317"
+        }
+      ]
+    },
+    {
+      "account": "@business",
+      "post_url": "https://x.com/business/status/2137181467956384038",
+      "time_jst": "2026-12-27T22:39:03+09:00",
+      "summary_ja": "イスラエル銀行（中央銀行）のアミール・ヤロン総裁が退任を表明。8年間の任期を終える。",
+      "tickers": [],
+      "corroboration": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://x.com/business/status/2137181467956384038"
+        }
+      ]
+    }
+  ],
+  "move_causes": [
+    {
+      "item": "米主要指数（S&P500・ナスダック・ダウ）",
+      "note": "12/25のクリスマス休場と週末のため、新しい騰落率・終値はない。直近の12/24短縮取引の値動きと原因は memory/grok_research/2026-12-26.json と 12/26台本で扱い済み。休場日の数字を新しい値動きとして読まないこと。",
+      "outlet": "NYSE（休場カレンダー）",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    }
+  ],
+  "followups": [
+    {
+      "promised_in": "memory/scripts/2026-12-26.md",
+      "item": "日本時間12/31（木）午前4時に直近FOMCの議事要旨が公開予定",
+      "status": "未到来（まだ結果なし）。12/31朝の回で結果を扱う。",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "promised_in": "memory/scripts/2026-12-26.md",
+      "item": "直近の米国株高が週明け月曜の東京市場の下支えになるという見通し",
+      "status": "東京市場は本日12/28が週明け初日で、配信時点ではまだ取引前。結果は12/29の回で確認。",
+      "source_url": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": "12/25（金）クリスマスで休場。直近営業日は12/24（木）の短縮取引で、13:00 ET（日本時間12/25 03:00）に終了。",
+      "today": "12/28（月）通常取引",
+      "next_holiday_or_short": "2027-01-01（金）元日（New Year's Day）で休場",
+      "source": "https://www.nyse.com/markets/hours-calendars"
+    },
+    "japan_tse": {
+      "previous_session": "12/25（金）通常取引（12/26・27は週末）",
+      "today": "12/28（月）通常取引",
+      "next_holiday_or_short": "12/30（水）が大納会（年内最終売買日）。12/31（木）〜2027/1/3（日）は年末年始で休場。1/4（月）大発会。",
+      "source": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+    },
+    "thin_volume_note": "12/25の東証プライム売買代金は4兆3252億円と今年最低（日経、12/26ファイルで確認済み）。今週も年末で薄商いになりやすい。"
+  },
+  "limitations": [
+    "米国はクリスマス休場と週末のため、主要指数・個別株の新しい騰落率・終値はない（move_causesは休場の説明だけ）。",
+    "ドル円の週末時点の値は CNBC JPY= の最終値（161.92円）。週明けのオセアニア早朝の値は確認していない。",
+    "時間の制約で、週末の湾岸株下落と中国の調査完了は、ロイター・ブルームバーグ・CNBCのX投稿の見出しだけで確認。本文の数字（各国の指数の下落率など）は確かめていない。",
+    "@realDonaldTrump・@WhiteHouse・@federalreserve・@elonmusk からは、検索期間内に市場に関係する発言は見つからなかった（キーワード検索の範囲内）。",
+    "NYSEの12/31の取引時間（通常取引の見込み）と債券市場の短縮取引の有無は、公式ページの本文では確かめていない。"
+  ]
+}
