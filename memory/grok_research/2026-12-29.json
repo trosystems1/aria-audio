@@ -1,0 +1,152 @@
+{
+  "generated": "2026-12-29T06:36:06.497+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-28（月）米国市場 通常取引（クリスマス休場明け）。休場ではない。",
+    "japan": "2026-12-29（火）配信回（12/28月 東証通常取引、日経平均は続落し297円安の59,947円で6万円割れ。大納会は12/30水）。",
+    "notes": "トランプ大統領がキューバ・ハバナの軍事施設と海軍造船所への攻撃を発表し、有事のドル買い。トランプ氏が対中半導体輸出規制強化法案に拒否権を行使しないと表明し半導体株が重荷。ドル円は約5カ月ぶりの円安水準162円台後半。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "ドル円は160円超えの円安水準が続き、28日東京17時時点で1ドル=162円73〜74銭（前週末同時点比98銭の円安）、17時すぎに162円81銭近辺と2026年7月30日以来約5カ月ぶりの円安水準（日経）。理由：米利上げ継続観測による米金利先高観、米軍のキューバ攻撃による有事のドル買い、日銀12月会合『主な意見』がハト派的と受け止められたこと（日経）。ロイターは円の介入警戒、ブルームバーグは薄商いの中での円安を報道（見出しで確認）。",
+    "current": "162円台後半（日本時間28日17時台時点、日経。米国セッション終値・NY時間の高値安値は未確認）",
+    "change_yen": "+0.98円の円安（東京17時同士の比較、日経）",
+    "us_session_high_low": "未確認",
+    "milestone": "160円超え継続、162円80銭台＝約5カ月ぶり円安",
+    "time_jst": "2026-12-28 17時すぎ",
+    "sources": [
+      {
+        "media": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL280A90Y6A221C2000000/"
+      },
+      {
+        "media": "Reuters（見出しのみ確認：Dollar strengthens amid shaky sentiment, yen on intervention watch）",
+        "url": "https://www.reuters.com/markets/europe/euro-set-worst-year-since-2015-yen-intervention-watch-2026-12-28/"
+      },
+      {
+        "media": "Bloomberg（見出しのみ確認：Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally）",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading"
+      }
+    ]
+  },
+  "x_statements": [
+    {
+      "account": "@realDonaldTrump（Truth Social投稿との報道）",
+      "post_url": null,
+      "time_jst": "2026-12-28",
+      "summary": "キューバの攻撃型ドローン・ミサイル開発計画を無力化するため精密攻撃を実施し、ハバナ港の軍事施設・海軍造船所を破壊したと投稿（日経は『自身のSNS』と報道。X上の原文は未確認）",
+      "tickers": [
+        "USDJPY",
+        "DXY"
+      ],
+      "corroboration": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL280A90Y6A221C2000000/"
+        },
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026"
+        }
+      ]
+    }
+  ],
+  "move_causes": [
+    {
+      "name": "ダウ平均",
+      "change_pct": -0.1,
+      "close": null,
+      "cause": "トランプ大統領のキューバ攻撃発表で朝方約0.5%下げたが下げ幅を縮小",
+      "sources": [
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026"
+        }
+      ]
+    },
+    {
+      "name": "S&P500",
+      "change_pct": -0.2,
+      "close": null,
+      "cause": "キューバ攻撃で一時0.7%安、その後下げ渋り",
+      "sources": [
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": -0.4,
+      "close": null,
+      "cause": "トランプ氏が対中半導体輸出規制強化法案に拒否権を行使しないと表明し半導体株が重荷。シンガポール当局がNvidia半導体密輸事件の中心企業Megaspeedを刑事訴追",
+      "tickers": [
+        "NVDA",
+        "SOX"
+      ],
+      "sources": [
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026"
+        },
+        {
+          "media": "Reuters（見出し：Wall St falls as China chip bill, Cuba strikes rattle markets）",
+          "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+        }
+      ]
+    },
+    {
+      "name": "米10年債利回り",
+      "change_pct": null,
+      "close": null,
+      "cause": "上昇（水準未確認）",
+      "sources": [
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026"
+        }
+      ]
+    },
+    {
+      "name": "日経平均（12/28）",
+      "change_pct": null,
+      "close": 59947,
+      "cause": "297円安で続落、6万円割れ。米半導体輸出規制への懸念",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL282AV0Y6A221C2000000/"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "item": "前回台本の予告：今週は3日間の短い週、FOMC議事要旨が唯一の大型材料",
+      "result": "FOMC議事要旨は未公表（今週後半予定。日時は未確認）",
+      "sources": []
+    }
+  ],
+  "market_calendar": {
+    "us_nyse": {
+      "previous_session": "2026-12-28（月）通常取引",
+      "next_holiday": "2027-01-01（金）元日休場",
+      "source": "https://www.nyse.com/markets/hours-calendars"
+    },
+    "japan_tse": {
+      "previous_session": "2026-12-28（月）通常取引",
+      "next_holiday": "2026-12-31（木）〜2027-01-03 年末年始休場（大納会は12/30水）",
+      "source": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+    },
+    "low_volume_note": "休場明けの薄商いはブルームバーグ見出し（thin holiday trading）で示唆されるが出来高の数字は未確認"
+  },
+  "limitations": [
+    "締切直前の短時間収集のため、各指数・個別株の終値と個別銘柄の騰落率は未確認（WSJライブの騰落率のみ使用）",
+    "ロイター記事本文は取得できず見出しのみ確認。ブルームバーグ記事は取得タイムアウトで見出しのみ",
+    "ドル円のNY終値・米国セッション中の高値安値は未確認",
+    "XのタイムラインはAPIで直接確認しておらず、トランプ氏の投稿は日経報道ベース（Truth SocialかXかも未確認）",
+    "目立った米大型株の個別の値動き・理由は未調査",
+    "最重要引用ソース候補：日経（ドル円162円台後半・5カ月ぶり円安）"
+  ]
+}
