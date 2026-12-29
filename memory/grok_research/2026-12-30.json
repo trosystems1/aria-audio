@@ -1,0 +1,150 @@
+{
+  "generated": "2026-12-30T06:38:00+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-29（火）米国市場 通常取引。休場ではない。",
+    "japan": "2026-12-30（水）配信回（12/29火 東証通常取引、日経平均は3日ぶり反発。本日12/30は大納会）。",
+    "notes": "米10年債利回りが一時5.10%と12月上旬以来の高水準。AI半導体輸出規制強化法案への懸念で半導体株安、グーグルのGeminiコード流出でアルファベット安。年末で薄商い。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "ドル円は160円超えの円安水準が続き、28日の海外市場で一時162円91銭近辺と心理的節目163円に接近、当局の円買い介入警戒が強まった。29日17時時点は前日同時点と横ばいの162円67銭近辺。重荷は国内実需筋の円売り・ドル買いとFRBの2027年1月追加利上げ観測。（日経）",
+    "current": "162円67銭近辺（日本時間29日17時、日経）。NY終値は未確認",
+    "change_yen": "前日17時比 横ばい（日経）",
+    "us_session_high_low": "未確認（28日海外市場の安値側＝円の一時162円91銭近辺のみ確認）",
+    "milestone": "160円超え継続、163円接近（介入警戒）",
+    "time_jst": "2026-12-28 海外市場（一時162円91銭）／2026-12-29 17時（162円67銭）",
+    "sources": [
+      {
+        "media": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL291RN0Z21C26A2000000/"
+      }
+    ]
+  },
+  "x_statements": [],
+  "move_causes": [
+    {
+      "name": "ダウ平均",
+      "change_pct": -0.05,
+      "close": 50455.94,
+      "cause": "米長期金利上昇（10年債利回り一時5.10%）と米半導体輸出規制強化への懸念でハイテク株売り。消費・景気敏感株の買いで下値は限定。年末で薄商い。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3001C0Q6A231C2000000/"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": -0.61,
+      "close": 24936.332,
+      "cause": "金利上昇と半導体規制懸念でハイテク株安（続落）。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3001C0Q6A231C2000000/"
+        }
+      ]
+    },
+    {
+      "name": "S&P500",
+      "change_pct": null,
+      "close": null,
+      "cause": "終値・騰落率は5媒体で未確認。",
+      "sources": []
+    },
+    {
+      "name": "エヌビディア(NVDA)",
+      "change_pct": null,
+      "close": null,
+      "cause": "トランプ大統領が27日にAI半導体輸出規制強化法案の成立を容認する意向を示し下落（日中はCNBCで-0.3%、ブロードコム・マイクロン-0.7%）。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3001C0Q6A231C2000000/"
+        },
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "アルファベット(GOOGL)",
+      "change_pct": null,
+      "close": null,
+      "cause": "グーグルがクリスマスイブ〜当日に攻撃者がGemini 4 Hydrogen／Carbonのコードを盗んだと発表し下落。顧客・学習データへの不正アクセスの兆候はないと説明。",
+      "sources": [
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3001C0Q6A231C2000000/"
+        }
+      ]
+    },
+    {
+      "name": "サイバーセキュリティ株（FTNT・PANW・CRWD）",
+      "change_pct": null,
+      "close": null,
+      "cause": "Gemini流出を受け買い。日中でフォーティネット+2.7%、パロアルト・クラウドストライク+1%超、フォーティネットは12月に44%高ペース（CNBC）。",
+      "sources": [
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "モデルナ(MRNA)",
+      "change_pct": null,
+      "close": null,
+      "cause": "連邦巡回控訴裁がコロナワクチン特許訴訟で13億ドルの賠償責任を免れると判断し日中6%超高。アービュタスは約23%安（CNBC）。",
+      "sources": [
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "スペースX(SPACEX)",
+      "change_pct": null,
+      "close": null,
+      "cause": "月周回衛星網「Lunarlink」（600基超）をFCCに申請し日中2%高（CNBC）。日経系の引け後報道では下落の見出しもあり終値方向は未確認。",
+      "sources": [
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    }
+  ],
+  "followups": [],
+  "market_calendar": {
+    "nyse": {
+      "previous_session": "2026-12-29（火）通常取引",
+      "early_close": null,
+      "next_holiday_or_early_close": "2027-01-01（金）元日で休場（12/31は通常取引）",
+      "source": "https://www.nyse.com/markets/hours-calendars",
+      "volume_note": "年末で休暇を取る参加者が多く少額の売買でも値が振れやすい（日経）。出来高の数字は未確認。"
+    },
+    "tse": {
+      "previous_session": "2026-12-29（火）通常取引",
+      "early_close": null,
+      "next_holiday_or_early_close": "2026-12-31（木）〜2027-01-03（日）年末年始休場。本日12/30が大納会、1/4が大発会",
+      "source": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+    }
+  },
+  "limitations": [
+    "締切（06:45）優先のため短縮調査。S&P500の終値・騰落率は未確認。",
+    "ドル円のNY終値と米国セッション中の高値・安値は未確認（日経の東京17時値と28日海外の一時安値のみ）。",
+    "個別株の騰落率はCNBCの日中値で、終値ではない。",
+    "x_statements：今回はX上の有名人・公式アカウントの発言を確認できず空。",
+    "followups：memory/scripts/2026-12-29.md の予告事項の照合は未実施。",
+    "ロイター・WSJの記事本文は取得できず（ロイター見出し：Wall St eases as AI worries, rising yields spur caution）。"
+  ]
+}
