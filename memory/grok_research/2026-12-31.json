@@ -1,0 +1,146 @@
+{
+  "generated": "2026-12-31T06:36:00+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-30（水）米国市場 通常取引。休場ではない。※明日2027-01-01（金）は元日で米国休場。",
+    "japan": "2026-12-31（木）配信回。東証は12/30（水）大納会で2026年の取引終了、12/31〜1/3は年末年始休業。",
+    "notes": "FOMC 12月会合の議事要旨（30日公表）で、ほぼ全員が利上げを適切と判断、一部は0.50%利上げにも妥当性との見解。1月追加利上げ観測を支え、ダウは3日続落（15時時点568ドル安）。AI半導体輸出規制法案への警戒で半導体株安が継続。年末で薄商い。"
+  },
+  "fx_priority": {
+    "highlight": true,
+    "highlight_reason": "ドル円は160円超えの円安水準が継続。日米協調介入の7月末以来5カ月ぶりの安値圏で、30日東京17時は162円44〜46銭と前日比24銭の円高（3営業日ぶり反発）。14時前に一時162円05銭近辺。介入警戒感が円を支える一方、FRBの27年1月・3月連続利上げ観測と日銀の次回利上げ27年3月予想で日米金利差拡大思惑が重荷。市場では163円が介入警戒の節目との声（29日NY、日経）。",
+    "current": "162円44〜46銭（日本時間30日17時、日経）。30日NY終値は未確認",
+    "change_yen": "前日17時比 24銭の円高（日経）",
+    "us_session_high_low": "30日NYセッションの高値・安値は未確認。参考: 29日NYは円の高値162円62銭・安値162円77銭、終値162円70〜80銭（日経）",
+    "milestone": "160円超え継続。163円が介入警戒の節目と意識",
+    "time_jst": "2026-12-30 14時前（一時162円05銭近辺）／17時（162円44〜46銭）",
+    "sources": [
+      {
+        "media": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL300WQ0Q6A231C2000000/"
+      },
+      {
+        "media": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL293JR0Z21C26A2000000/"
+      }
+    ]
+  },
+  "x_statements": [],
+  "move_causes": [
+    {
+      "name": "ダウ平均",
+      "change_pct": null,
+      "close": null,
+      "intraday_note": "30日15時（米東部）時点 前日比568ドル46セント安の4万9887ドル48セント（3日続落）。確定終値は未確認",
+      "cause": "FOMC議事要旨でほぼ全員が利上げ適切、一部は0.50%利上げにも妥当性→1月利上げ観測を支え金利先高観。AI半導体輸出規制強化法案への警戒で半導体株売り。持ち高調整の売り。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3038V0Q6A231C2000000/"
+        },
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026/card/stocks-slide-as-release-of-fed-minutes-approaches-tVRAU9dL0jQKY81w8OeD"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": null,
+      "close": null,
+      "intraday_note": "30日15時時点で3日続落（数値は未確認）",
+      "cause": "半導体・大型ハイテクの一角に売り。スペースXが、アンソロピックのAIモデルを自社学習に使っていたとしてアクセスを遮断されたとのNYT報道で下落。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3038V0Q6A231C2000000/"
+        }
+      ]
+    },
+    {
+      "name": "半導体株（エヌビディア、マイクロン、インテル、アプライドマテリアルズ）",
+      "change_pct": null,
+      "close": null,
+      "cause": "米議会両院が可決したAI半導体輸出規制強化法案が成立すれば収益に悪影響との警戒（トランプ大統領は署名しないが成立を容認する意向、27日）。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3038V0Q6A231C2000000/"
+        }
+      ]
+    },
+    {
+      "name": "サイバーセキュリティ株（クラウドストライク、パロアルト・ネットワークス）",
+      "change_pct": null,
+      "close": null,
+      "cause": "AIの進歩でサイバー攻撃の脅威が高まり、セキュリティ需要が増えるとの見方で買い（前日のGeminiコード流出開示の流れ）。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3038V0Q6A231C2000000/"
+        }
+      ]
+    },
+    {
+      "name": "ダウ構成銘柄",
+      "change_pct": null,
+      "close": null,
+      "cause": "ナイキ、キャタピラー、セールスフォース、ゴールドマン・サックス、ホーム・デポが安い。シスコシステムズは高い（15時時点）。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3038V0Q6A231C2000000/"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "item": "12/30台本で予告: 日本時間12月31日午前4時のFOMC 12月会合議事要旨",
+      "result": "公表済み。大半の参加者が「インフレ率を2%に下げる取り組みが停滞」と分析。0.25%利上げ（FF金利4.0〜4.25%）は投票権者12人全員が賛成。ほぼ全員が利上げ適切と判断、一部は0.50%利上げにも妥当性。市場は1月利上げ観測を支える内容と受け止め、株安・金利先高観。WSJも「来年も利上げ継続との見方を強めた」と報道。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOGN3039X0Q6A231C2000000/"
+        },
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL3038V0Q6A231C2000000/"
+        },
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026/card/stocks-slide-as-release-of-fed-minutes-approaches-tVRAU9dL0jQKY81w8OeD"
+        }
+      ]
+    }
+  ],
+  "market_calendar": {
+    "nyse": {
+      "previous_session": "2026-12-30（水）通常取引",
+      "early_close": null,
+      "next_holiday_or_early_close": "2027-01-01（金）休場（元日 New Year's Day）。12/31（木）は通常取引予定",
+      "source": "https://www.nyse.com/markets/hours-calendars"
+    },
+    "tse": {
+      "previous_session": "2026-12-30（水）通常取引（大納会）",
+      "early_close": null,
+      "next_holiday_or_early_close": "2026-12-31（木）〜2027-01-03（日）年末年始休業。大発会は2027-01-04（月）",
+      "source": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+    },
+    "thin_volume_note": "年末年始の休暇で市場参加者が少なく流動性低下、値幅が出やすい（日経・外為17時、29日米株記事）。出来高の数字は未確認。",
+    "sources": [
+      {
+        "media": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL300WQ0Q6A231C2000000/"
+      }
+    ]
+  },
+  "limitations": [
+    "06:36 JST時点で30日の米株確定終値記事（日経・ロイター等）を確認できず、ダウは15時時点の値、ナスダック・S&P500は数値未確認。確定値で必ず差し替えが必要。",
+    "ロイター記事（https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/）は本文取得できず見出しのみ確認（Wall St wobbles as AI recovery fizzles out ahead of Fed minutes）。",
+    "30日NY外為のドル円終値・セッション中の高値安値は未確認（日経30日17時の東京値まで）。",
+    "30日の日経平均（大納会）終値は5媒体で未確認。",
+    "x_statements: 締切優先でX公式アカウントの確認を実施できず空。",
+    "最重要引用ソース候補: 日本経済新聞（FOMC議事要旨＝ほぼ全員が利上げ適切、一部0.50%も検討）。"
+  ]
+}
