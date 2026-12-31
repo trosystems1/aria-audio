@@ -1,10 +1,42 @@
 {
-  "generated": "2027-01-01T06:36:00+09:00",
+  "generated": "2027-01-01T06:30:35+09:00",
   "test_run": false,
   "session_covered": {
     "us": "2026-12-31（木）米国市場 通常取引（大みそか、2026年最終営業日）。※本日2027-01-01（金）は元日で米国休場。今朝の配信は12/31の結果。",
     "japan": "2027-01-01（金）配信回。東証は12/30（水）大納会で取引終了、12/31〜1/3は年末年始休業。大発会は1/4（月）。",
-    "notes": "ダウ4日続落・ナスダック4日続落。NYTが30日にトランプ大統領のイラン大規模攻撃再開の検討を報道→原油急騰（WTI一時81ドル台、前日比7%近く高）、精錬銅に15%関税の布告で銅急騰、米10年債利回り5.20%（26年10月中旬以来）。AI関連株に売り。S&P500は年間+6%で4年連続の年間上昇（Business Insider）。"
+    "notes": "ダウ4日続落・ナスダック4日続落。12/31の引け後まとめは、下落の最初の要因を媒体ごとに異なる点から説明している。ロイターは冒頭でAI関連取引への不透明感と金融引き締め、続いて米長期金利の上昇を挙げ、イランへの新たな攻撃の検討報道による原油急騰も金利上昇の要因とした。WSJは引け後記事の見出しでイラン情勢の緊張を挙げた（見出しのみ確認）。CNBCと日経の引け後記事は、イラン情勢を最初の要因とし、CNBCはそれに伴う原油高、日経は原油高などを受けた金利上昇にも言及。日中に確認したロイターの見出し『Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh』は引け前の版。WTI原油は一時81ドル台（前日比7%近く高）、精錬銅への15%関税の布告で銅が急騰、米10年債利回りは5.20%（26年10月中旬以来）。S&P500は年間+6.1%で4年連続の年間上昇、ナスダック総合は年間+5.4%、ダウは年間+3%（CNBC）。",
+    "after_close_summaries": [
+      {
+        "media": "ロイター",
+        "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+        "headline": "US stocks stumble to end 2026, down for fourth straight day",
+        "lead_cause": "AI関連取引への不透明感と金融引き締めを本文冒頭に挙げ、次に米長期金利の上昇。その後、イランへの新たな攻撃を検討しているとの報道による原油急騰と金利上昇に言及。冒頭のAI・金融引き締めは2026年全体の特徴としても記述されている。",
+        "verified": "Yahoo Financeに転載されたロイター引け後記事の本文で確認",
+        "read_via": "https://finance.yahoo.com/markets/stocks/articles/wall-st-headed-weakest-since-144555348.html"
+      },
+      {
+        "media": "WSJ",
+        "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a",
+        "headline": "U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note",
+        "lead_cause": "見出しでは高まるイラン情勢の緊張を下落の背景に挙げている。",
+        "verified": "引け後の見出しのみ確認。本文は取得できず"
+      },
+      {
+        "media": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+        "headline": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
+        "lead_cause": "イランへの大規模攻撃再開を米当局が検討しているとのNYT報道を受けた原油価格の急上昇を、最初の下落要因として挙げている。AIブームの持続性への疑問や金利上昇も言及。",
+        "verified": "引け後本文を確認"
+      },
+      {
+        "media": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL010080R00C27A1000000/",
+        "headline": "NYダウは続落し441ドル安 原油高と金利上昇が重荷、イラン情勢警戒",
+        "lead_cause": "イラン情勢悪化への警戒によるリスク回避を最初に挙げ、次に原油高などを受けた米長期金利の上昇。",
+        "verified": "2027-01-01 06:26 JST掲載の引け後本文を確認"
+      }
+    ],
+    "citation_note": "動画内で媒体名を挙げる引用には、日経の確定引け記事（ダウ441.73ドル安の49,520.78ドル、イラン情勢の警戒と金利上昇）が使いやすい。AI不安を引用する場合はロイター。"
   },
   "fx_priority": {
     "highlight": false,
@@ -33,16 +65,32 @@
       "change_pct": -0.88,
       "close": 49520.78,
       "change_points": -441.73,
-      "note": "4日続落、5万ドル割れ。終値・騰落率はYahoo Finance相場データ（前日終値49962.51）から算出。日経15時時点は515ドル92セント安",
-      "cause": "NYTがトランプ大統領のイラン大規模攻撃再開の検討を報道しリスク回避。原油・銅高でインフレ懸念→米10年債利回り5.20%に上昇し株の割高感。構成銘柄はシェブロン以外ほぼ全面安（IBM、ハネウェル、シスコ、ホーム・デポなど）。",
+      "note": "4日続落、5万ドル割れ。終値・騰落率はYahoo Finance、CNBCの相場データと日経の確定引け記事で一致。",
+      "cause": "12/31引け後の各社報道では強調点が異なる。ロイターは冒頭でAI関連取引への不透明感と金融引き締め、続いて米長期金利の上昇を挙げ、イランへの新たな攻撃の検討報道による原油急騰が金利を押し上げたと伝えた。WSJは引け後記事の見出しでイラン情勢の緊張を挙げた。CNBCと日経は、イラン情勢への警戒（原油高や金利上昇）を最初の下落要因としている。米10年債利回りは5.20%に上昇し、株の割高感が意識された（日経）。ダウ構成銘柄ではIBM、ハネウェル・テクノロジーズ、シスコシステムズ、ホーム・デポなどの下落が目立ち、シェブロンとメルクは上昇した（日経・引け後）。",
       "sources": [
         {
+          "media": "ロイター",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+        },
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a"
+        },
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
           "media": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOFL311TB0R31C26A2000000/"
+          "url": "https://www.nikkei.com/article/DGXZQOFL010080R00C27A1000000/"
         },
         {
           "media": "Yahoo Finance（相場データ）",
           "url": "https://finance.yahoo.com/quote/%5EDJI/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/.DJI"
         }
       ]
     },
@@ -50,16 +98,36 @@
       "name": "S&P500",
       "change_pct": -0.9,
       "close": 7265.61,
-      "note": "年間では+6%、4年連続の年間上昇（Business Insider）",
-      "cause": "同上（イラン情勢・金利上昇・AI関連売り）",
+      "note": "年間では+6.1%（約+6%）、4年連続の年間上昇（CNBC、年間の連続上昇はBusiness Insider）。米国主要3指数はいずれも2022年以来最小の年間上昇率（ロイター）。",
+      "cause": "12/31引け後の各社報道では強調点が異なる。ロイターは冒頭でAI関連取引への不透明感と金融引き締め、続いて米長期金利の上昇を挙げ、イランへの新たな攻撃の検討報道による原油急騰が金利を押し上げたと伝えた。WSJは引け後記事の見出しでイラン情勢の緊張を挙げた。CNBCと日経は、イラン情勢への警戒（原油高や金利上昇）を最初の下落要因としている。",
       "sources": [
+        {
+          "media": "ロイター",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+        },
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a"
+        },
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL010080R00C27A1000000/"
+        },
+        {
+          "media": "Business Insider",
+          "url": "https://www.businessinsider.com/stock-market-recap-2026-sp500-dow-dollar-oil-bitcoin-bonds-2026-12"
+        },
         {
           "media": "Yahoo Finance（相場データ）",
           "url": "https://finance.yahoo.com/quote/%5EGSPC/"
         },
         {
-          "media": "Business Insider",
-          "url": "https://www.businessinsider.com/stock-market-recap-2026-sp500-dow-dollar-oil-bitcoin-bonds-2026-12"
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/.SPX"
         }
       ]
     },
@@ -67,22 +135,38 @@
       "name": "ナスダック総合",
       "change_pct": -0.96,
       "close": 24493.17,
-      "note": "4日続落",
-      "cause": "AI関連・半導体に売り。アンソロピックはアモデイCEOが30日にXでサイバー攻撃（侵入の試み、被害は免れた）を明らかにし大幅安。",
+      "note": "4日続落。ナスダック騰落率はYahoo FinanceとCNBCの相場データおよびCNBC記事で-0.96%。日経の確定引け記事は同じ終値で-0.95%と表記。",
+      "cause": "12/31引け後の各社報道では強調点が異なる。ロイターは冒頭でAI関連取引への不透明感と金融引き締め、続いて米長期金利の上昇を挙げ、イランへの新たな攻撃の検討報道による原油急騰が金利を押し上げたと伝えた。WSJは引け後記事の見出しでイラン情勢の緊張を挙げた。CNBCと日経は、イラン情勢への警戒（原油高や金利上昇）を最初の下落要因としている。ナスダックではアンソロピックが大幅安。アモデイCEOが30日にXでシステム侵入を試みるサイバー攻撃を受けたと明らかにした（被害は免れた）ことで、AI開発企業へのサイバー攻撃拡大が嫌気された（日経・引け後）。",
       "sources": [
         {
+          "media": "ロイター",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+        },
+        {
+          "media": "WSJ",
+          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-rising-iran-tensions-end-year-on-dour-note-46cd863a"
+        },
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+        },
+        {
           "media": "日本経済新聞",
-          "url": "https://www.nikkei.com/article/DGXZQOFL311TB0R31C26A2000000/"
+          "url": "https://www.nikkei.com/article/DGXZQOFL010080R00C27A1000000/"
         },
         {
           "media": "Yahoo Finance（相場データ）",
           "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/.IXIC"
         }
       ]
     },
     {
       "name": "アンソロピック",
-      "change_pct": null,
+      "change_pct": -5.65,
       "intraday_note": "日中6%超安（CNBC、昼時点）",
       "cause": "AI開発企業へのサイバー攻撃拡大が嫌気（日経）。AI関連全体のリスクオフ（CNBC）。",
       "sources": [
@@ -93,8 +177,21 @@
         {
           "media": "CNBC",
           "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/ANT/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/ANT"
         }
-      ]
+      ],
+      "ticker": "ANT",
+      "close": 144.7,
+      "change": -8.67,
+      "currency": "USD",
+      "note": "2026-12-31の通常取引の確定終値。Yahoo FinanceとCNBCの相場データで一致。intraday_noteの値は日中時点。"
     },
     {
       "name": "フリーポート・マクモラン、サザン・コッパー（銅関連）",
@@ -109,8 +206,51 @@
         {
           "media": "CNBC",
           "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/FCX/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/FCX"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/SCCO/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/SCCO"
+        },
+        {
+          "media": "ロイター",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+        },
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL010080R00C27A1000000/"
         }
-      ]
+      ],
+      "stocks": [
+        {
+          "ticker": "FCX",
+          "name": "フリーポート・マクモラン",
+          "close": 56.3,
+          "change_pct": 12.53,
+          "change": 6.27,
+          "currency": "USD"
+        },
+        {
+          "ticker": "SCCO",
+          "name": "サザン・コッパー",
+          "close": 145.92,
+          "change_pct": 4.53,
+          "change": 6.32,
+          "currency": "USD"
+        }
+      ],
+      "note": "2026-12-31の通常取引の確定終値：フリーポート・マクモラン（FCX）56.30ドル（+12.53%）、サザン・コッパー（SCCO）145.92ドル（+4.53%）。Yahoo FinanceとCNBCの相場データで一致。複数銘柄のため銘柄別の値はstocksに記載。intraday_noteの値は日中時点。"
     },
     {
       "name": "航空・クルーズ株（ユナイテッド、アメリカン、カーニバルなど）",
@@ -121,43 +261,183 @@
         {
           "media": "CNBC",
           "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/UAL/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/UAL"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/AAL/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/AAL"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/CCL/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/CCL"
         }
-      ]
+      ],
+      "stocks": [
+        {
+          "ticker": "UAL",
+          "name": "ユナイテッド航空",
+          "close": 105.31,
+          "change_pct": -4.21,
+          "change": -4.63,
+          "currency": "USD"
+        },
+        {
+          "ticker": "AAL",
+          "name": "アメリカン航空",
+          "close": 11.91,
+          "change_pct": -3.72,
+          "change": -0.46,
+          "currency": "USD"
+        },
+        {
+          "ticker": "CCL",
+          "name": "カーニバル",
+          "close": 29.02,
+          "change_pct": -4.0,
+          "change": -1.21,
+          "currency": "USD"
+        }
+      ],
+      "note": "2026-12-31の通常取引の確定終値：ユナイテッド航空（UAL）105.31ドル（-4.21%）、アメリカン航空（AAL）11.91ドル（-3.72%）、カーニバル（CCL）29.02ドル（-4.00%）。Yahoo FinanceとCNBCの相場データで一致。複数銘柄のため銘柄別の値はstocksに記載。intraday_noteの値は日中時点。"
     },
     {
       "name": "AIインフラ株（コアウィーブ、ブルーム・エナジー、マイクロン）",
       "change_pct": null,
       "intraday_note": "CRWV 4%安、BE 3%安、MU 2%安（CNBC、日中）",
-      "cause": "大みそかのリスクオフでAI関連から資金離れ",
+      "cause": "大みそかのリスクオフでAI関連から資金離れ。ロイター引け後記事もマイクロンの下落を伝え、AIインフラ投資の収益性への疑問が投資家の懸念になったとしている。",
       "sources": [
         {
           "media": "CNBC",
           "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/CRWV/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/CRWV"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/BE/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/BE"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/MU/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/MU"
+        },
+        {
+          "media": "ロイター",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
         }
-      ]
+      ],
+      "stocks": [
+        {
+          "ticker": "CRWV",
+          "name": "コアウィーブ",
+          "close": 51.57,
+          "change_pct": -4.18,
+          "change": -2.25,
+          "currency": "USD"
+        },
+        {
+          "ticker": "BE",
+          "name": "ブルーム・エナジー",
+          "close": 205.54,
+          "change_pct": -2.29,
+          "change": -4.82,
+          "currency": "USD"
+        },
+        {
+          "ticker": "MU",
+          "name": "マイクロン",
+          "close": 680.03,
+          "change_pct": -2.61,
+          "change": -18.19,
+          "currency": "USD"
+        }
+      ],
+      "note": "2026-12-31の通常取引の確定終値：コアウィーブ（CRWV）51.57ドル（-4.18%）、ブルーム・エナジー（BE）205.54ドル（-2.29%）、マイクロン（MU）680.03ドル（-2.61%）。Yahoo FinanceとCNBCの相場データで一致。複数銘柄のため銘柄別の値はstocksに記載。intraday_noteの値は日中時点。"
     },
     {
       "name": "モデルナ",
-      "change_pct": null,
+      "change_pct": -1.87,
       "intraday_note": "日中約4%安。年間+700%超でS&P500最大の上昇銘柄（CNBC）",
       "cause": "年間大幅高の利益確定",
       "sources": [
         {
           "media": "CNBC",
           "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/MRNA/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/MRNA"
         }
-      ]
+      ],
+      "ticker": "MRNA",
+      "close": 255.01,
+      "change": -4.87,
+      "currency": "USD",
+      "note": "2026-12-31の通常取引の確定終値。Yahoo FinanceとCNBCの相場データで一致。intraday_noteの値は日中時点。"
     },
     {
       "name": "シェブロン",
-      "change_pct": null,
-      "cause": "原油高でダウ構成銘柄で唯一上昇（15時時点）",
+      "change_pct": 1.29,
+      "cause": "原油高が追い風。日経の確定引け記事では、ダウ構成銘柄のうちシェブロンとメルクが上昇した（15時時点で上昇していたのはシェブロンのみ）。",
       "sources": [
         {
           "media": "日本経済新聞",
           "url": "https://www.nikkei.com/article/DGXZQOFL311TB0R31C26A2000000/"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/CVX/"
+        },
+        {
+          "media": "CNBC（相場データ）",
+          "url": "https://www.cnbc.com/quotes/CVX"
+        },
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL010080R00C27A1000000/"
+        },
+        {
+          "media": "ロイター",
+          "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
         }
-      ]
+      ],
+      "ticker": "CVX",
+      "close": 215.87,
+      "change": 2.75,
+      "currency": "USD",
+      "note": "2026-12-31の通常取引の確定終値。Yahoo FinanceとCNBCの相場データで一致。"
     }
   ],
   "followups": [
@@ -194,8 +474,8 @@
     "thin_trading_note": "年末の薄商いへの言及はあるが、出来高と値動きの関係を5媒体で数値確認はしていない"
   },
   "limitations": [
-    "ロイター・WSJの12/31引け概況本文は取得できず（ロイターは見出し『Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh』のみ確認）。原因は日経15時時点記事とCNBC日中記事に基づく。日経の確定引け記事は未確認。",
-    "3指数の終値・騰落率はYahoo Finance相場データで、CNBC相場ページとの照合はできていない。前日（12/30）ダウ終値49962.51は日経記事（493ドル安の4万9962ドル）と一致。",
+    "WSJの12/31引け記事は見出し（U.S. Stocks Slide as Rising Iran Tensions End Year on Dour Note）のみ確認し、本文は取得できず。ロイターの引け後記事はYahoo Financeの転載で本文を確認（ロイター本体のページは取得できず）。",
+    "ナスダック総合の騰落率は、Yahoo Finance・CNBCでは-0.96%、日経の確定引け記事では-0.95%と表記が異なる（終値は一致）。",
     "個別株の騰落率はCNBCの日中時点のもので、確定終値は未確認。",
     "ドル円のNY終値（12/31）と、NYセッション限定の高値・安値は未確認。現在値はYahoo Finance参照値。",
     "アモデイCEOのX投稿（30日）は日経記事で言及されているが、投稿URLを確認できなかったためx_statementsに入れていない。他の公式アカウント発言も締切優先で収集できていない。",
