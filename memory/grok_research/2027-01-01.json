@@ -1,0 +1,205 @@
+{
+  "generated": "2027-01-01T06:36:00+09:00",
+  "test_run": false,
+  "session_covered": {
+    "us": "2026-12-31（木）米国市場 通常取引（大みそか、2026年最終営業日）。※本日2027-01-01（金）は元日で米国休場。今朝の配信は12/31の結果。",
+    "japan": "2027-01-01（金）配信回。東証は12/30（水）大納会で取引終了、12/31〜1/3は年末年始休業。大発会は1/4（月）。",
+    "notes": "ダウ4日続落・ナスダック4日続落。NYTが30日にトランプ大統領のイラン大規模攻撃再開の検討を報道→原油急騰（WTI一時81ドル台、前日比7%近く高）、精錬銅に15%関税の布告で銅急騰、米10年債利回り5.20%（26年10月中旬以来）。AI関連株に売り。S&P500は年間+6%で4年連続の年間上昇（Business Insider）。"
+  },
+  "fx_priority": {
+    "highlight": false,
+    "highlight_reason": "160円超えの円安水準は継続しているが、新たな節目の突破や1日1円以上の変動は確認できず（前日比0.2円程度の円安）。介入警戒の節目とされる163円に接近している点は一言添える価値あり（163円が節目との声は29日の日経記事）。株・地政学の話題を先頭に。",
+    "current": "約162.97円（Yahoo Finance JPY=X、日本時間2027-01-01 6:30頃の値）",
+    "change_yen": "前日（12/30）Yahoo終値162.74円比 約0.23円の円安",
+    "us_session_high_low": "12/31 NYセッション限定の高値・安値は未確認。参考：Yahoo Financeの12/31日足 高値162.99円・安値162.21円（24時間足）",
+    "milestone": "160円超え継続、163円（介入警戒の節目と意識）に接近",
+    "time_jst": "2027-01-01 06:30頃（参照値）",
+    "sources": [
+      {
+        "media": "Yahoo Finance（相場データ）",
+        "url": "https://finance.yahoo.com/quote/JPY%3DX/"
+      },
+      {
+        "media": "日本経済新聞",
+        "url": "https://www.nikkei.com/article/DGXZQOFL303I60Q6A231C2000000/",
+        "note": "30日NY終値 162円35〜45銭（持ち高調整の円買い）"
+      }
+    ]
+  },
+  "x_statements": [],
+  "move_causes": [
+    {
+      "name": "ダウ平均",
+      "change_pct": -0.88,
+      "close": 49520.78,
+      "change_points": -441.73,
+      "note": "4日続落、5万ドル割れ。終値・騰落率はYahoo Finance相場データ（前日終値49962.51）から算出。日経15時時点は515ドル92セント安",
+      "cause": "NYTがトランプ大統領のイラン大規模攻撃再開の検討を報道しリスク回避。原油・銅高でインフレ懸念→米10年債利回り5.20%に上昇し株の割高感。構成銘柄はシェブロン以外ほぼ全面安（IBM、ハネウェル、シスコ、ホーム・デポなど）。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL311TB0R31C26A2000000/"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/%5EDJI/"
+        }
+      ]
+    },
+    {
+      "name": "S&P500",
+      "change_pct": -0.9,
+      "close": 7265.61,
+      "note": "年間では+6%、4年連続の年間上昇（Business Insider）",
+      "cause": "同上（イラン情勢・金利上昇・AI関連売り）",
+      "sources": [
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+        },
+        {
+          "media": "Business Insider",
+          "url": "https://www.businessinsider.com/stock-market-recap-2026-sp500-dow-dollar-oil-bitcoin-bonds-2026-12"
+        }
+      ]
+    },
+    {
+      "name": "ナスダック総合",
+      "change_pct": -0.96,
+      "close": 24493.17,
+      "note": "4日続落",
+      "cause": "AI関連・半導体に売り。アンソロピックはアモデイCEOが30日にXでサイバー攻撃（侵入の試み、被害は免れた）を明らかにし大幅安。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL311TB0R31C26A2000000/"
+        },
+        {
+          "media": "Yahoo Finance（相場データ）",
+          "url": "https://finance.yahoo.com/quote/%5EIXIC/"
+        }
+      ]
+    },
+    {
+      "name": "アンソロピック",
+      "change_pct": null,
+      "intraday_note": "日中6%超安（CNBC、昼時点）",
+      "cause": "AI開発企業へのサイバー攻撃拡大が嫌気（日経）。AI関連全体のリスクオフ（CNBC）。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL311TB0R31C26A2000000/"
+        },
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "フリーポート・マクモラン、サザン・コッパー（銅関連）",
+      "change_pct": null,
+      "intraday_note": "FCX 10%超高、SCCO 7.29%高（CNBC、日中）",
+      "cause": "トランプ大統領が30日、精錬銅に27年1月1日から15%（28年から30%）の輸入関税を課す布告に署名。COMEX銅先物は一時2割近く上昇。",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL311TB0R31C26A2000000/"
+        },
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "航空・クルーズ株（ユナイテッド、アメリカン、カーニバルなど）",
+      "change_pct": null,
+      "intraday_note": "2%前後安（CNBC、日中）",
+      "cause": "イラン攻撃検討報道で原油高",
+      "sources": [
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "AIインフラ株（コアウィーブ、ブルーム・エナジー、マイクロン）",
+      "change_pct": null,
+      "intraday_note": "CRWV 4%安、BE 3%安、MU 2%安（CNBC、日中）",
+      "cause": "大みそかのリスクオフでAI関連から資金離れ",
+      "sources": [
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "モデルナ",
+      "change_pct": null,
+      "intraday_note": "日中約4%安。年間+700%超でS&P500最大の上昇銘柄（CNBC）",
+      "cause": "年間大幅高の利益確定",
+      "sources": [
+        {
+          "media": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html"
+        }
+      ]
+    },
+    {
+      "name": "シェブロン",
+      "change_pct": null,
+      "cause": "原油高でダウ構成銘柄で唯一上昇（15時時点）",
+      "sources": [
+        {
+          "media": "日本経済新聞",
+          "url": "https://www.nikkei.com/article/DGXZQOFL311TB0R31C26A2000000/"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    {
+      "item": "前回台本（12/31）の予告：米国株は12/31通常取引、1/1休場",
+      "result": "予告どおり12/31は通常取引、1/1休場",
+      "sources": [
+        {
+          "media": "NYSE",
+          "url": "https://www.nyse.com/markets/hours-calendars"
+        }
+      ]
+    },
+    {
+      "item": "次回FOMC結果（日本時間1月28日午前4時）",
+      "result": "未到来",
+      "sources": []
+    }
+  ],
+  "market_calendar": {
+    "us": {
+      "previous_session": "2026-12-31（木）通常取引（9:30〜16:00 米東部、日本時間23:30〜翌6:00）",
+      "today": "2027-01-01（金）元日で休場",
+      "next_holiday": "2027-01-18（月）キング牧師生誕記念日で休場",
+      "source": "https://www.nyse.com/markets/hours-calendars"
+    },
+    "japan": {
+      "previous_session": "2026-12-30（水）大納会・通常取引",
+      "closure": "2026-12-31〜2027-01-03 年末年始休業",
+      "next_session": "2027-01-04（月）大発会",
+      "next_holiday": "2027-01-11（月）成人の日",
+      "source": "https://www.jpx.co.jp/corporate/about-jpx/calendar/index.html"
+    },
+    "thin_trading_note": "年末の薄商いへの言及はあるが、出来高と値動きの関係を5媒体で数値確認はしていない"
+  },
+  "limitations": [
+    "ロイター・WSJの12/31引け概況本文は取得できず（ロイターは見出し『Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh』のみ確認）。原因は日経15時時点記事とCNBC日中記事に基づく。日経の確定引け記事は未確認。",
+    "3指数の終値・騰落率はYahoo Finance相場データで、CNBC相場ページとの照合はできていない。前日（12/30）ダウ終値49962.51は日経記事（493ドル安の4万9962ドル）と一致。",
+    "個別株の騰落率はCNBCの日中時点のもので、確定終値は未確認。",
+    "ドル円のNY終値（12/31）と、NYセッション限定の高値・安値は未確認。現在値はYahoo Finance参照値。",
+    "アモデイCEOのX投稿（30日）は日経記事で言及されているが、投稿URLを確認できなかったためx_statementsに入れていない。他の公式アカウント発言も締切優先で収集できていない。",
+    "日経平均は12/31〜1/3休場のため新しい終値なし（直近は12/30大納会の6万1060円＝前回台本の値）。",
+    "アナリストの格上げ・格下げは締切優先で未調査。"
+  ]
+}
